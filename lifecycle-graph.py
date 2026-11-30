@@ -190,7 +190,14 @@ def _build_ga_index(
 
 
 def _parse_ocp(v: str) -> tuple:
-    return (4, int(v.split(".")[1]))
+    major, minor = v.split(".")[:2]
+    return (int(major), int(minor))
+
+
+def _ocp_eus(v: str) -> bool | None:
+    """4.x: even minors are EUS. Other majors: None, so the API's EUS dates decide."""
+    major, minor = _parse_ocp(v)
+    return minor % 2 == 0 if major == 4 else None
 
 
 def _parse_rhel(v: str) -> tuple:
@@ -284,7 +291,7 @@ MIDDLEWARE_CONFIGS: dict[str, dict] = {}
 # Maps strategy name → {parse_ver, eus_check}. min_filter is built by _make_min_filter().
 # Populated here so all parse functions are already defined above.
 _VERSION_STRATEGIES: dict[str, dict] = {
-    "ocp-minor":   {"parse_ver": _parse_ocp,    "eus_check": lambda v: int(v.split(".")[1]) % 2 == 0},
+    "ocp-minor":   {"parse_ver": _parse_ocp,    "eus_check": _ocp_eus},
     "xy":          {"parse_ver": _parse_xy,     "eus_check": None},
     "xy-exact":    {"parse_ver": _parse_xy,     "eus_check": None},
     "xy-eus-even": {"parse_ver": _parse_xy,     "eus_check": lambda v: _parse_xy(v)[1] % 2 == 0},
@@ -323,8 +330,8 @@ def _make_min_filter(strategy: str, min_version: str):
     if strategy == "ocp-minor":
         min_t = _parse_ocp(min_version)
         return lambda v, _mt=min_t: (
-            "." in v and v.startswith("4.") and len(v.split(".")) == 2
-            and v.split(".")[1].isdigit() and _parse_ocp(v) >= _mt
+            len(v.split(".")) == 2 and all(x.isdigit() for x in v.split("."))
+            and _parse_ocp(v) >= _mt
         )
     if strategy in ("rhel-major", "ceph"):
         min_i = int(min_version)
@@ -1226,7 +1233,8 @@ def build_versions(
                 segments.append({"key": key, "start": prev, "end": end})
                 prev = end
         last_end = prev
-        is_eus = bool(eus_check(ver)) if eus_check else bool(lc.get("eus1_end"))
+        eus_hint = eus_check(ver) if eus_check else None
+        is_eus = bool(eus_hint) if eus_hint is not None else bool(lc.get("eus1_end"))
         phase_key = "eol"
         days_left = 0
         for key, field in PHASE_KEYS:

@@ -47,6 +47,18 @@ class TestSmallHelpers(unittest.TestCase):
                          ["first fix (CVE-2026-1)", "second fix continued on next line"])
         self.assertEqual(lg._extract_bullets("no bullets here"), [])
 
+    def test_ocp_versions_beyond_4(self):
+        keep = lg._make_min_filter("ocp-minor", "4.12")
+        self.assertTrue(keep("5.0"))
+        self.assertTrue(keep("4.12"))
+        self.assertFalse(keep("4.11"))
+        self.assertFalse(keep("5.0 EUS"))
+        self.assertGreater(lg._parse_ocp("5.0"), lg._parse_ocp("4.22"))
+        # 4.x: even minors are EUS; 5.x: undecided, the API's EUS dates decide
+        self.assertTrue(lg._ocp_eus("4.22"))
+        self.assertFalse(lg._ocp_eus("4.21"))
+        self.assertIsNone(lg._ocp_eus("5.0"))
+
 
 class TestAdocInline(unittest.TestCase):
     def test_attribute_resolution(self):
