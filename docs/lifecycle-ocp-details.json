@@ -1,12 +1,843 @@
 {
  "product": "ocp",
  "title": "OCP Lifecycle",
- "generated": "2026-11-29T15:23:19Z",
+ "generated": "2026-11-30T09:24:10Z",
  "minors": [
+  {
+   "minor": "5.0",
+   "release_notes_url": "https://docs.redhat.com/en/documentation/openshift_container_platform/5.0/html/release_notes/",
+   "zstreams": [
+    {
+     "version": "5.0.3",
+     "date": "2026-11-30",
+     "errata": [
+      {
+       "id": "RHSA-2026:102900",
+       "synopsis": "OpenShift Container Platform 5.0.3 security and extras update",
+       "kind": "security",
+       "severity": "Important",
+       "date": "2026-11-30",
+       "url": "https://access.redhat.com/errata/RHSA-2026:102900"
+      }
+     ]
+    },
+    {
+     "version": "5.0.1",
+     "date": "2026-11-05",
+     "errata": [
+      {
+       "id": "RHSA-2026:94537",
+       "synopsis": "Critical: OpenShift Container Platform 5.0.1 bug fix and security update",
+       "kind": "security",
+       "severity": "Critical",
+       "date": "2026-11-09",
+       "url": "https://access.redhat.com/errata/RHSA-2026:94537",
+       "items": [
+        "kernel: ipv4: free inet_opt and ireq_opt after an RCU grace period (CVE-2026-98432)",
+        "qemu-kvm: qemu-guest-agent: Local privilege escalation via symlink attack in guest-ssh-add-authorized-keys (CVE-2026-12080)",
+        "openssl: OpenSSL: Denial of Service via unbounded memory growth in QUIC server (CVE-2026-14456)",
+        "cryptography: cryptography Subgroup Attack Due to Missing Subgroup Validation for SECT Curves (CVE-2026-26007)",
+        "kernel: sctp: fix auth_hmacs array size in struct sctp_cookie (CVE-2026-68376)",
+        "expat: expat: Information disclosure via heap buffer over-read in XML_ParseBuffer (CVE-2026-77214)",
+        "kernel: usb: usbfs: fix use-after-free of usb_device in usbdev_release() (CVE-2026-80824)",
+        "kernel: vfio/pci: clear vdev->msi_perm after freeing it on init failure (CVE-2026-89777)",
+        "libreswan: IKEv2 Use-After-Free bug when using IKE-over-TCP (CVE-2026-94453)",
+        "kernel: KEYS: encrypted: fix integer overflow of datablob_len (CVE-2026-98222)",
+        "kernel: microcode_ctl: Intel Xeon 6 Processors: Privilege escalation via improper memory range handling in SMM (CVE-2025-31936)",
+        "openssl: QUIC server may trigger double free when processing INITIAL packet (CVE-2026-18798)",
+        "openssl: heap buffer overflow in CMS key unwrapping (CVE-2026-63072)",
+        "openssl: invalid pointer dereference in CMP server via crafted protectionAlg (CVE-2026-63076)",
+        "libkcapi: Memory corruption via uncanceled AIO requests on error in libkcapi's one-shot AIO path (CVE-2026-71226)",
+        "libreswan: IKEv2 pre-authentication Null Pointer deref in EAP code (CVE-2026-77206)",
+        "libreswan: Null Pointer Dereference in PKCS#7 bundle with no CERTS (CVE-2026-77207)",
+        "kernel: futex: Prevent rcuwait use-after-free during requeue PI (CVE-2026-90003)",
+        "kernel: netfilter: flowtable: hold reference on ct until flow is released (CVE-2026-98320)"
+       ]
+      },
+      {
+       "id": "RHBA-2026:94536",
+       "synopsis": "OpenShift Container Platform 5.0.1 packages update",
+       "kind": "bugfix",
+       "severity": "None",
+       "date": "2026-11-06",
+       "url": "https://access.redhat.com/errata/RHBA-2026:94536"
+      },
+      {
+       "id": "RHBA-2026:95118",
+       "synopsis": "OpenShift Container Platform 5.0.1 OLM Operators metadata update",
+       "kind": "bugfix",
+       "severity": "None",
+       "date": "2026-11-06",
+       "url": "https://access.redhat.com/errata/RHBA-2026:95118"
+      },
+      {
+       "id": "RHSA-2026:94538",
+       "synopsis": "OpenShift Container Platform 5.0.1 bug fix and security update",
+       "kind": "security",
+       "severity": "Important",
+       "date": "2026-11-06",
+       "url": "https://access.redhat.com/errata/RHSA-2026:94538"
+      },
+      {
+       "id": "RHBA-2026:95117",
+       "synopsis": "OpenShift Container Platform 5.0.1 extras update",
+       "kind": "bugfix",
+       "severity": "None",
+       "date": "2026-11-05",
+       "url": "https://access.redhat.com/errata/RHBA-2026:95117"
+      }
+     ]
+    },
+    {
+     "version": "5.0.0",
+     "date": "2026-11-03",
+     "errata": [
+      {
+       "id": "RHEA-2026:35038",
+       "synopsis": "OpenShift Container Platform 5.0.0 bug fix update",
+       "kind": "enhancement",
+       "severity": "None",
+       "date": "2026-11-03",
+       "url": "https://access.redhat.com/errata/RHEA-2026:35038"
+      },
+      {
+       "id": "RHEA-2026:25269",
+       "synopsis": "OpenShift Container Platform 5.0.0 packages update",
+       "kind": "enhancement",
+       "severity": "None",
+       "date": "2026-11-03",
+       "url": "https://access.redhat.com/errata/RHEA-2026:25269"
+      },
+      {
+       "id": "RHEA-2026:4895",
+       "synopsis": "OpenShift Container Platform 5.0.0 OLM Operators metadata update",
+       "kind": "enhancement",
+       "severity": "None",
+       "date": "2026-11-03",
+       "url": "https://access.redhat.com/errata/RHEA-2026:4895"
+      },
+      {
+       "id": "RHEA-2026:4893",
+       "synopsis": "OpenShift Container Platform 5.0.0 bug fix update",
+       "kind": "enhancement",
+       "severity": "None",
+       "date": "2026-11-03",
+       "url": "https://access.redhat.com/errata/RHEA-2026:4893"
+      },
+      {
+       "id": "RHEA-2026:4894",
+       "synopsis": "OpenShift Container Platform 5.0.0 extras update",
+       "kind": "enhancement",
+       "severity": "None",
+       "date": "2026-11-03",
+       "url": "https://access.redhat.com/errata/RHEA-2026:4894"
+      }
+     ]
+    }
+   ],
+   "unversioned": [
+    {
+     "id": "RHBA-2026:104573",
+     "synopsis": "OpenShift Container Platform 5.0 dpdk-base extras update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-11-30",
+     "url": "https://access.redhat.com/errata/RHBA-2026:104573"
+    },
+    {
+     "id": "RHBA-2026:103409",
+     "synopsis": "OpenShift Container Platform 5.0 openperouter-operator extras update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-11-24",
+     "url": "https://access.redhat.com/errata/RHBA-2026:103409"
+    },
+    {
+     "id": "RHBA-2026:103404",
+     "synopsis": "OpenShift Container Platform 5.0 openperouter-operator extras update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-11-24",
+     "url": "https://access.redhat.com/errata/RHBA-2026:103404"
+    },
+    {
+     "id": "RHBA-2026:103403",
+     "synopsis": "OpenShift Container Platform 5.0 openperouter-operator extras update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-11-24",
+     "url": "https://access.redhat.com/errata/RHBA-2026:103403"
+    },
+    {
+     "id": "RHBA-2026:103390",
+     "synopsis": "OpenShift Container Platform 5.0 openperouter-operator extras update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-11-24",
+     "url": "https://access.redhat.com/errata/RHBA-2026:103390"
+    },
+    {
+     "id": "RHBA-2026:103354",
+     "synopsis": "OpenShift Container Platform 5.0 openperouter-operator extras update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-11-24",
+     "url": "https://access.redhat.com/errata/RHBA-2026:103354"
+    },
+    {
+     "id": "RHBA-2026:103326",
+     "synopsis": "OpenShift Container Platform 5.0 openperouter-operator extras update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-11-24",
+     "url": "https://access.redhat.com/errata/RHBA-2026:103326"
+    },
+    {
+     "id": "RHBA-2026:103317",
+     "synopsis": "OpenShift Container Platform 5.0 openperouter-operator extras update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-11-24",
+     "url": "https://access.redhat.com/errata/RHBA-2026:103317"
+    },
+    {
+     "id": "RHBA-2026:103273",
+     "synopsis": "OpenShift Container Platform 5.0 openperouter-operator extras update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-11-24",
+     "url": "https://access.redhat.com/errata/RHBA-2026:103273"
+    },
+    {
+     "id": "RHBA-2026:103271",
+     "synopsis": "OpenShift Container Platform 5.0 openperouter-operator extras update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-11-24",
+     "url": "https://access.redhat.com/errata/RHBA-2026:103271"
+    },
+    {
+     "id": "RHBA-2026:102289",
+     "synopsis": "OpenShift Container Platform 5.0 openperouter-operator extras update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-11-23",
+     "url": "https://access.redhat.com/errata/RHBA-2026:102289"
+    },
+    {
+     "id": "RHBA-2026:102206",
+     "synopsis": "OpenShift Container Platform 5.0 dpdk-base extras update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-11-23",
+     "url": "https://access.redhat.com/errata/RHBA-2026:102206"
+    },
+    {
+     "id": "RHBA-2026:101335",
+     "synopsis": "OpenShift Container Platform 5.0 dpdk-base extras update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-11-22",
+     "url": "https://access.redhat.com/errata/RHBA-2026:101335"
+    },
+    {
+     "id": "RHBA-2026:100984",
+     "synopsis": "OpenShift Container Platform 5.0 dpdk-base extras update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-11-21",
+     "url": "https://access.redhat.com/errata/RHBA-2026:100984"
+    },
+    {
+     "id": "RHBA-2026:99733",
+     "synopsis": "OpenShift Container Platform 5.0 dpdk-base extras update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-11-12",
+     "url": "https://access.redhat.com/errata/RHBA-2026:99733"
+    },
+    {
+     "id": "RHBA-2026:99701",
+     "synopsis": "OpenShift Container Platform 5.0 openperouter-operator extras update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-11-12",
+     "url": "https://access.redhat.com/errata/RHBA-2026:99701"
+    },
+    {
+     "id": "RHBA-2026:98446",
+     "synopsis": "OpenShift Container Platform 5.0 dpdk-base extras update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-11-11",
+     "url": "https://access.redhat.com/errata/RHBA-2026:98446"
+    },
+    {
+     "id": "RHBA-2026:98240",
+     "synopsis": "OpenShift Container Platform 5.0 dpdk-base extras update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-11-11",
+     "url": "https://access.redhat.com/errata/RHBA-2026:98240"
+    },
+    {
+     "id": "RHBA-2026:96942",
+     "synopsis": "OpenShift Container Platform 5.0 dpdk-base extras update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-11-10",
+     "url": "https://access.redhat.com/errata/RHBA-2026:96942"
+    },
+    {
+     "id": "RHBA-2026:96134",
+     "synopsis": "OpenShift Container Platform 5.0 dpdk-base extras update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-11-09",
+     "url": "https://access.redhat.com/errata/RHBA-2026:96134"
+    },
+    {
+     "id": "RHSA-2026:95577",
+     "synopsis": "OpenShift Container Platform 5.0 CNF IBU extras update",
+     "kind": "security",
+     "severity": "Important",
+     "date": "2026-11-05",
+     "url": "https://access.redhat.com/errata/RHSA-2026:95577"
+    },
+    {
+     "id": "RHBA-2026:95265",
+     "synopsis": "Logging for Red Hat OpenShift - 6.7.0",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-11-04",
+     "url": "https://access.redhat.com/errata/RHBA-2026:95265"
+    },
+    {
+     "id": "RHBA-2026:94983",
+     "synopsis": "OpenShift Container Platform 5.0 dpdk-base extras update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-11-04",
+     "url": "https://access.redhat.com/errata/RHBA-2026:94983"
+    },
+    {
+     "id": "RHBA-2026:94597",
+     "synopsis": "OpenShift Container Platform 5.0 dpdk-base extras update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-11-03",
+     "url": "https://access.redhat.com/errata/RHBA-2026:94597"
+    },
+    {
+     "id": "RHSA-2026:94531",
+     "synopsis": "OpenShift Container Platform 5.0 NUMA resources operator extras update",
+     "kind": "security",
+     "severity": "Important",
+     "date": "2026-11-03",
+     "url": "https://access.redhat.com/errata/RHSA-2026:94531"
+    },
+    {
+     "id": "RHBA-2026:94530",
+     "synopsis": "OpenShift Container Platform 5.0 O-Cloud Manager extras update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-11-03",
+     "url": "https://access.redhat.com/errata/RHBA-2026:94530"
+    },
+    {
+     "id": "RHSA-2026:94528",
+     "synopsis": "OpenShift Container Platform 5.0 CNF vRAN extras topology aware lifecycle manager update",
+     "kind": "security",
+     "severity": "Important",
+     "date": "2026-11-03",
+     "url": "https://access.redhat.com/errata/RHSA-2026:94528"
+    },
+    {
+     "id": "RHBA-2026:94521",
+     "synopsis": "OpenShift Container Platform 5.0 telco core RDS extras update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-11-03",
+     "url": "https://access.redhat.com/errata/RHBA-2026:94521"
+    },
+    {
+     "id": "RHBA-2026:94494",
+     "synopsis": "OpenShift Container Platform 5.0 Node Resource Topology aware Scheduler extras update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-11-03",
+     "url": "https://access.redhat.com/errata/RHBA-2026:94494"
+    },
+    {
+     "id": "RHBA-2026:94483",
+     "synopsis": "OpenShift Container Platform 5.0 NUMA resources must-gather extras update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-11-03",
+     "url": "https://access.redhat.com/errata/RHBA-2026:94483"
+    },
+    {
+     "id": "RHBA-2026:94451",
+     "synopsis": "OpenShift Container Platform 5.0 telco hub RDS extras update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-11-03",
+     "url": "https://access.redhat.com/errata/RHBA-2026:94451"
+    },
+    {
+     "id": "RHBA-2026:94450",
+     "synopsis": "OpenShift Container Platform 5.0 ztp-site-generate container",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-11-03",
+     "url": "https://access.redhat.com/errata/RHBA-2026:94450"
+    },
+    {
+     "id": "RHBA-2026:94446",
+     "synopsis": "OpenShift Container Platform 5.0 latency tests extras update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-11-03",
+     "url": "https://access.redhat.com/errata/RHBA-2026:94446"
+    }
+   ],
+   "features": [
+    {
+     "area": "AI applications",
+     "items": [
+      {
+       "t": "Troubleshooting NIDS issues with an AI agent",
+       "d": "You can use the netedge toolset in the MCP server for OpenShift Container Platform to diagnose Network Ingress and DNS (NIDS) issues by describing symptoms to a connected LLM client in natural language. For more information, see Troubleshooting NIDS issues with an AI agent."
+      },
+      {
+       "t": "MCP server for Red Hat OpenShift Container Platform is generally available",
+       "d": "When a problem occurs on your OpenShift Container Platform cluster, you want to determine exactly what is happening, so that you can fix the issue as soon as possible. The MCP server for Red Hat OpenShift Container Platform feature provides an AI tool for this purpose to quickly and easily diagnose your OpenShift Container Platform cluster. New features include:"
+      }
+     ]
+    },
+    {
+     "area": "Authentication and authorization",
+     "items": [
+      {
+       "t": "Advanced direct authentication fields are now generally available",
+       "d": "Advanced direct authentication fields for OIDC-based authentication are now generally available for standalone and hosted control plane (HCP) clusters. These fields, which include custom OIDC discovery URLs, CEL-based claim mapping and validation rules, and user validation rules, no longer require the TechPreviewNoUpgrade feature set. For more information, see Advanced direct authentication\u2026"
+      },
+      {
+       "t": "External claims sourcing for external OIDC authentication (Technology Preview)",
+       "d": "Clusters that use external OIDC authentication can now retrieve user identity information, such as group memberships, from sources beyond the identity provider's JSON Web Token (JWT). Cluster administrators can configure external claims sources in the Authentication resource to fetch user attributes from endpoints such as UserInfo or Microsoft Graph APIs when JWT size limits prevent including all\u2026"
+      },
+      {
+       "t": "Component-scoped proxy for authentication is now available as a Technology Preview",
+       "d": "You can configure a dedicated proxy for the authentication stack to reach external identity providers instead of the cluster-wide egress proxy. Setting the spec.proxy field on the Authentication Operator resource limits proxy-based egress to the Cluster Authentication Operator and the OAuth server. This feature requires the AuthenticationComponentProxy feature gate, enabled by the\u2026"
+      }
+     ]
+    },
+    {
+     "area": "Autoscaling",
+     "items": [
+      {
+       "t": "Cluster autoscaler enforcement of node group minimum size",
+       "d": "You can configure the cluster autoscaler to keep each node group at or above the minReplicas value in the corresponding MachineAutoscaler resource, including when the cluster autoscaler considers the nodes unneeded, by setting the enforceNodeGroupMinSize parameter to Enabled in the ClusterAutoscaler custom resource. The default value is Disabled. When Disabled, the cluster autoscaler can scale a\u2026"
+      },
+      {
+       "t": "Per-project overcommit ratios for the Cluster Resource Override Operator",
+       "d": "You can create a ResourceOverride object in a project to set CPU and memory override ratios that differ from the cluster-wide ratios. New pods in that project that have a specific label get these override ratios. New pods that do not have the label use the cluster-wide ratios. Existing pods keep their current requests and limits until you re-create them."
+      },
+      {
+       "t": "Pause and restart the Verical Pod Autoscaler",
+       "d": "You can pause Verical Pod Autoscaler (VPA) behavior without uninstalling the Operator or removing any vertical pod autoscalers by deleting the VerticalPodAutoscalerController CR. You can restart the VPA by re-creating the CR."
+      },
+      {
+       "t": "etcd selectable database size",
+       "d": "When large or high-churn workloads approach the default 8 GiB limit, you can increase the etcd backend database quota up to 16 GiB. After you increase the quota, you cannot decrease it. For more information, see Selectable etcd database size for large clusters."
+      }
+     ]
+    },
+    {
+     "area": "Extensions (OLM v1)",
+     "items": [
+      {
+       "t": "OLM v1 uses cluster administrator permissions to manage extensions",
+       "d": "You no longer need to create a service account or configure service account permissions for each cluster extension. Operator Lifecycle Manager (OLM) v1 uses the Operator Controller service account with cluster administrator permissions to install and manage extensions. Use role-based access control (RBAC) and validating admission policies to control access to cluster extension resources."
+      },
+      {
+       "t": "Cluster extension installation and update deadlines (Technology Preview)",
+       "d": "You can set installation and update deadlines for cluster extensions in Operator Lifecycle Manager (OLM) v1 as a Technology Preview feature. Use the spec.progressDeadlineMinutes field in a ClusterExtension object to specify the deadline in minutes. If an installation or update exceeds the deadline, OLM v1 reports ProgressDeadlineExceeded in the Progressing status condition. This message indicates\u2026"
+      },
+      {
+       "t": "Default catalog images match the cluster version",
+       "d": "Operator Lifecycle Manager (OLM) v1 selects image tags for default Operator catalogs based on the cluster version. On OpenShift Container Platform 5.0 clusters, the default catalogs use the v5.0 image tag."
+      },
+      {
+       "t": "The IBM Power(R) release on OpenShift Container Platform 5.0 adds improvements and new capabilities to OpenShift Container Platform components",
+       "d": "New features on IBM Power(R) include: Custom Metrics Autoscaler Operator (KEDA) on IBM Power(R) Dual Operating Stream on IBM Power(R) * IBM Power(R)9 requires Fedora version 9 stream * IBM Power(R)10 and IBM Power(R)11 may use either Fedora version 9 or Fedora version 10 stream"
+      },
+      {
+       "t": "The IBM Z(R) and IBM(R) LinuxONE release on OpenShift Container Platform 5.0 adds improvements and new capabilities to OpenShift Container Platform components",
+       "d": "New features on IBM Z(R) and IBM(R) LinuxONE include:"
+      },
+      {
+       "t": "Self-service Technical Supportability Review",
+       "d": "You can use the self-service Technical Supportability Review (TSR) on the Red Hat Customer Portal to validate your cluster configuration against Red Hat common practices. The self-service TSR uses AI to evaluate your cluster's must-gather data and provides a prioritized executive summary that identifies your cluster's top risks and recommends corrective actions. The TSR performs hundreds of checks\u2026"
+      }
+     ]
+    },
+    {
+     "area": "Installation and update",
+     "items": [
+      {
+       "t": "AI-powered update risk and status assessments",
+       "d": "With this release, you can use the web console to generate AI-powered guidance specific to your cluster to assess the risk of an update path or the status of an in-progress update. For more information, see Analyzing update risk and status using AI."
+      },
+      {
+       "t": "Installing a cluster on Amazon Web Services (AWS) with a user-provisioned DNS is generally available",
+       "d": "You can enable a user-provisioned domain name server (DNS) instead of the default cluster-provisioned DNS solution. For example, your organization's security policies might not allow the use of public DNS services such as Amazon Web Services (AWS) DNS. As a result, you can manage the API and Ingress DNS records in your own system rather than adding the records to the DNS of the cloud. If you use\u2026"
+      },
+      {
+       "t": "Firewall requirements when interactively generating Amazon Web Services (AWS) install configurations",
+       "d": "With this release, if you install a cluster on Amazon Web Services (AWS) and use the interactive installer to generate the install-config.yaml file, you must allow outbound access to ec2.us-east-1.amazonaws.com on port 443. This access is required to retrieve the list of available AWS regions during the interactive installation process. For more information, see Configuring your firewall."
+      },
+      {
+       "t": "Installing OpenShift Container Platform in Google Cloud Dedicated regions",
+       "d": "You can install OpenShift Container Platform in Google Cloud Dedicated (GCD) regions by using installer-provisioned infrastructure. GCD is a sovereign cloud platform that provides Google Cloud technology in a fully isolated environment with strict data and operational sovereignty guarantees. If you require strict data residency and operational control, you can deploy to sovereign cloud\u2026"
+      },
+      {
+       "t": "Google Cloud installations support global KMS keys for control plane and compute pool disk encryption",
+       "d": "Google Cloud installations accept global-location Key Management Service (KMS) keys for control plane and compute machine pool disk encryption. When you specify KMS keys in the defaultMachinePlatform field in the install-config.yaml file, the installation program now uses these keys to encrypt the image registry and storage. These keys must be regional; global KMS keys are not supported for the\u2026"
+      },
+      {
+       "t": "RHOSO token authentication",
+       "d": "You can now use OpenStack Identity API v3 token authentication for clusters deployed on RHOSO. For more information, see \"Defining parameters for the installation program\" in \"Installing a cluster on OpenStack with customizations\"."
+      },
+      {
+       "t": "Dual-stack networking on Amazon Web Services (AWS) is generally available",
+       "d": "With this release, dual-stack networking support for OpenShift Container Platform clusters on Amazon Web Services (AWS) is generally available. Dual-stack networking allows clusters to use both IPv4 and IPv6 addresses for network traffic. Dual-stack networking on AWS was introduced in OpenShift Container Platform 4.22 with Technology Preview status. In OpenShift Container Platform 5.0, it is now\u2026"
+      },
+      {
+       "t": "Updated support for Nutanix AOS and Prism Central versions",
+       "d": "With this release, OpenShift Container Platform now supports version 7.6 for Nutanix AOS and Prism Central. No changes are required for existing deployments. For more information, see Nutanix version requirements."
+      },
+      {
+       "t": "Installing a cluster using Fedora 10 is generally available",
+       "d": "With this update, you can install a cluster using Fedora version 10 as the base image for all machines in the cluster. To enable this feature, set the osImageStream parameter to rhel-10 in your install-config.yaml file. Installing a cluster using Fedora 10 was introduced in OpenShift Container Platform 4.22 with Technology Preview status. In OpenShift Container Platform 5.0, it is now generally\u2026"
+      },
+      {
+       "t": "VMware Cloud Foundation 9.1 support",
+       "d": "You can install and run OpenShift Container Platform 5.0 on VMware Cloud Foundation (VCF) 9.1. For more information, see VMware vSphere infrastructure requirements."
+      },
+      {
+       "t": "vCenter in-place upgrades on VMware vSphere clusters",
+       "d": "OpenShift Container Platform clusters deployed on VMware vSphere now support vCenter in-place upgrades from vCenter 8 to vCenter 9 without requiring cluster redeployment. When you perform this upgrade, all cluster nodes remain in the Ready state, all cluster operators remain available, and the vSphere Container Storage Interface (CSI) driver continues to operate without interruption. No OpenShift\u2026"
+      },
+      {
+       "t": "Creating cluster update assessments with OpenShift Lightspeed",
+       "d": "With this release, as a Technology Preview you can use the agentic OpenShift Lightspeed-driven Cluster Update page on the web console to check update availability, evaluate compatibility with your cluster, and produce an update assessment that you can review as you prepare for a cluster update. For more information, see Creating cluster update assessments with OpenShift Lightspeed."
+      }
+     ]
+    },
+    {
+     "area": "Machine Config Operator",
+     "items": [
+      {
+       "t": "Overriding storage or partition setup is generally available",
+       "d": "With this update, the overriding storage or partition setup feature is generally available. With this feature, you can change the installed disk partition schema, file systems, and RAID configurations for new nodes. For more information, see Overriding storage and partition setup."
+      },
+      {
+       "t": "Updated boot images for AWS Marketplace now supported",
+       "d": "Updated boot images are now supported for clusters that use AWS Marketplace boot images. With this feature, you can configure your cluster to update the node boot image whenever you update your cluster. By default, the boot image in your cluster is not updated along with your cluster. For more information, see Boot image management."
+      },
+      {
+       "t": "Network policy support for the Machine Config Operator",
+       "d": "The Machine Config Operator now has multiple network policies that control network traffic to and from the Operator and operand pods. These policies restrict traffic to only traffic that is explicitly allowed or required."
+      },
+      {
+       "t": "Paused machine config pools report on-cluster image build status",
+       "d": "With this update, a paused machine config pool reports the progress of an on-cluster custom layered image build in the machine config pool status. You can confirm that the build succeeded before you unpause the pool and roll the image out to nodes. When the affected machine config pool is paused, if the build fails or is interrupted, the nodes keep their current operating system image. For more\u2026"
+      },
+      {
+       "t": "Boot loader updates for Secure Boot clusters created on OpenShift Container Platform 4.15 or earlier",
+       "d": "With this update, the Machine Config Operator updates the boot loader on x86_64 and ARM nodes before it applies a new operating system image. The operator does this for clusters that were created on OpenShift Container Platform 4.15 or earlier and have Secure Boot enabled. The update covers existing nodes and nodes that start from an older boot image. The automatic boot loader update in FCOS does\u2026"
+      }
+     ]
+    },
+    {
+     "area": "Machine management",
+     "items": [
+      {
+       "t": "Virtual machine compute nodes without vSphere integration",
+       "d": "With this release, support for adding platform-agnostic virtual machine (VM) compute nodes to an existing OpenShift Container Platform cluster on VMware vSphere is generally available. You can install Fedora CoreOS (FCOS) on the VMs and add them to the cluster without vSphere integration. This extends the existing support for adding bare-metal compute nodes. You must provision and replace these\u2026"
+      },
+      {
+       "t": "Azure Spot VM Rebalance notifications",
+       "d": "With this release, machine sets running on Azure Spot Plus VMs have an additional rebalance event type that provides up to 15 minutes of notice before the VM is terminated. For more information, see Machine sets that deploy machines as Spot VMs."
+      }
+     ]
+    },
+    {
+     "area": "Networking",
+     "items": [
+      {
+       "t": "Gateway API CRDs updated to version 1.5.1",
+       "d": "With this release, OpenShift Container Platform updates the managed Gateway API custom resource definitions (CRDs) to version 1.5.1. The Gateway API controller is initially based on Red Hat OpenShift Service Mesh 3.4 and Istio 1.30. This release adds support for the following Gateway API version 1.5.1 features: TLSRoute resources that route TLS traffic by matching the Server Name Indication (SNI)\u2026"
+      },
+      {
+       "t": "OVN-Kubernetes exposes user-defined network (UDN) scale metrics",
+       "d": "With this release, OVN-Kubernetes exposes Prometheus scale metrics for user-defined network (UDN) NetworkAttachmentDefinition (NAD) sync, node annotation updates, and northbound database (NBDB) programming. Use the metrics to find bottlenecks when you create or scale user-defined networks. These metrics are available from the ovnkube-cluster-manager and ovnkube-controller metrics endpoints when\u2026"
+      },
+      {
+       "t": "Selectable HAProxy versions on Ingress Controllers",
+       "d": "With this release, you can set spec.haproxyVersion on an IngressController custom resource to choose HAProxy 2.8 or HAProxy 3.2. Set 2.8 on OpenShift Container Platform 4.22 before you update if you need Ingress Controllers to keep HAProxy 2.8. Pin HAProxy 3.2 after you update when you want a later cluster update to keep the current default. If you set a version that a target release does not\u2026"
+      },
+      {
+       "t": "HAProxy version update to 3.2.22",
+       "d": "OpenShift Container Platform 5.0 uses HAProxy 3.2.22 as the default Ingress Controller version and includes HAProxy 2.8.27 for migration. OpenShift Container Platform 4.22 used HAProxy 2.8.18. Set spec.haproxyVersion to 2.8 if you need to defer HAProxy 3.2-specific behavior. HAProxy 2.8.27 still includes tighter request validation than HAProxy 2.8.18. If Ingress Controllers use the default HAProxy\u2026"
+      },
+      {
+       "t": "Dual stack enabled for OpenShift Container Platform clusters on Amazon Web Services (AWS)",
+       "d": "With this update, OpenShift Container Platform clusters on Amazon Web Services (AWS) can be configured to use dual-stack networking. This allows for both IPv4 and IPv6 addresses to be used for network traffic. Currently, single stack IPv6 is not supported. For more information, see Cluster Network Operator configuration object."
+      },
+      {
+       "t": "BYO security groups for AWS Network Load Balancers",
+       "d": "The AWS Cloud Controller Manager (CCM) now supports attaching your Bring Your Own (BYO) security groups to Network Load Balancers (NLBs). The NLBs must have been created for Kubernetes Service resources of type LoadBalancer. For more information, see BYO security groups for AWS Network Load Balancers."
+      },
+      {
+       "t": "OVN-Kubernetes and CNI diagnostics toolsets for the MCP server for Red Hat OpenShift is generally available",
+       "d": "With this release, you can troubleshoot OVN-Kubernetes networking issues in OpenShift Container Platform by using the ovn-kubernetes and cni-diagnostics toolsets in the Open MCP server for Red Hat OpenShift. The ovn-kubernetes toolset provides tools to inspect OVN and Open vSwitch state, including logical flow listing, OVN database queries, and traffic tracing with ovn-trace. The cni-diagnostics\u2026"
+      },
+      {
+       "t": "High availability for PTP boundary clocks with dual time receiver ports on Intel E810 hardware",
+       "d": "You can configure dual time receiver (TR) ports on a single Intel Westport Channel E810-XXVDA4T network interface controller (NIC) for Precision Time Protocol (PTP) Telecom Boundary Clock (T-BC) high availability. This configuration uses the Alternate Best Master Clock Algorithm (A-BMCA) to support automatic switchover between upstream paths if the active port fails or its quality degrades. As a\u2026"
+      },
+      {
+       "t": "High availability for PTP boundary clocks with dual time receiver ports on Intel Granite Rapids-D hardware (Technology Preview)",
+       "d": "You can configure dual time receiver (TR) ports on Intel Granite Rapids-D (GNR-D) hardware, such as the Dell XR8720t with Intel E830 Carter Flat NICs, for Precision Time Protocol (PTP) Telecom Boundary Clock (T-BC) high availability. This configuration uses the Alternate Best Master Clock Algorithm (A-BMCA) to support automatic switchover between upstream paths if the active port fails or its\u2026"
+      },
+      {
+       "t": "Telecom Grandmaster on Intel Granite Rapids-D with field-tunable timing parameters (Technology Preview)",
+       "d": "With this release, you can deploy a Precision Time Protocol (PTP) Telecom Grandmaster (T-GM) clock on Intel Granite Rapids-D (GNR-D) hardware, such as the Dell PowerEdge XR8720t platform. You can tune precision timing parameters in the field without upgrading the base kernel or firmware, which makes it easier to maintain timing performance in production telco environments. This feature is\u2026"
+      },
+      {
+       "t": "Updated IPv6 support policy",
+       "d": "OpenShift Container Platform supports IPv6, including single-stack and dual-stack networking, wherever the underlying infrastructure platform provides IPv6. This model applies across OpenShift Container Platform deployment models. IPv6 is fully supported on the following platforms, where the platform provides IPv6 connectivity: Bare-metal, user-provisioned, and platform-agnostic clusters, when the\u2026"
+      },
+      {
+       "t": "Virtual Machines tab on Network details pages",
+       "d": "With this release, you can monitor secondary networks and manage Kubernetes services in the web console, removing the need for manual YAML authoring and disjointed navigation. You can view all workloads associated with a specific network directly from the new Virtual Machines tab by navigating to any secondary network's details page (including NetworkAttachmentDefinition [NAD], UserDefinedNetwork\u2026"
+      },
+      {
+       "t": "Service and route management",
+       "d": "You can build new services using an interactive form alongside a live, side-by-side YAML preview. You can monitor service and route status at a glance with backend health indicators now integrated directly into the Services and Routes list views. OCPNETUI-16"
+      }
+     ]
+    },
+    {
+     "area": "Nodes",
+     "items": [
+      {
+       "t": "Additional CRI-O storage locations is generally available",
+       "d": "With this update, the Additional CRI-O storage locations feature is generally available. With this feature, you can create additional, non-default artifact storage locations in CRI-O that your pods can pull from, which can reduce application startup time and make your applications run more efficiently. For more information, see Additional CRI-O storage locations for faster container startup."
+      },
+      {
+       "t": "Project-scoped image pull secrets for mirrored registries is generally available",
+       "d": "With this update, the Project-scoped image pull secrets for mirrored registries feature is generally available. With this feature, you can pull images from mirrored registries by using project-scoped pull secrets rather than node-level secrets. For more information, see Configuring project-scoped image pull secrets for mirrored registries."
+      },
+      {
+       "t": "Dynamic resource allocation (DRA) improvements",
+       "d": "With this update, the following improvements have been made to the DRA feature: Partitionable devices with DRA is generally available. With this update, manually partitioning physical hardware into smaller, logical instances, such as Multi-Instance GPUs, to use with dynamic resource allocation is generally available. For more information, see Allocating GPUs to pods by using DRA."
+      },
+      {
+       "t": "Resilient Image Mirror Fallback for Connection and Registry Errors",
+       "d": "Image pulls that use ImageDigestMirrorSet or ImageTagMirrorSet continue with the next configured mirror when a layer download fails because of a temporary registry error, rate limiting, or a missing layer. Authentication errors still stop the pull. No configuration change is required. For more information, see Understanding image registry repository mirroring."
+      },
+      {
+       "t": "Container image signature verification with sigstore",
+       "d": "For validated telco core Operators, you can use ClusterImagePolicy or ImagePolicy custom resources to verify signatures for container images using the sigstore framework. For more information, see Manage secure signatures with sigstore."
+      }
+     ]
+    },
+    {
+     "area": "OpenShift CLI (oc)",
+     "items": [
+      {
+       "t": "Removal of oc-mirror plugin v1 documentation",
+       "d": "The Red Hat Customer Portal no longer includes documentation for the oc-mirror plugin v1 because the oc-mirror plugin v1 is deprecated. Use the oc-mirror plugin v2 to mirror images for a disconnected installation. For more information, see Mirroring images for a disconnected installation by using the oc-mirror plugin v2."
+      },
+      {
+       "t": "oc-mirror plugin v2 documentation",
+       "d": "In future oc-mirror plugin v2 releases, the oc-mirror plugin v2 documentation is planned for delivery outside OpenShift Container Platform general availability releases. For more information, see oc-mirror release notes."
+      }
+     ]
+    },
+    {
+     "area": "Operator lifecycle",
+     "items": [
+      {
+       "t": "Operator Update Planner",
+       "d": "The Operator Update Planner adds lifecycle and compatibility information to the Installed Operators page in the web console. This information covers Operators installed with Operator Lifecycle Manager (OLM) Classic. When catalog metadata is available, you can view the current support phase, its end date, and compatibility with the current OpenShift Container Platform version. Use this information\u2026"
+      },
+      {
+       "t": "Default catalog images match the cluster version",
+       "d": "Operator Lifecycle Manager (OLM) Classic selects image tags for default Operator catalogs based on the cluster version. On OpenShift Container Platform 5.0 clusters, the default catalogs use the v5.0 image tag."
+      }
+     ]
+    },
+    {
+     "area": "Fedora CoreOS (FCOS)",
+     "items": [
+      {
+       "t": "FCOS uses Fedora 10.2",
+       "d": "FCOS uses Fedora 10.2 packages in OpenShift Container Platform5.0 . These packages ensure that your OpenShift Container Platform clusters receive the latest fixes, features, enhancements, hardware support, and driver updates. New installations of OpenShift Container Platform 5.0 use FCOS 10.2 by default. You can upgrade your OpenShift Container Platform cluster from version 4.x to 5.0, then update\u2026"
+      },
+      {
+       "t": "Fedora CoreOS (FCOS) now ships with the Toolbx tool for debugging",
+       "d": "With this update, the underlying tool for debugging on Fedora CoreOS (FCOS) nodes is changing from the rhcos-toolbox script to the upstream Toolbx tool. This update simplifies the workflow for generating sosreport archives and other tasks. For example, you no longer need to invoke a toolbox container to generate an sosreport archive. For more information, see About Toolbx and Generating a\u2026"
+      },
+      {
+       "t": "Automatic boot loader updates on FCOS",
+       "d": "With this update, FCOS automatically updates the boot loader on nodes when a node gets updated to a new operating system image. The automatic updates occur only on clusters that use the x86_64 or ARM CPU architecture. For UEFI systems, the bootloader-update.service updates the boot loader inside the EFI System Partition. For Legacy BIOS systems, the bootloader-update.service writes the boot loader\u2026"
+      }
+     ]
+    },
+    {
+     "area": "Scalability and performance",
+     "items": [
+      {
+       "t": "OVS-DPDK CPU reservation (Technology Preview)",
+       "d": "With this release, you can reserve CPUs for Open vSwitch Data Plane Development Kit (OVS-DPDK) poll mode driver (PMD) threads by setting spec.cpu.ovsDpdk in a PerformanceProfile custom resource. The Node Tuning Operator applies multi-layer CPU isolation so that those host-side threads are protected from interference from the operating system, interrupts, and Kubernetes scheduling. This capability\u2026"
+      },
+      {
+       "t": "Priority-based preemption for the NUMA Resources Operator scheduler",
+       "d": "You can now enable priority-based preemption for the NUMA Resources Operator scheduler by using the preemptionMode field in the NUMAResourcesScheduler custom resource. When enabled, the scheduler can preempt lower-priority pods to make room for higher-priority pods on resource-constrained nodes. This improves scheduling for critical workloads on resource-constrained nodes. For more information\u2026"
+      },
+      {
+       "t": "LLC-aware CPU pinning for low latency workloads",
+       "d": "You can configure the CPU Manager to prefer CPU cores that share the same last-level cache (LLC) domain. This alignment is best effort. If the CPU Manager cannot keep the allocated CPUs in one LLC domain, and the node has enough CPUs, it still admits the workload. Preferring cores in the same LLC domain can improve performance for low latency workloads. To request this alignment, set the\u2026"
+      }
+     ]
+    },
+    {
+     "area": "Technical Supportability Review",
+     "items": [
+      {
+       "t": "Self-service Technical Supportability Review",
+       "d": "You can use the self-service Technical Supportability Review (TSR) on the Red Hat Customer Portal to validate your cluster configuration against Red Hat common practices. The self-service TSR uses AI to evaluate your cluster's must-gather data and provides a prioritized executive summary that identifies your cluster's top risks and recommends corrective actions. The TSR performs hundreds of checks\u2026"
+      }
+     ]
+    },
+    {
+     "area": "Edge computing",
+     "items": [
+      {
+       "t": "Topology Aware Lifecycle Manager now emits Kubernetes events during ClusterGroupUpgrade reconciliation",
+       "d": "You can use TALM events to automate operational workflows that respond to cluster lifecycle changes. Events are emitted for key remediation milestones including policy remediation start, success, timeout, and validation failures at global, batch, and cluster scope. By integrating these events with Event-Driven Ansible through the Multicluster Global Hub Operator, you can replace polling-based\u2026"
+      },
+      {
+       "t": "Virtualized control planes with KubeVirt Redfish is generally available",
+       "d": "With this update, deploying virtualized control planes with KubeVirt Redfish is generally available. This update also adds bcrypt hashed passwords for more secure authentication to the KubeVirt Redfish API. For more information about virtualized control planes, see Understanding virtualized control planes."
+      },
+      {
+       "t": "Control plane node replacement with the ClusterInstance custom resource",
+       "d": "You can replace a failed control plane node on a bare-metal multi-node cluster by editing the ClusterInstance custom resource (CR). You remove the failed node and then add a replacement node. The cluster must keep an etcd quorum of at least two healthy control plane nodes. You can replace only one control plane node at a time. For more information, see Advanced managed cluster configuration with\u2026"
+      },
+      {
+       "t": "The cnf-tests image supports arm64 for platform verification latency tests",
+       "d": "The cnf-tests image (registry.redhat.io/openshift4/cnf-tests-rhel9) is now a multi-architecture image that supports both x86_64 (amd64) and aarch64 (arm64) nodes. You can now run CNF latency tests for platform verification on aarch64 RAN distributed unit (DU) systems, such as NVIDIA GH200 platforms. The image pull path remains unchanged for all architectures, because the container runtime\u2026"
+      },
+      {
+       "t": "O-Cloud Manager for infrastructure and cluster lifecycle management (Technology Preview)",
+       "d": "OpenShift Container Platform 5.0 introduces the O-Cloud Manager as a Technology Preview feature. Deploying and managing bare-metal clusters individually across hundreds of edge sites is time-consuming and error-prone. The O-Cloud Manager addresses this with reusable cluster blueprints, site-specific overrides, and automated hardware selection from resource pools. As a result, you can automate\u2026"
+      }
+     ]
+    },
+    {
+     "area": "Security",
+     "items": [
+      {
+       "t": "Quantum-safe key encapsulation support with ML-KEM is now available",
+       "d": "OpenShift Container Platform 5.0 adds support for quantum-safe key encapsulation across all Go-based TLS servers in the platform. This implementation uses the X25519MLKEM768 hybrid key encapsulation mechanism (KEM), which combines the post-quantum ML-KEM algorithm with the classical X25519 elliptic curve. This combination provides protection against both classical and quantum computing attacks\u2026"
+      },
+      {
+       "t": "Configurable PKI for platform certificates (Technology Preview)",
+       "d": "With this release, you can configure cryptographic parameters (key algorithms, key sizes, and elliptic curves) for internally generated platform certificates by using the PKI custom resource. Configuration applies at the cluster-wide or per-category (signer, serving, and client certificates) level and can be set at installation time or changed after installation. Operators automatically reissue\u2026"
+      }
+     ]
+    },
+    {
+     "area": "Storage",
+     "items": [
+      {
+       "t": "CSI volume group snapshots is generally available",
+       "d": "Container Storage Interface (CSI) volume group snapshots use a label selector to group multiple persistent volume claims (PVCs) for snapshotting. A volume group snapshot represents copies from multiple volumes that are taken at the same point-in-time. This can be useful for applications that contain multiple volumes. This feature needs to be supported by the CSI driver. OpenShift Data Foundation\u2026"
+      },
+      {
+       "t": "Changed block tracking (Technology Preview)",
+       "d": "Container Storage Interface (CSI) Changed block tracking (CBT) enables compatible backup applications to identify block ranges that changed between two snapshots of the same underlying CSI block-storage volume. Backup applications can use changed-block metadata to reduce the data read and transferred for incremental backups. The API can also identify allocated block ranges in a single snapshot\u2026"
+      },
+      {
+       "t": "Configurable secret rotation for the Secrets Store CSI Driver",
+       "d": "You can configure secret rotation intervals to control how often mounted secrets are refreshed from external stores, or disable rotation completely. By default, secret rotation is enabled with a 2-minute polling interval. You can set the minimumRefreshAge field from 1 to 31,560,000 seconds. Shorter intervals provide quick updates for frequently changing secrets, while longer intervals reduce\u2026"
+      },
+      {
+       "t": "Workload Identity Federation support for the Secrets Store CSI Driver",
+       "d": "You can configure the Secrets Store CSI Driver to use Workload Identity Federation (WIF) for secure, credential-free authentication to external secret management systems. The driver uses short-lived service account tokens with a specified audience to authenticate to external secret stores such as AWS, Microsoft Azure, Google Cloud, or HashiCorp Vault. This release is based on upstream v1.6.1. The\u2026"
+      },
+      {
+       "t": "Upcoming SELinux mount option default for RWO/RWX volumes",
+       "d": "For OpenShift Container Platform 5.0, ReadWriteOnce (RWO) and ReadWriteMany (RWX) volumes use recursive relabeling by default. However, OpenShift Container Platform 5.1 is targeted to have RWO and RWX volumes use mount option by default. Some pods might not start when SELinux mount option behavior is applied. To prepare for a future upgrade to 5.1, cluster administrators must do one of the\u2026"
+      },
+      {
+       "t": "Updated release of the Secrets Store CSI Driver Operator",
+       "d": "The Secrets Store CSI Driver Operator version v5.0 is now based on the upstream version v1.6.1 release of secrets-store-csi-driver."
+      }
+     ]
+    },
+    {
+     "area": "Web console",
+     "items": [
+      {
+       "t": "Web console uses the PatternFly Project Felt theme and supports high contrast mode",
+       "d": "The OpenShift Container Platform web console uses the PatternFly Project Felt theme by default. Project Felt aligns the look of Red Hat product interfaces more closely with the Red Hat brand. As a result, the web console has an updated visual style, and its layout and navigation stay the same. You can also turn on high contrast mode, which makes text and controls easier to see, on every console\u2026"
+      },
+      {
+       "t": "Web console limits on-screen notifications",
+       "d": "In OpenShift Container Platform 5.0, the web console displays up to three notifications on the screen at one time, and keeps the rest in the notification drawer. You can also minimize supported notifications to the drawer without canceling the operation in progress. CONSOLE-5361, CONSOLE-5424"
+      },
+      {
+       "t": "Web console uses the Helm v4 SDK",
+       "d": "In OpenShift Container Platform 5.0, the web console uses the Helm v4 software development kit (SDK), which matches the Helm v4 CLI, the current version of the Helm CLI for OpenShift Container Platform. Existing charts continue to work. OCPSTRAT-2913"
+      },
+      {
+       "t": "Install a Helm chart from a URL that requires authentication",
+       "d": "In OpenShift Container Platform 5.0, you can use the web console to install or upgrade a Helm release from a chart URL that requires Basic HTTP authentication. Previously, you could install a Helm release from a chart URL only if the chart did not require authentication. As a result, you can now install charts from private registries and servers by selecting or creating a secret that contains your\u2026"
+      }
+     ]
+    }
+   ]
+  },
   {
    "minor": "4.22",
    "release_notes_url": "https://docs.redhat.com/en/documentation/openshift_container_platform/4.22/html/release_notes/",
    "zstreams": [
+    {
+     "version": "4.22.24",
+     "date": "2026-11-30",
+     "errata": [
+      {
+       "id": "RHSA-2026:103454",
+       "synopsis": "OpenShift Container Platform 4.22.24 security and extras update",
+       "kind": "security",
+       "severity": "Important",
+       "date": "2026-11-30",
+       "url": "https://access.redhat.com/errata/RHSA-2026:103454",
+       "items": [
+        "net/http/internal/http2: golang: golang.org/x/net: Go HTTP/2: Denial of Service via malformed SETTINGS_MAX_FRAME_SIZE frame (CVE-2026-33814)",
+        "golang.org/x/crypto/ssh: golang: golang.org/x/crypto/ssh: Denial of Service due to integer overflow in SSH channel write (CVE-2026-39834)",
+        "urllib3: urllib3: Denial of Service via unbounded memory allocation in chunk parser (CVE-2026-97689)",
+        "urllib3: urllib3: Traffic interception via HTTPS proxy TLS configuration override (CVE-2026-97687)"
+       ]
+      }
+     ]
+    },
     {
      "version": "4.22.22",
      "date": "2026-11-06",
@@ -8832,6 +9663,14 @@
     }
    ],
    "unversioned": [
+    {
+     "id": "RHBA-2026:104574",
+     "synopsis": "OpenShift Container Platform 4.20 dpdk-base extras update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-11-30",
+     "url": "https://access.redhat.com/errata/RHBA-2026:104574"
+    },
     {
      "id": "RHBA-2026:100983",
      "synopsis": "OpenShift Container Platform 4.20 dpdk-base extras update",
@@ -36362,6 +37201,14 @@
    ],
    "unversioned": [
     {
+     "id": "RHBA-2026:104570",
+     "synopsis": "OpenShift Container Platform 4.14 dpdk-base extras update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-11-30",
+     "url": "https://access.redhat.com/errata/RHBA-2026:104570"
+    },
+    {
      "id": "RHBA-2026:100908",
      "synopsis": "OpenShift Container Platform 4.14 dpdk-base extras update",
      "kind": "bugfix",
@@ -40140,6 +40987,14 @@
        "url": "https://access.redhat.com/errata/RHBA-2024:0661"
       },
       {
+       "id": "RHBA-2024:0662",
+       "synopsis": "OpenShift Container Platform 4.13.32 packages and security update",
+       "kind": "bugfix",
+       "severity": "None",
+       "date": "2024-02-07",
+       "url": "https://access.redhat.com/errata/RHBA-2024:0662"
+      },
+      {
        "id": "RHSA-2024:0662",
        "synopsis": "Moderate: OpenShift Container Platform 4.13.32 packages and security update",
        "kind": "security",
@@ -40149,14 +41004,6 @@
        "items": [
         "runc: file descriptor leak \"Leaky Vessels\" (CVE-2024-21626)"
        ]
-      },
-      {
-       "id": "RHBA-2024:0662",
-       "synopsis": "OpenShift Container Platform 4.13.32 packages and security update",
-       "kind": "bugfix",
-       "severity": "None",
-       "date": "2024-02-07",
-       "url": "https://access.redhat.com/errata/RHBA-2024:0662"
       },
       {
        "id": "RHSA-2024:0660",

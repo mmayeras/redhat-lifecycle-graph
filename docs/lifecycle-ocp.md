@@ -2,6 +2,7 @@
 
 | Version | GA | Full Support ends | Maintenance ends | EUS-1 ends | EUS-2 ends | EUS-3 ends | Status |
 |---|---|---|---|---|---|---|---|
+| 5.0 | 2026-11-03 | 2027-11-30 | 2028-11-30 | - | - | - | Full Support |
 | 4.22 | 2026-06-09 | 2026-12-31 | 2027-12-31 | 2028-06-30 | 2029-06-30 | - | Full Support |
 | 4.21 | 2026-02-03 | 2026-09-09 | 2027-08-03 | - | - | - | Maintenance |
 | 4.20 | 2025-10-21 | 2026-05-03 | 2027-04-21 | 2027-10-21 | 2028-10-21 | - | Maintenance |
@@ -11,4 +12,4 @@
 | 4.14 | 2023-10-31 | 2024-05-27 | 2025-05-01 | 2025-10-31 | 2026-10-31 | 2027-10-31 | EUS-3 |
 | 4.12 | 2023-01-17 | 2023-08-17 | 2024-07-17 | 2025-01-17 | 2026-01-17 | 2027-01-17 | EUS-3 |
 
-Generated 2026-11-29. Source: <https://access.redhat.com/support/policy/updates/openshift>
+Generated 2026-11-30. Source: <https://access.redhat.com/support/policy/updates/openshift>

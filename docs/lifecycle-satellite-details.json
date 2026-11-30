@@ -1,7 +1,7 @@
 {
  "product": "satellite",
  "title": "Red Hat Satellite",
- "generated": "2026-11-29T15:29:04Z",
+ "generated": "2026-11-30T09:29:50Z",
  "minors": [
   {
    "minor": "6.19",
