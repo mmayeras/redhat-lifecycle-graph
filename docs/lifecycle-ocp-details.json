@@ -1,7 +1,7 @@
 {
  "product": "ocp",
  "title": "OCP Lifecycle",
- "generated": "2026-12-02T01:53:56Z",
+ "generated": "2026-12-03T06:49:29Z",
  "minors": [
   {
    "minor": "5.0",
@@ -182,6 +182,14 @@
     }
    ],
    "unversioned": [
+    {
+     "id": "RHBA-2026:107378",
+     "synopsis": "OpenShift Container Platform 5.0 dpdk-base extras update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-03",
+     "url": "https://access.redhat.com/errata/RHBA-2026:107378"
+    },
     {
      "id": "RHBA-2026:104838",
      "synopsis": "OpenShift Container Platform 5.0 openperouter-operator extras update",
@@ -2034,6 +2042,22 @@
     }
    ],
    "unversioned": [
+    {
+     "id": "RHBA-2026:107373",
+     "synopsis": "OpenShift Container Platform 4.22 dpdk-base extras update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-03",
+     "url": "https://access.redhat.com/errata/RHBA-2026:107373"
+    },
+    {
+     "id": "RHBA-2026:106802",
+     "synopsis": "OpenShift installer binaries for OpenShift Container Platform 4.22.",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-02",
+     "url": "https://access.redhat.com/errata/RHBA-2026:106802"
+    },
     {
      "id": "RHBA-2026:105817",
      "synopsis": "OpenShift Container Platform 4.22 dpdk-base extras update",
@@ -18793,6 +18817,14 @@
    ],
    "unversioned": [
     {
+     "id": "RHBA-2026:107369",
+     "synopsis": "Advisory for publishing Helm 3.19.5.4 CVE fix release for OCP 4.18",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-03",
+     "url": "https://access.redhat.com/errata/RHBA-2026:107369"
+    },
+    {
      "id": "RHBA-2026:102649",
      "synopsis": "Red Hat OpenShift Container Platform 4.18 three month notice end of Extended Update Support Term 1",
      "kind": "bugfix",
@@ -28136,6 +28168,14 @@
    ],
    "unversioned": [
     {
+     "id": "RHSA-2026:107045",
+     "synopsis": "Logging for Red Hat OpenShift - 6.0.18",
+     "kind": "security",
+     "severity": "Critical",
+     "date": "2026-12-02",
+     "url": "https://access.redhat.com/errata/RHSA-2026:107045"
+    },
+    {
      "id": "RHBA-2026:104986",
      "synopsis": "OpenShift Container Platform 4.16 NUMA resources must-gather extras update",
      "kind": "bugfix",
@@ -36909,14 +36949,6 @@
        "url": "https://access.redhat.com/errata/RHBA-2024:0643"
       },
       {
-       "id": "RHBA-2024:0645",
-       "synopsis": "OpenShift Container Platform 4.14.11 packages and security update",
-       "kind": "bugfix",
-       "severity": "None",
-       "date": "2024-02-07",
-       "url": "https://access.redhat.com/errata/RHBA-2024:0645"
-      },
-      {
        "id": "RHSA-2024:0645",
        "synopsis": "Moderate: OpenShift Container Platform 4.14.11 packages and security update",
        "kind": "security",
@@ -36926,6 +36958,14 @@
        "items": [
         "runc: file descriptor leak \"Leaky Vessels\" (CVE-2024-21626)"
        ]
+      },
+      {
+       "id": "RHBA-2024:0645",
+       "synopsis": "OpenShift Container Platform 4.14.11 packages and security update",
+       "kind": "bugfix",
+       "severity": "None",
+       "date": "2024-02-07",
+       "url": "https://access.redhat.com/errata/RHBA-2024:0645"
       },
       {
        "id": "RHSA-2024:0642",
@@ -37522,6 +37562,14 @@
     }
    ],
    "unversioned": [
+    {
+     "id": "RHBA-2026:107374",
+     "synopsis": "OpenShift Container Platform 4.14 dpdk-base extras update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-03",
+     "url": "https://access.redhat.com/errata/RHBA-2026:107374"
+    },
     {
      "id": "RHBA-2026:104570",
      "synopsis": "OpenShift Container Platform 4.14 dpdk-base extras update",

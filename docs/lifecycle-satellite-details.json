@@ -1,7 +1,7 @@
 {
  "product": "satellite",
  "title": "Red Hat Satellite",
- "generated": "2026-12-02T02:00:34Z",
+ "generated": "2026-12-03T06:55:11Z",
  "minors": [
   {
    "minor": "6.19",
@@ -31,7 +31,8 @@
         "rubygem-katello: Fixes cross-tenant access and modification of Content View Filter rules (CVE-2026-81668).",
         "python3.12-pysequoia: Fixes cryptographic integrity compromise caused by key flag confusion (CVE-2026-42784).",
         "python3.12-pulp-rpm: Prevents distribution tree publishing from creating directories based on .treeinfo IDs (CVE-2026-103870).",
-        "candlepin: Fixes an authorization bypass caused by multiple @Verify hasAccess checks (CVE-2026-106471)."
+        "candlepin: Fixes an authorization bypass caused by multiple @Verify hasAccess checks (CVE-2026-106471).",
+        "python3.12-pulp-container: Registry credentials are reused across remotes in a worker (CVE-2026-103868)"
        ]
       }
      ]
@@ -1293,6 +1294,17 @@
     }
    ],
    "unversioned": [
+    {
+     "id": "RHSA-2026:107043",
+     "synopsis": "Moderate: Satellite 6.17 security update",
+     "kind": "security",
+     "severity": "Moderate",
+     "date": "2026-12-02",
+     "url": "https://access.redhat.com/errata/RHSA-2026:107043",
+     "items": [
+      "python-pulp-container: Registry credentials are reused across remotes in a worker (CVE-2026-103868)"
+     ]
+    },
     {
      "id": "RHSA-2026:103536",
      "synopsis": "Critical: Satellite 6.17 security update",
