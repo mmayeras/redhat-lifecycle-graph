@@ -1,8 +1,118 @@
 {
  "product": "satellite",
  "title": "Red Hat Satellite",
- "generated": "2026-12-03T06:55:11Z",
+ "generated": "2026-12-04T14:44:09Z",
  "minors": [
+  {
+   "minor": "6.20",
+   "release_notes_url": "https://docs.redhat.com/en/documentation/red_hat_satellite/6.20/html/release_notes/",
+   "zstreams": [
+    {
+     "version": "6.20.0",
+     "date": "2026-12-03",
+     "errata": [
+      {
+       "id": "RHEA-2026:107969",
+       "synopsis": "Satellite 6.20.0 new version release",
+       "kind": "enhancement",
+       "severity": "None",
+       "date": "2026-12-03",
+       "url": "https://access.redhat.com/errata/RHEA-2026:107969"
+      }
+     ]
+    }
+   ],
+   "unversioned": [],
+   "features": [
+    {
+     "area": "Overview",
+     "items": [
+      {
+       "t": "Advisories You can view all advisories, including security and bug fixes, for major and\u2026",
+       "d": ""
+      },
+      {
+       "t": "Major changes in Red Hat Satellite 6.20 This is a Limited Availability release",
+       "d": "For more information, see Section 1.3, \u201cSatellite Limited Availability release\u201d. Satellite 6.20 is the first containerized release of Satellite. It retains the same core architecture and codebase, but runs inside containers managed by Podman and Quadlets. For more information, see Section 1.4, \u201cKey containerization changes\u201d. Some features that you\u2026"
+      },
+      {
+       "t": "For a complete list of changes, see the sections later in these release notes",
+       "d": ""
+      },
+      {
+       "t": "Satellite Limited Availability release Satellite 6.20 is a Limited Availability release\u2026",
+       "d": "Satellite 6.20 Limited Availability is an optional supported release. The purpose of the Limited Availability program is to provide select customers early access to new containerized Satellite capabilities before they become generally available. Red Hat encourages customers in the Limited Availability program to test Satellite 6.20 and provide\u2026"
+      },
+      {
+       "t": "Key containerization changes Satellite 6.20 retains the same core architecture and\u2026",
+       "d": "The key change from previous versions is the containerized deployment model. Satellite services now run in Podman containers managed by systemd Quadlet, and you use the satellitectl utility to install, configure, and maintain your deployment. Important You do not need container expertise to install and operate Satellite"
+      },
+      {
+       "t": "Podman is a standard component of Red Hat Enterprise Linux",
+       "d": ""
+      },
+      {
+       "t": "Benefits that containerization brings to Satellite Replacing the previous RPM-based\u2026",
+       "d": "Satellite 6.20 uses Podman, a daemonless container engine, to run Satellite application services in containers. The systemd Quadlets provide declarative container management, integrating container lifecycle management with systemd service control. To install, configure, and maintain Satellite, you use the satellitectl command which deploys Podman\u2026"
+      },
+      {
+       "t": "What stays the same in containerized Satellite Despite the architectural change to\u2026",
+       "d": "Most of the user-facing workflows remain unchanged, including how to use the Satellite web UI, Hammer CLI, and Satellite REST API. Core Satellite functionality and features continue to be available and work as expected, with noted exceptions listed in these Release notes. Most system requirements remain consistent with previous releases."
+      },
+      {
+       "t": "What is changing in containerized Satellite While some management tools are changing, Red\u2026",
+       "d": "Learn about the key differences affecting day-to-day tasks so you can adapt to the updated workflows. Note Satellite documentation has been updated to reflect these changes. It provides comprehensive support to Satellite users so they can start using containerized Satellite right away. Key changes and major features in containerized Satellite\u2026"
+      },
+      {
+       "t": "Service management You no longer manage Satellite services through the satellite-maintain\u2026",
+       "d": "Instead, Satellite services are now managed directly through systemctl. For example, to start Satellite Server, use the systemctl start foreman.target command. To stop Satellite Server, use the systemctl stop foreman.target command. For more information, see Administer. Logging Container-aware logging requires new approaches for accessing and\u2026"
+      },
+      {
+       "t": "Features unavailable in Satellite 6.20 Satellite 6.20 is the first containerized release\u2026",
+       "d": "Some features available in RPM-based deployments require adaptation for containerized environments and as such are not yet available in Satellite"
+      },
+      {
+       "t": "The following features are not available in the Satellite 6.20 release",
+       "d": "Note that product documentation for these features is also unavailable in this release. Provisioning Provisioning"
+      }
+     ]
+    },
+    {
+     "area": "New features and enhancements",
+     "items": [
+      {
+       "t": "Host provisioning and management Purging audit records with foreman-rake Satellite\u2026",
+       "d": "The foreman-rake audits:expire command includes an optional environment variable, AUDITS_PURGE_INCLUDE_TEMPLATES that enables the deletion of audit records older than a specified number of days, including those related to ReportTemplate, Ptable, ProvisioningTemplate, and JobTemplate. As a result, database clutter is reduced, improving overall\u2026"
+      },
+      {
+       "t": "Red Hat Lightspeed New Force RHEL Lightspeed CLA connection setting to forward\u2026",
+       "d": "Enable this setting to use the command-line assistant powered by RHEL Lightspeed on hosts that are registered to a Satellite Server with Red Hat Lightspeed in Satellite. The setting is disabled by default and has no effect when Red Hat Lightspeed in Satellite is not enabled. To enable the setting, in the Satellite web UI, navigate to Administer >\u2026"
+      },
+      {
+       "t": "Web UI Redesigned Content credentials page The Content credentials page in the Satellite\u2026",
+       "d": "The page has been rewritten according to the Patternfly 5 design standard, which ensures a more consistent user experience with other redesigned web UI pages. Jira:SAT-21593 User interface components consolidated to PatternFly 5 Satellite consolidates a number of user interface components across Foreman and its plugins to PatternFly 5. Previously\u2026"
+      },
+      {
+       "t": "Installation and upgrade Email delivery method forced to SMTP, disabling sendmail\u2026",
+       "d": "Containerized environments do not support sendmail and require SMTP for outgoing email delivery. As a result, administrators cannot select sendmail as a delivery method, which prevents email delivery failures in containerized environments. Jira:SAT-40450 Satellite warns about Capsule features that it does not recognize With this update, Satellite\u2026"
+      },
+      {
+       "t": "Content management The distribution of PQC-signed content is supported You can use\u2026",
+       "d": "ML-DSA is a post-quantum cryptography (PQC) digital signature algorithm. This enhancement ensures that you can consume quantum-resistant content without changes to your Satellite workflows or infrastructure. Jira:SAT-36256 You can use sovereign CDN endpoints for your Red Hat CDN URL The geographically-aware cdn-eu.redhat.com and cd-us.redhat.com\u2026"
+      }
+     ]
+    },
+    {
+     "area": "Technology Preview features",
+     "items": [
+      {
+       "t": "Technology Preview features",
+       "d": "Explore Technology Preview features available in Red Hat Satellite 6.20. For information on Red Hat scope of support for Technology Preview features, see Technology Preview Features Support Scope."
+      }
+     ]
+    }
+   ]
+  },
   {
    "minor": "6.19",
    "release_notes_url": "https://docs.redhat.com/en/documentation/red_hat_satellite/6.19/html/release_notes/",

@@ -36,6 +36,7 @@
 
 | Version | GA | Full Support ends | Maintenance ends | Status |
 |---|---|---|---|---|
+| 2.8 | 2026-12-01 | 2027-02-01 | 2027-06-01 | Full Support |
 | 2.7 | 2026-08-11 | 2026-11-11 | 2027-03-11 | Maintenance |
 | 2.5 | 2025-12-08 | 2026-05-03 | 2027-04-21 | Maintenance |
 
@@ -293,7 +294,6 @@
 | Version | GA | Full Support ends | Maintenance ends | Status |
 |---|---|---|---|---|
 | 26.6 | 2026-06-03 | 2026-11-15 | 2027-05-15 | Maintenance |
-| 26.4 | 2025-10-30 | 2026-06-03 | 2026-12-03 | Maintenance |
 
 ## Red Hat Connectivity Link
 
@@ -390,4 +390,4 @@
 | 10.20 | 2025-10-22 | 2026-05-03 | 2027-04-21 | Maintenance |
 | 10.19 | 2025-07-17 | 2026-01-21 | 2026-12-17 | Maintenance |
 
-Generated 2026-12-03.
+Generated 2026-12-04.

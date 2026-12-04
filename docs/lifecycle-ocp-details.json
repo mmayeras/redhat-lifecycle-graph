@@ -1,7 +1,7 @@
 {
  "product": "ocp",
  "title": "OCP Lifecycle",
- "generated": "2026-12-03T06:49:29Z",
+ "generated": "2026-12-04T14:38:23Z",
  "minors": [
   {
    "minor": "5.0",
@@ -14549,6 +14549,14 @@
    ],
    "unversioned": [
     {
+     "id": "RHBA-2026:108010",
+     "synopsis": "Custom Metrics Autoscaler Operator for Red Hat OpenShift 2.20.2",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-03",
+     "url": "https://access.redhat.com/errata/RHBA-2026:108010"
+    },
+    {
      "id": "RHBA-2026:100495",
      "synopsis": "Advisory for publishing Helm 3.20.2.4 CVE fix release for OCP 4.19",
      "kind": "bugfix",
@@ -15944,6 +15952,83 @@
    "minor": "4.18",
    "release_notes_url": "https://docs.redhat.com/en/documentation/openshift_container_platform/4.18/html/release_notes/",
    "zstreams": [
+    {
+     "version": "4.18.61",
+     "date": "2026-12-03",
+     "errata": [
+      {
+       "id": "RHSA-2026:103508",
+       "synopsis": "Important: OpenShift Container Platform 4.18.61 bug fix and security update",
+       "kind": "security",
+       "severity": "Important",
+       "date": "2026-12-03",
+       "url": "https://access.redhat.com/errata/RHSA-2026:103508",
+       "items": [
+        "bind: BIND: Denial of Service via maliciously crafted DNSSEC-validated zone (CVE-2026-1519)",
+        "dnsmasq: NSEC bitmap parsing infinite loop (CVE-2026-4890)",
+        "dnsmasq: RRSIG rdlen underflow leading to heap OOB read (CVE-2026-4891)",
+        "dnsmasq: DHCPv6 CLID buffer overflow in helper process (CVE-2026-4892)",
+        "bind: BIND: Denial of Service via unbounded processing of crafted DNS messages (CVE-2026-19630)",
+        "bind: BIND: Denial of Service via malformed DNS64 responses (CVE-2026-19666)",
+        "bind9: bind: BIND 9: Denial of Service via 16-bit length truncation in DNS negative cache handling (CVE-2026-19667)",
+        "openssl: Heap Use-After-Free in OpenSSL PKCS7_verify() (CVE-2026-45447)",
+        "bind: BIND: Denial of Service via crafted DNSSEC reply (CVE-2026-80274)",
+        "libxml2: libxml2: Arbitrary code execution via stack-based buffer overflow in xmlSnprintfElements (CVE-2026-86140)",
+        "kernel: nvme-tcp: fix host memory disclosure on R2T for a read command (CVE-2026-89481)",
+        "kernel: scsi: qla2xxx: Bound rsp_info_len to avoid OOB sense-data read (CVE-2026-89846)",
+        "kernel: nvme/ioctl: check SUBMIT_IO with nvme_cmd_allowed() (CVE-2026-90227)",
+        "bind: bind: Arbitrary code execution via GSS-TSIG UDP message replay (CVE-2026-94300)",
+        "bind: bind: Denial of Service via assertion failure during redirect processing (CVE-2026-96888)",
+        "bind: bind: Denial of service via assertion failure in RPZ query processing (CVE-2026-97313)",
+        "kernel: netfilter: nf_conntrack: use get_unaligned_be32() in tcp_sack() (CVE-2026-97417)",
+        "urllib3: urllib3: Traffic interception via HTTPS proxy TLS configuration override (CVE-2026-97687)",
+        "urllib3: urllib3: Denial of Service via unbounded memory allocation in chunk parser (CVE-2026-97689)",
+        "kernel: kernel: privilege escalation via missing shared fragment flag in skb_zerocopy (CVE-2026-99284)"
+       ]
+      },
+      {
+       "id": "RHBA-2026:103511",
+       "synopsis": "OpenShift Container Platform 4.18.61 OLM Operators metadata update",
+       "kind": "bugfix",
+       "severity": "None",
+       "date": "2026-12-03",
+       "url": "https://access.redhat.com/errata/RHBA-2026:103511"
+      },
+      {
+       "id": "RHSA-2026:103507",
+       "synopsis": "Important: OpenShift Container Platform 4.18.61 packages and security update",
+       "kind": "security",
+       "severity": "Important",
+       "date": "2026-12-03",
+       "url": "https://access.redhat.com/errata/RHSA-2026:103507",
+       "items": [
+        "net/http/internal/http2: golang: golang.org/x/net: Go HTTP/2: Denial of Service via malformed SETTINGS_MAX_FRAME_SIZE frame (CVE-2026-33814)",
+        "Kubelet: CRI-O: kube-apiserver: Kubelet, CRI-O, kube-apiserver: Denial of Service via SPDY streaming code (CVE-2026-35469)",
+        "golang.org/x/net/idna: golang: net/http: golang.org/x/net/idna: Privilege escalation via incorrect Punycode label processing (CVE-2026-39821)"
+       ]
+      },
+      {
+       "id": "RHSA-2026:103509",
+       "synopsis": "OpenShift Container Platform 4.18.61 bug fix and security update",
+       "kind": "security",
+       "severity": "Important",
+       "date": "2026-12-03",
+       "url": "https://access.redhat.com/errata/RHSA-2026:103509"
+      },
+      {
+       "id": "RHSA-2026:103510",
+       "synopsis": "OpenShift Container Platform 4.18.61 security and extras update",
+       "kind": "security",
+       "severity": "Important",
+       "date": "2026-12-03",
+       "url": "https://access.redhat.com/errata/RHSA-2026:103510",
+       "items": [
+        "github.com/kubernetes-sigs/aws-efs-csi-driver: Amazon EFS CSI Driver: Unauthorized directory deletion via unverified access point ownership (CVE-2026-85781)",
+        "net/http/internal/http2: golang: golang.org/x/net: Go HTTP/2: Denial of Service via malformed SETTINGS_MAX_FRAME_SIZE frame (CVE-2026-33814)"
+       ]
+      }
+     ]
+    },
     {
      "version": "4.18.60",
      "date": "2026-11-06",
@@ -24630,6 +24715,62 @@
    "minor": "4.16",
    "release_notes_url": "https://docs.redhat.com/en/documentation/openshift_container_platform/4.16/html/release_notes/",
    "zstreams": [
+    {
+     "version": "4.16.76",
+     "date": "2026-12-03",
+     "errata": [
+      {
+       "id": "RHBA-2026:103814",
+       "synopsis": "OpenShift Container Platform 4.16.76 OLM Operators metadata update",
+       "kind": "bugfix",
+       "severity": "None",
+       "date": "2026-12-03",
+       "url": "https://access.redhat.com/errata/RHBA-2026:103814"
+      },
+      {
+       "id": "RHSA-2026:103811",
+       "synopsis": "Important: OpenShift Container Platform 4.16.76 bug fix and security update",
+       "kind": "security",
+       "severity": "Important",
+       "date": "2026-12-03",
+       "url": "https://access.redhat.com/errata/RHSA-2026:103811",
+       "items": [
+        "openssl: Heap Use-After-Free in OpenSSL PKCS7_verify() (CVE-2026-45447)",
+        "libxml2: libxml2: Arbitrary code execution via stack-based buffer overflow in xmlSnprintfElements (CVE-2026-86140)",
+        "kernel: scsi: qla2xxx: Bound rsp_info_len to avoid OOB sense-data read (CVE-2026-89846)",
+        "kernel: nvme/ioctl: check SUBMIT_IO with nvme_cmd_allowed() (CVE-2026-90227)",
+        "kernel: kernel: privilege escalation via missing shared fragment flag in skb_zerocopy (CVE-2026-99284)",
+        "setuptools: Path Traversal Vulnerability in setuptools PackageIndex (CVE-2025-47273)",
+        "openssl: OpenSSL: Denial of Service due to NULL pointer dereference in CMS EnvelopedData processing (CVE-2026-28390)",
+        "openssl: openssl: Information Disclosure from Uninitialized Memory via Invalid RSA Public Key (CVE-2026-31790)",
+        "libxml2: libxml2: Arbitrary code execution via heap-based buffer overflow (CVE-2026-86138)",
+        "libxml2: libxml2: Heap-based buffer overflow in xmlXPtrEval due to xpointer length saturation (CVE-2026-86142)",
+        "libxml2: libxml2: Data integrity issues due to integer overflow in write callbacks (CVE-2026-86143)",
+        "libxml2: libxml2: Information disclosure, SSRF, or denial of service due to improper parseFlags propagation. (CVE-2026-86144)"
+       ]
+      },
+      {
+       "id": "RHSA-2026:103812",
+       "synopsis": "OpenShift Container Platform 4.16.76 bug fix and security update",
+       "kind": "security",
+       "severity": "Important",
+       "date": "2026-12-03",
+       "url": "https://access.redhat.com/errata/RHSA-2026:103812"
+      },
+      {
+       "id": "RHSA-2026:103813",
+       "synopsis": "OpenShift Container Platform 4.16.76 security and extras update",
+       "kind": "security",
+       "severity": "Important",
+       "date": "2026-12-03",
+       "url": "https://access.redhat.com/errata/RHSA-2026:103813",
+       "items": [
+        "github.com/kubernetes-sigs/aws-efs-csi-driver: Amazon EFS CSI Driver: Unauthorized directory deletion via unverified access point ownership (CVE-2026-85781)",
+        "net/http/internal/http2: golang: golang.org/x/net: Go HTTP/2: Denial of Service via malformed SETTINGS_MAX_FRAME_SIZE frame (CVE-2026-33814)"
+       ]
+      }
+     ]
+    },
     {
      "version": "4.16.75",
      "date": "2026-11-06",
@@ -33821,6 +33962,71 @@
    "minor": "4.14",
    "release_notes_url": "https://docs.redhat.com/en/documentation/openshift_container_platform/4.14/html/release_notes/",
    "zstreams": [
+    {
+     "version": "4.14.79",
+     "date": "2026-12-03",
+     "errata": [
+      {
+       "id": "RHSA-2026:104057",
+       "synopsis": "Important: OpenShift Container Platform 4.14.79 bug fix and security update",
+       "kind": "security",
+       "severity": "Important",
+       "date": "2026-12-03",
+       "url": "https://access.redhat.com/errata/RHSA-2026:104057",
+       "items": [
+        "bind: BIND 9 server memory exhaustion during GSS-API TKEY negotiation (CVE-2026-3039)",
+        "dnsmasq: NSEC bitmap parsing infinite loop (CVE-2026-4890)",
+        "dnsmasq: RRSIG rdlen underflow leading to heap OOB read (CVE-2026-4891)",
+        "dnsmasq: DHCPv6 CLID buffer overflow in helper process (CVE-2026-4892)",
+        "bind: BIND: Denial of Service via specially crafted DNS messages (CVE-2026-5946)",
+        "bind: bind9: DNSSEC Validation Bypass via Out-of-Zone NSEC Next Field (CVE-2026-13321)",
+        "bind: BIND: Denial of Service via unbounded processing of crafted DNS messages (CVE-2026-19630)",
+        "bind: BIND: Denial of Service via malformed DNS64 responses (CVE-2026-19666)",
+        "bind9: bind: BIND 9: Denial of Service via 16-bit length truncation in DNS negative cache handling (CVE-2026-19667)",
+        "bind: BIND: Denial of Service via crafted DNSSEC reply (CVE-2026-80274)",
+        "libxml2: libxml2: Arbitrary code execution via stack-based buffer overflow in xmlSnprintfElements (CVE-2026-86140)",
+        "kernel: nvme-tcp: fix host memory disclosure on R2T for a read command (CVE-2026-89481)",
+        "bind: bind: Arbitrary code execution via GSS-TSIG UDP message replay (CVE-2026-94300)",
+        "bind: bind: Denial of Service via assertion failure during redirect processing (CVE-2026-96888)",
+        "bind: bind: Denial of service via assertion failure in RPZ query processing (CVE-2026-97313)",
+        "kernel: netfilter: nf_conntrack: use get_unaligned_be32() in tcp_sack() (CVE-2026-97417)",
+        "kernel: kernel: privilege escalation via missing shared fragment flag in skb_zerocopy (CVE-2026-99284)",
+        "dnsmasq: dnsmasq: heap buffer overflow in cache via NAME_ESCAPE expansion (CVE-2026-2291)",
+        "dnsmasq: Broken ECS source validation bypass (CVE-2026-4893)",
+        "bind: bind9: Incorrect acceptance of NSEC3 records (CVE-2026-10723)"
+       ]
+      },
+      {
+       "id": "RHBA-2026:104060",
+       "synopsis": "OpenShift Container Platform 4.14.79 OLM Operators metadata update",
+       "kind": "bugfix",
+       "severity": "None",
+       "date": "2026-12-03",
+       "url": "https://access.redhat.com/errata/RHBA-2026:104060"
+      },
+      {
+       "id": "RHSA-2026:104058",
+       "synopsis": "OpenShift Container Platform 4.14.79 bug fix and security update",
+       "kind": "security",
+       "severity": "Important",
+       "date": "2026-12-03",
+       "url": "https://access.redhat.com/errata/RHSA-2026:104058"
+      },
+      {
+       "id": "RHSA-2026:104059",
+       "synopsis": "OpenShift Container Platform 4.14.79 security and extras update",
+       "kind": "security",
+       "severity": "Important",
+       "date": "2026-12-03",
+       "url": "https://access.redhat.com/errata/RHSA-2026:104059",
+       "items": [
+        "github.com/kubernetes-sigs/aws-efs-csi-driver: Amazon EFS CSI Driver: Unauthorized directory deletion via unverified access point ownership (CVE-2026-85781)",
+        "google.golang.org/protobuf: golang-protobuf: Denial of Service via infinite loop when unmarshaling invalid JSON (CVE-2024-24786)",
+        "net/http/internal/http2: golang: golang.org/x/net: Go HTTP/2: Denial of Service via malformed SETTINGS_MAX_FRAME_SIZE frame (CVE-2026-33814)"
+       ]
+      }
+     ]
+    },
     {
      "version": "4.14.78",
      "date": "2026-11-06",
@@ -43924,6 +44130,44 @@
    "release_notes_url": "https://docs.redhat.com/en/documentation/openshift_container_platform/4.12/html/release_notes/",
    "zstreams": [
     {
+     "version": "4.12.104",
+     "date": "2026-12-03",
+     "errata": [
+      {
+       "id": "RHBA-2026:103516",
+       "synopsis": "OpenShift Container Platform 4.12.104 OLM Operators metadata update",
+       "kind": "bugfix",
+       "severity": "None",
+       "date": "2026-12-03",
+       "url": "https://access.redhat.com/errata/RHBA-2026:103516"
+      },
+      {
+       "id": "RHSA-2026:103513",
+       "synopsis": "Important: OpenShift Container Platform 4.12.104 bug fix and security update",
+       "kind": "security",
+       "severity": "Important",
+       "date": "2026-12-03",
+       "url": "https://access.redhat.com/errata/RHSA-2026:103513"
+      },
+      {
+       "id": "RHSA-2026:103514",
+       "synopsis": "OpenShift Container Platform 4.12.104 bug fix and security update",
+       "kind": "security",
+       "severity": "Important",
+       "date": "2026-12-03",
+       "url": "https://access.redhat.com/errata/RHSA-2026:103514"
+      },
+      {
+       "id": "RHSA-2026:103515",
+       "synopsis": "OpenShift Container Platform 4.12.104 security and extras update",
+       "kind": "security",
+       "severity": "Important",
+       "date": "2026-12-03",
+       "url": "https://access.redhat.com/errata/RHSA-2026:103515"
+      }
+     ]
+    },
+    {
      "version": "4.12.103",
      "date": "2026-11-09",
      "errata": [
@@ -48152,6 +48396,14 @@
     }
    ],
    "unversioned": [
+    {
+     "id": "RHBA-2026:107645",
+     "synopsis": "OpenShift Container Platform 4.12 ztp-site-generate container",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-03",
+     "url": "https://access.redhat.com/errata/RHBA-2026:107645"
+    },
     {
      "id": "RHBA-2026:102810",
      "synopsis": "OpenShift Container Platform 4.12 dpdk-base extras update",

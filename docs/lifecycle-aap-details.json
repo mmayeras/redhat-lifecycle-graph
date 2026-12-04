@@ -1,13 +1,21 @@
 {
  "product": "aap",
  "title": "AAP Lifecycle",
- "generated": "2026-12-03T06:53:04Z",
+ "generated": "2026-12-04T14:42:06Z",
  "minors": [
   {
    "minor": "2.7",
    "release_notes_url": "https://docs.redhat.com/en/documentation/red_hat_ansible_automation_platform/2.7/html/release_notes/",
    "zstreams": [],
    "unversioned": [
+    {
+     "id": "RHBA-2026:108032",
+     "synopsis": "Red Hat Ansible Automation Platform 2.7 Container Release Update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-03",
+     "url": "https://access.redhat.com/errata/RHBA-2026:108032"
+    },
     {
      "id": "RHBA-2026:103419",
      "synopsis": "Red Hat Ansible Automation Platform 2.7 Setup Bundle Release Update",
@@ -553,6 +561,14 @@
    "release_notes_url": "https://docs.redhat.com/en/documentation/red_hat_ansible_automation_platform/2.6/html/release_notes/",
    "zstreams": [],
    "unversioned": [
+    {
+     "id": "RHBA-2026:108031",
+     "synopsis": "Red Hat Ansible Automation Platform 2.6 Container Release Update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-03",
+     "url": "https://access.redhat.com/errata/RHBA-2026:108031"
+    },
     {
      "id": "RHSA-2026:100765",
      "synopsis": "Red Hat Ansible Automation Platform 2.6 Container Release Update",
@@ -4846,6 +4862,17 @@
    "zstreams": [],
    "unversioned": [
     {
+     "id": "RHBA-2026:107770",
+     "synopsis": "Red Hat Ansible Automation Platform 2.4 Setup Bundle Release Update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-03",
+     "url": "https://access.redhat.com/errata/RHBA-2026:107770",
+     "items": [
+      "Containers: RHBA-2026:106305"
+     ]
+    },
+    {
      "id": "RHBA-2026:106305",
      "synopsis": "Red Hat Ansible Automation Platform 2.4 Container Release Update",
      "kind": "bugfix",
@@ -8196,6 +8223,14 @@
    "zstreams": [],
    "unversioned": [
     {
+     "id": "RHBA-2026:107942",
+     "synopsis": "Ansible automation portal (Technology Preview)",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-03",
+     "url": "https://access.redhat.com/errata/RHBA-2026:107942"
+    },
+    {
      "id": "RHBA-2026:106892",
      "synopsis": "Ansible automation portal Red Hat Enterprise Linux Images",
      "kind": "bugfix",
@@ -10543,6 +10578,14 @@
     }
    ],
    "unversioned": [
+    {
+     "id": "RHSA-2026:107681",
+     "synopsis": "Ansible automation portal (Technology Preview)",
+     "kind": "security",
+     "severity": "Important",
+     "date": "2026-12-03",
+     "url": "https://access.redhat.com/errata/RHSA-2026:107681"
+    },
     {
      "id": "RHSA-2026:106859",
      "synopsis": "Ansible automation portal Red Hat Enterprise Linux Images",
