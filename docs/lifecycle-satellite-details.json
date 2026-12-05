@@ -1,7 +1,7 @@
 {
  "product": "satellite",
  "title": "Red Hat Satellite",
- "generated": "2026-12-04T14:44:09Z",
+ "generated": "2026-12-05T15:34:01Z",
  "minors": [
   {
    "minor": "6.20",
@@ -33,7 +33,7 @@
       },
       {
        "t": "Major changes in Red Hat Satellite 6.20 This is a Limited Availability release",
-       "d": "For more information, see Section 1.3, \u201cSatellite Limited Availability release\u201d. Satellite 6.20 is the first containerized release of Satellite. It retains the same core architecture and codebase, but runs inside containers managed by Podman and Quadlets. For more information, see Section 1.4, \u201cKey containerization changes\u201d. Some features that you\u2026"
+       "d": "For more information, see Section 1.3, \u201cSatellite Limited Availability release\u201d. Satellite 6.20 is the first containerized release of Satellite. It retains the same core architecture and codebase, but runs inside containers managed by Podman. For more information, see Section 1.4, \u201cKey containerization changes\u201d. Some features that you are familiar\u2026"
       },
       {
        "t": "For a complete list of changes, see the sections later in these release notes",
@@ -45,7 +45,7 @@
       },
       {
        "t": "Key containerization changes Satellite 6.20 retains the same core architecture and\u2026",
-       "d": "The key change from previous versions is the containerized deployment model. Satellite services now run in Podman containers managed by systemd Quadlet, and you use the satellitectl utility to install, configure, and maintain your deployment. Important You do not need container expertise to install and operate Satellite"
+       "d": "The key change from previous versions is the containerized deployment model. Satellite services now run in Podman containers, and you use the satellitectl utility to install, configure, and maintain your deployment. Important You do not need container expertise to install and operate Satellite"
       },
       {
        "t": "Podman is a standard component of Red Hat Enterprise Linux",
@@ -53,7 +53,7 @@
       },
       {
        "t": "Benefits that containerization brings to Satellite Replacing the previous RPM-based\u2026",
-       "d": "Satellite 6.20 uses Podman, a daemonless container engine, to run Satellite application services in containers. The systemd Quadlets provide declarative container management, integrating container lifecycle management with systemd service control. To install, configure, and maintain Satellite, you use the satellitectl command which deploys Podman\u2026"
+       "d": "Satellite 6.20 uses Podman, a container engine, to run Satellite application services in containers. systemd generates service units from declarative Podman configuration files, integrating container lifecycle management with systemd service control. Containerization provides several key benefits for Satellite deployments: Isolated application\u2026"
       },
       {
        "t": "What stays the same in containerized Satellite Despite the architectural change to\u2026",
@@ -73,7 +73,7 @@
       },
       {
        "t": "The following features are not available in the Satellite 6.20 release",
-       "d": "Note that product documentation for these features is also unavailable in this release. Provisioning Provisioning"
+       "d": "Note that product documentation for these features is also unavailable in this release. Provisioning Provisioning of hosts Host and configuration management Puppet and OpenVox integrations, including configuration management Security"
       }
      ]
     },
