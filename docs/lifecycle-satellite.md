@@ -7,4 +7,4 @@
 | 6.18 | 2025-11-04 | 2026-05-06 | 2027-05-31 | - | Maintenance |
 | 6.16 | 2024-11-05 | 2025-05-31 | 2026-05-31 | 2027-05-31 | EUS-1 |
 
-Generated 2026-12-05. Source: <https://access.redhat.com/support/policy/updates/satellite>
+Generated 2026-12-06. Source: <https://access.redhat.com/support/policy/updates/satellite>

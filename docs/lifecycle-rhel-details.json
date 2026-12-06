@@ -1,13 +1,62 @@
 {
  "product": "rhel",
  "title": "RHEL Lifecycle",
- "generated": "2026-12-05T15:31:34Z",
+ "generated": "2026-12-06T15:33:02Z",
  "minors": [
   {
    "minor": "10",
    "release_notes_url": "",
    "zstreams": [],
    "unversioned": [
+    {
+     "id": "RHSA-2026:109167",
+     "synopsis": "Critical: kernel security, bug fix, and enhancement update",
+     "kind": "security",
+     "severity": "Critical",
+     "date": "2026-12-05",
+     "url": "https://access.redhat.com/errata/RHSA-2026:109167",
+     "items": [
+      "kernel: net: pull headers in qdisc_pkt_len_segs_init() (CVE-2026-53091)",
+      "kernel: dm-integrity: don't increment hash_offset twice (CVE-2026-72099)",
+      "kernel: net/iucv: filter frames in afiucv_hs_rcv() by ingress device (CVE-2026-81003)",
+      "kernel: PCI/sysfs: Add lockdown checks to legacy I/O and memory handlers (CVE-2026-90315)",
+      "kernel: kernel: Firewall bypass via IPv6 fragment header offset truncation (CVE-2026-139281)",
+      "[ice] Intermittent ptp failures on GNR-D with two ptp4l instances [rhel-10.0.z] (JIRA:RHEL-148167)",
+      "kernel: net: pull headers in qdisc_pkt_len_segs_init() [rhel-10.0.z] (JIRA:RHEL-188234)",
+      "kernel: dm-integrity: don't increment hash_offset twice [rhel-10.0.z] (JIRA:RHEL-257765)",
+      "kernel: PCI/sysfs: Add lockdown checks to legacy I/O and memory handlers [rhel-10.0.z] (JIRA:RHEL-267080)"
+     ]
+    },
+    {
+     "id": "RHSA-2026:109164",
+     "synopsis": "Critical: kernel security, bug fix, and enhancement update",
+     "kind": "security",
+     "severity": "Critical",
+     "date": "2026-12-05",
+     "url": "https://access.redhat.com/errata/RHSA-2026:109164",
+     "items": [
+      "kernel: ceph: fix memory leak in ceph_mds_auth_match() (CVE-2025-21737)",
+      "kernel: net: usb: qmi_wwan: initialize MAC header offset in qmimux_rx_fixup (CVE-2025-68192)",
+      "kernel: libceph: prevent potential out-of-bounds writes in handle_auth_session_key() (CVE-2025-68284)",
+      "kernel: ceph: only d_add() negative dentries when they are unhashed (CVE-2026-46052)",
+      "kernel: libceph: Fix slab-out-of-bounds access in auth message processing (CVE-2026-46119)",
+      "kernel: libceph: Fix potential null-ptr-deref in decode_choose_args() (CVE-2026-52957)",
+      "kernel: libceph: Fix potential out-of-bounds access in __ceph_x_decrypt() (CVE-2026-52956)",
+      "kernel: tcp: restrict SO_ATTACH_FILTER to priv users (CVE-2026-53236)",
+      "kernel: ALSA: caiaq: fix out-of-bounds read in the Traktor Kontrol S4 input parser (CVE-2026-64487)",
+      "kernel: ethtool: tsconfig: fix missing ethnl_ops_complete() (CVE-2026-64526)",
+      "kernel: net: gro: fix double aggregation of flush-marked skbs (CVE-2026-68136)",
+      "kernel: mac802154: llsec: reject frames shorter than the authentication tag (CVE-2026-68125)",
+      "kernel: libceph: refresh auth->authorizer_buf{,_len} after authorizer update (CVE-2026-68156)",
+      "kernel: net/iucv: take a reference on the socket found in afiucv_hs_rcv() (CVE-2026-68397)",
+      "kernel: ceph: fix pre-auth out-of-bounds read on snaptrace in ceph_handle_caps() (CVE-2026-68160)",
+      "kernel: libceph: Fix multiplication overflow in decode_new_up_state_weight() (CVE-2026-68158)",
+      "kernel: ieee802154: admin-gate legacy LLSEC dump operations (CVE-2026-72049)",
+      "kernel: veth: convert frag_list skbs before running XDP (CVE-2026-74476)",
+      "kernel: mac802154: fix netdev use-after-free in beacon worker (CVE-2026-74661)",
+      "kernel: macvlan: inherit needed_headroom and needed_tailroom from lowerdev (CVE-2026-74743)"
+     ]
+    },
     {
      "id": "RHSA-2026:108008",
      "synopsis": "Red Hat Directory Server 13.3 container image update",
@@ -19683,17 +19732,6 @@
      ]
     },
     {
-     "id": "RHBA-2026:67599",
-     "synopsis": "nmstate bug fix and enhancement update",
-     "kind": "bugfix",
-     "severity": "None",
-     "date": "2026-09-15",
-     "url": "https://access.redhat.com/errata/RHBA-2026:67599",
-     "items": [
-      "nmstate: ignore IP addresses with non-kernel IFA_PROTO when preserving IP stack [rhel-10.2.z] (JIRA:RHEL-253627)"
-     ]
-    },
-    {
      "id": "RHBA-2026:67597",
      "synopsis": "fence-agents bug fix and enhancement update",
      "kind": "bugfix",
@@ -19716,6 +19754,17 @@
      ]
     },
     {
+     "id": "RHBA-2026:67599",
+     "synopsis": "nmstate bug fix and enhancement update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-09-15",
+     "url": "https://access.redhat.com/errata/RHBA-2026:67599",
+     "items": [
+      "nmstate: ignore IP addresses with non-kernel IFA_PROTO when preserving IP stack [rhel-10.2.z] (JIRA:RHEL-253627)"
+     ]
+    },
+    {
      "id": "RHBA-2026:67596",
      "synopsis": "gdm and gnome-shell bug fix and enhancement update",
      "kind": "bugfix",
@@ -19726,17 +19775,6 @@
       "Backport passwordless authentication final state to RHEL 10.2 (gnome-shell) (JIRA:RHEL-253707)",
       "Crash in GDM when managing ActUser from AccountsService (RHEL-10.2) (JIRA:RHEL-253934)",
       "Backport passwordless authentication final state to RHEL 10.2 (gdm) (JIRA:RHEL-254767)"
-     ]
-    },
-    {
-     "id": "RHBA-2026:67591",
-     "synopsis": "rh-podman-desktop bug fix and enhancement update",
-     "kind": "bugfix",
-     "severity": "None",
-     "date": "2026-09-15",
-     "url": "https://access.redhat.com/errata/RHBA-2026:67591",
-     "items": [
-      "Release RH Podman Desktop 1.2.0 to RHEL 10.2 Extensions (JIRA:RHEL-246458)"
      ]
     },
     {
@@ -19762,14 +19800,14 @@
      ]
     },
     {
-     "id": "RHBA-2026:67590",
-     "synopsis": "cairo bug fix and enhancement update",
+     "id": "RHBA-2026:67591",
+     "synopsis": "rh-podman-desktop bug fix and enhancement update",
      "kind": "bugfix",
      "severity": "None",
      "date": "2026-09-15",
-     "url": "https://access.redhat.com/errata/RHBA-2026:67590",
+     "url": "https://access.redhat.com/errata/RHBA-2026:67591",
      "items": [
-      "PDF printing fails due to Cairo library bug in RHEL 10 (rhbz#2330100) [rhel-10.2.z] (JIRA:RHEL-238394)"
+      "Release RH Podman Desktop 1.2.0 to RHEL 10.2 Extensions (JIRA:RHEL-246458)"
      ]
     },
     {
@@ -19782,6 +19820,17 @@
      "items": [
       "RHEL-10.2-Z Do not show sentence of improving RH services for disconnected CLA (JIRA:RHEL-236872)",
       "RHEL-10.2.Z Update CLA to align with updated Marketing strategy regarding Lightspeed brand (JIRA:RHEL-236899)"
+     ]
+    },
+    {
+     "id": "RHBA-2026:67590",
+     "synopsis": "cairo bug fix and enhancement update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-09-15",
+     "url": "https://access.redhat.com/errata/RHBA-2026:67590",
+     "items": [
+      "PDF printing fails due to Cairo library bug in RHEL 10 (rhbz#2330100) [rhel-10.2.z] (JIRA:RHEL-238394)"
      ]
     },
     {
@@ -21584,6 +21633,17 @@
      ]
     },
     {
+     "id": "RHSA-2026:65132",
+     "synopsis": "Moderate: edk2 security update",
+     "kind": "security",
+     "severity": "Moderate",
+     "date": "2026-09-08",
+     "url": "https://access.redhat.com/errata/RHSA-2026:65132",
+     "items": [
+      "openssl: Out-of-bounds read & write in RFC 3211 KEK Unwrap (CVE-2025-9230)"
+     ]
+    },
+    {
      "id": "RHBA-2026:65133",
      "synopsis": "rust-bootupd bug fix and enhancement update",
      "kind": "bugfix",
@@ -21601,17 +21661,6 @@
      "severity": "None",
      "date": "2026-09-08",
      "url": "https://access.redhat.com/errata/RHBA-2026:65134"
-    },
-    {
-     "id": "RHSA-2026:65132",
-     "synopsis": "Moderate: edk2 security update",
-     "kind": "security",
-     "severity": "Moderate",
-     "date": "2026-09-08",
-     "url": "https://access.redhat.com/errata/RHSA-2026:65132",
-     "items": [
-      "openssl: Out-of-bounds read & write in RFC 3211 KEK Unwrap (CVE-2025-9230)"
-     ]
     },
     {
      "id": "RHSA-2026:65123",
@@ -33790,17 +33839,6 @@
      ]
     },
     {
-     "id": "RHBA-2026:39299",
-     "synopsis": "microcode_ctl bug fix and enhancement update",
-     "kind": "bugfix",
-     "severity": "None",
-     "date": "2026-07-14",
-     "url": "https://access.redhat.com/errata/RHBA-2026:39299",
-     "items": [
-      "[RHEL 10.2.z] Update Intel CPU microcode to the latest version (JIRA:RHEL-176251)"
-     ]
-    },
-    {
      "id": "RHSA-2026:39302",
      "synopsis": "Moderate: cups security update",
      "kind": "security",
@@ -33831,6 +33869,17 @@
      "url": "https://access.redhat.com/errata/RHBA-2026:39301",
      "items": [
       "[libusb1] update to the upstream version 1.0.30 [rhel-10.2.z] (JIRA:RHEL-183223)"
+     ]
+    },
+    {
+     "id": "RHBA-2026:39299",
+     "synopsis": "microcode_ctl bug fix and enhancement update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-07-14",
+     "url": "https://access.redhat.com/errata/RHBA-2026:39299",
+     "items": [
+      "[RHEL 10.2.z] Update Intel CPU microcode to the latest version (JIRA:RHEL-176251)"
      ]
     },
     {
@@ -44522,17 +44571,6 @@
      ]
     },
     {
-     "id": "RHBA-2026:19052",
-     "synopsis": "rust-bootupd bug fix and enhancement update",
-     "kind": "bugfix",
-     "severity": "None",
-     "date": "2026-05-19",
-     "url": "https://access.redhat.com/errata/RHBA-2026:19052",
-     "items": [
-      "bootupd - Backport https://github.com/coreos/bootupd/pull/1068 [rhel-10.2.z] (JIRA:RHEL-168653)"
-     ]
-    },
-    {
      "id": "RHBA-2026:19048",
      "synopsis": "iperf3 bug fix and enhancement update",
      "kind": "bugfix",
@@ -44541,6 +44579,17 @@
      "url": "https://access.redhat.com/errata/RHBA-2026:19048",
      "items": [
       "iperf3 authentication no longer works with the new openssl (JIRA:RHEL-151876)"
+     ]
+    },
+    {
+     "id": "RHBA-2026:19052",
+     "synopsis": "rust-bootupd bug fix and enhancement update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-05-19",
+     "url": "https://access.redhat.com/errata/RHBA-2026:19052",
+     "items": [
+      "bootupd - Backport https://github.com/coreos/bootupd/pull/1068 [rhel-10.2.z] (JIRA:RHEL-168653)"
      ]
     },
     {
@@ -46747,20 +46796,20 @@
      "url": "https://access.redhat.com/errata/RHBA-2026:18383"
     },
     {
-     "id": "RHBA-2026:18384",
-     "synopsis": "llhttp bug fix and enhancement update",
-     "kind": "bugfix",
-     "severity": "None",
-     "date": "2026-05-19",
-     "url": "https://access.redhat.com/errata/RHBA-2026:18384"
-    },
-    {
      "id": "RHBA-2026:18382",
      "synopsis": "WALinuxAgent bug fix and enhancement update",
      "kind": "bugfix",
      "severity": "None",
      "date": "2026-05-19",
      "url": "https://access.redhat.com/errata/RHBA-2026:18382"
+    },
+    {
+     "id": "RHBA-2026:18384",
+     "synopsis": "llhttp bug fix and enhancement update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-05-19",
+     "url": "https://access.redhat.com/errata/RHBA-2026:18384"
     },
     {
      "id": "RHBA-2026:18385",
@@ -46819,14 +46868,6 @@
      "url": "https://access.redhat.com/errata/RHBA-2026:18376"
     },
     {
-     "id": "RHBA-2026:18373",
-     "synopsis": "bpftrace bug fix and enhancement update",
-     "kind": "bugfix",
-     "severity": "None",
-     "date": "2026-05-19",
-     "url": "https://access.redhat.com/errata/RHBA-2026:18373"
-    },
-    {
      "id": "RHBA-2026:18375",
      "synopsis": "rsyslog bug fix and enhancement update",
      "kind": "bugfix",
@@ -46841,6 +46882,14 @@
      "severity": "None",
      "date": "2026-05-19",
      "url": "https://access.redhat.com/errata/RHBA-2026:18374"
+    },
+    {
+     "id": "RHBA-2026:18373",
+     "synopsis": "bpftrace bug fix and enhancement update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-05-19",
+     "url": "https://access.redhat.com/errata/RHBA-2026:18373"
     },
     {
      "id": "RHBA-2026:18369",
@@ -48475,20 +48524,20 @@
      "url": "https://access.redhat.com/errata/RHBA-2026:18170"
     },
     {
-     "id": "RHBA-2026:18169",
-     "synopsis": "kexec-tools bug fix and enhancement update",
-     "kind": "bugfix",
-     "severity": "None",
-     "date": "2026-05-19",
-     "url": "https://access.redhat.com/errata/RHBA-2026:18169"
-    },
-    {
      "id": "RHBA-2026:18171",
      "synopsis": "makedumpfile bug fix and enhancement update",
      "kind": "bugfix",
      "severity": "None",
      "date": "2026-05-19",
      "url": "https://access.redhat.com/errata/RHBA-2026:18171"
+    },
+    {
+     "id": "RHBA-2026:18169",
+     "synopsis": "kexec-tools bug fix and enhancement update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-05-19",
+     "url": "https://access.redhat.com/errata/RHBA-2026:18169"
     },
     {
      "id": "RHBA-2026:18166",
@@ -48539,6 +48588,21 @@
      "url": "https://access.redhat.com/errata/RHBA-2026:18163"
     },
     {
+     "id": "RHSA-2026:18160",
+     "synopsis": "Moderate: libssh security update",
+     "kind": "security",
+     "severity": "Moderate",
+     "date": "2026-05-19",
+     "url": "https://access.redhat.com/errata/RHSA-2026:18160",
+     "items": [
+      "libssh: Buffer underflow in ssh_get_hexa() on invalid input (CVE-2026-0966)",
+      "libssh: Improper sanitation of paths received from SCP servers (CVE-2026-0964)",
+      "libssh: libssh: Denial of Service via improper configuration file handling (CVE-2026-0965)",
+      "libssh: libssh: Denial of Service via inefficient regular expression processing (CVE-2026-0967)",
+      "libssh: libssh: Denial of Service due to malformed SFTP message (CVE-2026-0968)"
+     ]
+    },
+    {
      "id": "RHBA-2026:18161",
      "synopsis": "policycoreutils bug fix and enhancement update",
      "kind": "bugfix",
@@ -48555,21 +48619,6 @@
      "url": "https://access.redhat.com/errata/RHSA-2026:18162",
      "items": [
       "iputils: iputils integer overflow (CVE-2025-48964)"
-     ]
-    },
-    {
-     "id": "RHSA-2026:18160",
-     "synopsis": "Moderate: libssh security update",
-     "kind": "security",
-     "severity": "Moderate",
-     "date": "2026-05-19",
-     "url": "https://access.redhat.com/errata/RHSA-2026:18160",
-     "items": [
-      "libssh: Buffer underflow in ssh_get_hexa() on invalid input (CVE-2026-0966)",
-      "libssh: Improper sanitation of paths received from SCP servers (CVE-2026-0964)",
-      "libssh: libssh: Denial of Service via improper configuration file handling (CVE-2026-0965)",
-      "libssh: libssh: Denial of Service via inefficient regular expression processing (CVE-2026-0967)",
-      "libssh: libssh: Denial of Service due to malformed SFTP message (CVE-2026-0968)"
      ]
     },
     {
@@ -50631,28 +50680,6 @@
      ]
     },
     {
-     "id": "RHBA-2026:13652",
-     "synopsis": "libdnf bug fix and enhancement update",
-     "kind": "bugfix",
-     "severity": "None",
-     "date": "2026-05-05",
-     "url": "https://access.redhat.com/errata/RHBA-2026:13652",
-     "items": [
-      "[rhel-10.1.z] libdnf fails to import multiple keys from a single file (JIRA:RHEL-156041)"
-     ]
-    },
-    {
-     "id": "RHBA-2026:13649",
-     "synopsis": "grub2 bug fix and enhancement update",
-     "kind": "bugfix",
-     "severity": "None",
-     "date": "2026-05-05",
-     "url": "https://access.redhat.com/errata/RHBA-2026:13649",
-     "items": [
-      "[HPE 10.2 Bug] memory bug in GRUB 2.12 causing BIOS ASSERT [rhel-10.1.z] (JIRA:RHEL-155287)"
-     ]
-    },
-    {
      "id": "RHSA-2026:13651",
      "synopsis": "Moderate: systemd security update",
      "kind": "security",
@@ -50686,26 +50713,25 @@
      ]
     },
     {
-     "id": "RHSA-2026:13643",
-     "synopsis": "Important: osbuild-composer security update",
-     "kind": "security",
-     "severity": "Important",
-     "date": "2026-05-05",
-     "url": "https://access.redhat.com/errata/RHSA-2026:13643",
-     "items": [
-      "net/url: Incorrect parsing of IPv6 host literals in net/url (CVE-2026-25679)"
-     ]
-    },
-    {
-     "id": "RHBA-2026:13645",
-     "synopsis": "passt bug fix and enhancement update",
+     "id": "RHBA-2026:13652",
+     "synopsis": "libdnf bug fix and enhancement update",
      "kind": "bugfix",
      "severity": "None",
      "date": "2026-05-05",
-     "url": "https://access.redhat.com/errata/RHBA-2026:13645",
+     "url": "https://access.redhat.com/errata/RHBA-2026:13652",
      "items": [
-      "FIN_WAIT2 sockets remain open indefinitely when using rootless Podman with pasta [rhel-10.1.z] (JIRA:RHEL-169634)",
-      "passt crashes with \"ASSERTION FAILED in conn_at_sidx (tcp.c:432): flow->f.type == FLOW_TCP [rhel-10.1.z] (JIRA:RHEL-169974)"
+      "[rhel-10.1.z] libdnf fails to import multiple keys from a single file (JIRA:RHEL-156041)"
+     ]
+    },
+    {
+     "id": "RHBA-2026:13649",
+     "synopsis": "grub2 bug fix and enhancement update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-05-05",
+     "url": "https://access.redhat.com/errata/RHBA-2026:13649",
+     "items": [
+      "[HPE 10.2 Bug] memory bug in GRUB 2.12 causing BIOS ASSERT [rhel-10.1.z] (JIRA:RHEL-155287)"
      ]
     },
     {
@@ -50732,27 +50758,37 @@
      ]
     },
     {
-     "id": "RHBA-2026:13645",
-     "synopsis": "passt bug fix and enhancement update",
-     "kind": "bugfix",
-     "severity": "None",
-     "date": "2026-05-05",
-     "url": "https://access.redhat.com/errata/RHBA-2026:13645",
-     "items": [
-      "FIN_WAIT2 sockets remain open indefinitely when using rootless Podman with pasta [rhel-10.1.z] (JIRA:RHEL-169634)",
-      "passt crashes with \"ASSERTION FAILED in conn_at_sidx (tcp.c:432): flow->f.type == FLOW_TCP [rhel-10.1.z] (JIRA:RHEL-169974)"
-     ]
-    },
-    {
-     "id": "RHSA-2026:13641",
-     "synopsis": "Moderate: python-tornado security update",
+     "id": "RHSA-2026:13644",
+     "synopsis": "Moderate: corosync security update",
      "kind": "security",
      "severity": "Moderate",
      "date": "2026-05-05",
-     "url": "https://access.redhat.com/errata/RHSA-2026:13641",
+     "url": "https://access.redhat.com/errata/RHSA-2026:13644",
      "items": [
-      "tornado-python: Tornado: Denial of Service via large multipart bodies (CVE-2026-31958)",
-      "tornado: Tornado: Cookie attribute injection due to improper handling of cookie arguments (CVE-2026-35536)"
+      "corosync: Corosync: Denial of Service and information disclosure via crafted UDP packet (CVE-2026-35091)",
+      "corosync: Corosync: Denial of Service via integer overflow in join message validation (CVE-2026-35092)"
+     ]
+    },
+    {
+     "id": "RHBA-2026:13647",
+     "synopsis": "libguestfs bug fix and enhancement update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-05-05",
+     "url": "https://access.redhat.com/errata/RHBA-2026:13647",
+     "items": [
+      "virt-v2v with sun partition table and Veritas storage failed with: parted exited with status 1: Warning: The disk CHS geometry reported by the operating system does not match the geometry stored on the disk label [rhel-10.1.z] (JIRA:RHEL-169224)"
+     ]
+    },
+    {
+     "id": "RHBA-2026:13646",
+     "synopsis": "virt-v2v bug fix and enhancement update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-05-05",
+     "url": "https://access.redhat.com/errata/RHBA-2026:13646",
+     "items": [
+      "Stop using xfs_repair -m because memory required scales with filesystem size and has sharp edges [rhel-10.1.z] (JIRA:RHEL-169173)"
      ]
     },
     {
@@ -50767,14 +50803,15 @@
      ]
     },
     {
-     "id": "RHBA-2026:13639",
-     "synopsis": "grub2 bug fix and enhancement update",
-     "kind": "bugfix",
-     "severity": "None",
+     "id": "RHSA-2026:13641",
+     "synopsis": "Moderate: python-tornado security update",
+     "kind": "security",
+     "severity": "Moderate",
      "date": "2026-05-05",
-     "url": "https://access.redhat.com/errata/RHBA-2026:13639",
+     "url": "https://access.redhat.com/errata/RHSA-2026:13641",
      "items": [
-      "Update GRUB signing cert to 802 - rhel-10.0 (JIRA:RHEL-129293)"
+      "tornado-python: Tornado: Denial of Service via large multipart bodies (CVE-2026-31958)",
+      "tornado: Tornado: Cookie attribute injection due to improper handling of cookie arguments (CVE-2026-35536)"
      ]
     },
     {
@@ -50800,15 +50837,14 @@
      ]
     },
     {
-     "id": "RHBA-2026:13636",
-     "synopsis": "pacemaker bug fix and enhancement update",
+     "id": "RHBA-2026:13639",
+     "synopsis": "grub2 bug fix and enhancement update",
      "kind": "bugfix",
      "severity": "None",
      "date": "2026-05-05",
-     "url": "https://access.redhat.com/errata/RHBA-2026:13636",
+     "url": "https://access.redhat.com/errata/RHBA-2026:13639",
      "items": [
-      "Fatal error message in SBD service [rhel-10.0.z] (JIRA:RHEL-134512)",
-      "Avoid \"shutdown\" node attribute persisting after shutdown [rhel-10.0.z] (JIRA:RHEL-135092)"
+      "Update GRUB signing cert to 802 - rhel-10.0 (JIRA:RHEL-129293)"
      ]
     },
     {
@@ -50821,6 +50857,18 @@
      "items": [
       "[RHEL 10]snp guest fail to boot with hugepage [rhel-10.0.z] (JIRA:RHEL-129548)",
       "Live migration after workload update fails with operation failed: guest CPU doesn't match specification: missing features: pdcm [rhel-10] (JIRA:RHEL-135454)"
+     ]
+    },
+    {
+     "id": "RHBA-2026:13636",
+     "synopsis": "pacemaker bug fix and enhancement update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-05-05",
+     "url": "https://access.redhat.com/errata/RHBA-2026:13636",
+     "items": [
+      "Fatal error message in SBD service [rhel-10.0.z] (JIRA:RHEL-134512)",
+      "Avoid \"shutdown\" node attribute persisting after shutdown [rhel-10.0.z] (JIRA:RHEL-135092)"
      ]
     },
     {
@@ -53919,20 +53967,20 @@
      "url": "https://access.redhat.com/errata/RHBA-2026:8143"
     },
     {
-     "id": "RHBA-2026:8141",
-     "synopsis": "New Application Stream container images",
-     "kind": "bugfix",
-     "severity": "None",
-     "date": "2026-04-14",
-     "url": "https://access.redhat.com/errata/RHBA-2026:8141"
-    },
-    {
      "id": "RHBA-2026:8142",
      "synopsis": "New Application Stream container images",
      "kind": "bugfix",
      "severity": "None",
      "date": "2026-04-14",
      "url": "https://access.redhat.com/errata/RHBA-2026:8142"
+    },
+    {
+     "id": "RHBA-2026:8141",
+     "synopsis": "New Application Stream container images",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-04-14",
+     "url": "https://access.redhat.com/errata/RHBA-2026:8141"
     },
     {
      "id": "RHBA-2026:8133",
@@ -53971,17 +54019,6 @@
      ]
     },
     {
-     "id": "RHBA-2026:8091",
-     "synopsis": "NetworkManager bug fix and enhancement update",
-     "kind": "bugfix",
-     "severity": "None",
-     "date": "2026-04-14",
-     "url": "https://access.redhat.com/errata/RHBA-2026:8091",
-     "items": [
-      "bond: option lacp_active: mode dependency failed, not supported in mode active-backup(1) [rhel-10.0.z] (JIRA:RHEL-154246)"
-     ]
-    },
-    {
      "id": "RHBA-2026:8089",
      "synopsis": "fwupd-efi bug fix and enhancement update",
      "kind": "bugfix",
@@ -54004,14 +54041,14 @@
      ]
     },
     {
-     "id": "RHBA-2026:8086",
-     "synopsis": "nmstate bug fix and enhancement update",
+     "id": "RHBA-2026:8091",
+     "synopsis": "NetworkManager bug fix and enhancement update",
      "kind": "bugfix",
      "severity": "None",
      "date": "2026-04-14",
-     "url": "https://access.redhat.com/errata/RHBA-2026:8086",
+     "url": "https://access.redhat.com/errata/RHBA-2026:8091",
      "items": [
-      "Backport of mtu-lock route option [rhel-10.0.z] (JIRA:RHEL-151935)"
+      "bond: option lacp_active: mode dependency failed, not supported in mode active-backup(1) [rhel-10.0.z] (JIRA:RHEL-154246)"
      ]
     },
     {
@@ -54046,6 +54083,17 @@
      "url": "https://access.redhat.com/errata/RHBA-2026:8087",
      "items": [
       "RHEL 10.0 [6.12.0-144.el10.ppc64le] Memory mode mismatch, When HMC Memory mode is set to Dedicated Mode while on LPAR it appears as Shared Mode. [rhel-10.0.z] (JIRA:RHEL-141628)"
+     ]
+    },
+    {
+     "id": "RHBA-2026:8086",
+     "synopsis": "nmstate bug fix and enhancement update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-04-14",
+     "url": "https://access.redhat.com/errata/RHBA-2026:8086",
+     "items": [
+      "Backport of mtu-lock route option [rhel-10.0.z] (JIRA:RHEL-151935)"
      ]
     },
     {
@@ -60094,6 +60142,17 @@
      ]
     },
     {
+     "id": "RHBA-2026:3161",
+     "synopsis": "samba bug fix and enhancement update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-02-24",
+     "url": "https://access.redhat.com/errata/RHBA-2026:3161",
+     "items": [
+      "Winbind group resolution Failure [rhel-10.1.z] (JIRA:RHEL-143402)"
+     ]
+    },
+    {
      "id": "RHBA-2026:3163",
      "synopsis": "opencryptoki bug fix and enhancement update",
      "kind": "bugfix",
@@ -60124,17 +60183,6 @@
      "url": "https://access.redhat.com/errata/RHBA-2026:3162",
      "items": [
       "Update linux-firmware to latest upstream [rhel-10.1.z] (JIRA:RHEL-145532)"
-     ]
-    },
-    {
-     "id": "RHBA-2026:3161",
-     "synopsis": "samba bug fix and enhancement update",
-     "kind": "bugfix",
-     "severity": "None",
-     "date": "2026-02-24",
-     "url": "https://access.redhat.com/errata/RHBA-2026:3161",
-     "items": [
-      "Winbind group resolution Failure [rhel-10.1.z] (JIRA:RHEL-143402)"
      ]
     },
     {
@@ -60175,6 +60223,17 @@
      ]
     },
     {
+     "id": "RHBA-2026:3156",
+     "synopsis": "numpy bug fix and enhancement update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-02-24",
+     "url": "https://access.redhat.com/errata/RHBA-2026:3156",
+     "items": [
+      "[Test] TestDivisionIntegerOverflowsAndDivideByZero::* tests fail on ppc64le (JIRA:RHEL-77878)"
+     ]
+    },
+    {
      "id": "RHBA-2026:3154",
      "synopsis": "libvirt bug fix and enhancement update",
      "kind": "bugfix",
@@ -60195,17 +60254,6 @@
      "items": [
       "[MTV] Debian UEFI VM fails to boot after migrating to Openshift Virtualzation.  [rhel-10.1.z] (JIRA:RHEL-144643)",
       "virt-v2v migration from vSphere fails when datastore name has characters like '+' [rhel-10.1.z] (JIRA:RHEL-145321)"
-     ]
-    },
-    {
-     "id": "RHBA-2026:3156",
-     "synopsis": "numpy bug fix and enhancement update",
-     "kind": "bugfix",
-     "severity": "None",
-     "date": "2026-02-24",
-     "url": "https://access.redhat.com/errata/RHBA-2026:3156",
-     "items": [
-      "[Test] TestDivisionIntegerOverflowsAndDivideByZero::* tests fail on ppc64le (JIRA:RHEL-77878)"
      ]
     },
     {
@@ -62920,20 +62968,20 @@
      "url": "https://access.redhat.com/errata/RHBA-2026:1138"
     },
     {
-     "id": "RHBA-2026:1139",
-     "synopsis": "New Application Stream and ubi10 container images",
-     "kind": "bugfix",
-     "severity": "None",
-     "date": "2026-01-26",
-     "url": "https://access.redhat.com/errata/RHBA-2026:1139"
-    },
-    {
      "id": "RHBA-2026:1141",
      "synopsis": "New Application Stream and ubi10 container images",
      "kind": "bugfix",
      "severity": "None",
      "date": "2026-01-26",
      "url": "https://access.redhat.com/errata/RHBA-2026:1141"
+    },
+    {
+     "id": "RHBA-2026:1139",
+     "synopsis": "New Application Stream and ubi10 container images",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-01-26",
+     "url": "https://access.redhat.com/errata/RHBA-2026:1139"
     },
     {
      "id": "RHBA-2026:1137",
@@ -63348,6 +63396,17 @@
      ]
     },
     {
+     "id": "RHSA-2026:0865",
+     "synopsis": "Moderate: libpq security update",
+     "kind": "security",
+     "severity": "Moderate",
+     "date": "2026-01-20",
+     "url": "https://access.redhat.com/errata/RHSA-2026:0865",
+     "items": [
+      "postgresql: libpq undersizes allocations, via integer wraparound (CVE-2025-12818)"
+     ]
+    },
+    {
      "id": "RHBA-2026:0864",
      "synopsis": "NetworkManager-libreswan bug fix and enhancement update",
      "kind": "bugfix",
@@ -63370,17 +63429,6 @@
      "url": "https://access.redhat.com/errata/RHBA-2026:0863",
      "items": [
       "[rhel-10] cloud-init upgrade is overwriting modifications in disable-sshd-keygen-if-cloud-init-active.conf [rhel-10.0.z] (JIRA:RHEL-128903)"
-     ]
-    },
-    {
-     "id": "RHSA-2026:0865",
-     "synopsis": "Moderate: libpq security update",
-     "kind": "security",
-     "severity": "Moderate",
-     "date": "2026-01-20",
-     "url": "https://access.redhat.com/errata/RHSA-2026:0865",
-     "items": [
-      "postgresql: libpq undersizes allocations, via integer wraparound (CVE-2025-12818)"
      ]
     },
     {
@@ -64537,17 +64585,6 @@
      "url": "https://access.redhat.com/errata/RHEA-2026:0110"
     },
     {
-     "id": "RHSA-2026:0108",
-     "synopsis": "Moderate: gcc-toolset-15-binutils security update",
-     "kind": "security",
-     "severity": "Moderate",
-     "date": "2026-01-06",
-     "url": "https://access.redhat.com/errata/RHSA-2026:0108",
-     "items": [
-      "binutils: GNU Binutils Linker heap-based overflow (CVE-2025-11083)"
-     ]
-    },
-    {
      "id": "RHBA-2026:0107",
      "synopsis": "WALinuxAgent bug fix and enhancement update",
      "kind": "bugfix",
@@ -64556,6 +64593,17 @@
      "url": "https://access.redhat.com/errata/RHBA-2026:0107",
      "items": [
       "Update walagent to 2.14 to support FIPS 140-3 on Azure [rhel-10.1.z] (JIRA:RHEL-129954)"
+     ]
+    },
+    {
+     "id": "RHSA-2026:0108",
+     "synopsis": "Moderate: gcc-toolset-15-binutils security update",
+     "kind": "security",
+     "severity": "Moderate",
+     "date": "2026-01-06",
+     "url": "https://access.redhat.com/errata/RHSA-2026:0108",
+     "items": [
+      "binutils: GNU Binutils Linker heap-based overflow (CVE-2025-11083)"
      ]
     },
     {
@@ -65657,17 +65705,6 @@
      ]
     },
     {
-     "id": "RHBA-2025:23350",
-     "synopsis": "ipmitool bug fix and enhancement update",
-     "kind": "bugfix",
-     "severity": "None",
-     "date": "2025-12-16",
-     "url": "https://access.redhat.com/errata/RHBA-2025:23350",
-     "items": [
-      "\"ipmitool lan print\" returns in error if the BMC doesn't support a given property [rhel-10.0.z] (JIRA:RHEL-126840)"
-     ]
-    },
-    {
      "id": "RHSA-2025:23348",
      "synopsis": "Moderate: skopeo security update",
      "kind": "security",
@@ -65687,6 +65724,17 @@
      "url": "https://access.redhat.com/errata/RHBA-2025:23349",
      "items": [
       "Update net-snmp to support post-quantum cryptography in TLS [rhel-10.0.z] (JIRA:RHEL-112337)"
+     ]
+    },
+    {
+     "id": "RHBA-2025:23350",
+     "synopsis": "ipmitool bug fix and enhancement update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2025-12-16",
+     "url": "https://access.redhat.com/errata/RHBA-2025:23350",
+     "items": [
+      "\"ipmitool lan print\" returns in error if the BMC doesn't support a given property [rhel-10.0.z] (JIRA:RHEL-126840)"
      ]
     },
     {
@@ -66008,6 +66056,17 @@
      ]
     },
     {
+     "id": "RHBA-2025:23283",
+     "synopsis": "unbound bug fix and enhancement update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2025-12-16",
+     "url": "https://access.redhat.com/errata/RHBA-2025:23283",
+     "items": [
+      "generated unbound control key files not matching rpm permissions [rhel-10] (JIRA:RHEL-73862)"
+     ]
+    },
+    {
      "id": "RHBA-2025:23282",
      "synopsis": "resource-agents bug fix and enhancement update",
      "kind": "bugfix",
@@ -66018,17 +66077,6 @@
       "[TNF] podman-etcd should start etcd pod with same oom_score_adj as system-node-critical [rhel-10.1.z] (JIRA:RHEL-113106)",
       "[TNF] Resource agent for podman-etcd [rhel-10.1.z] (JIRA:RHEL-113751)",
       "nginx fails on start [rhel-10.1.z] (JIRA:RHEL-126121)"
-     ]
-    },
-    {
-     "id": "RHBA-2025:23285",
-     "synopsis": "virtio-win bug fix and enhancement update",
-     "kind": "bugfix",
-     "severity": "None",
-     "date": "2025-12-16",
-     "url": "https://access.redhat.com/errata/RHBA-2025:23285",
-     "items": [
-      "Windows BSOD with nbd read and write delay [rhel-10.1.z] (JIRA:RHEL-119049)"
      ]
     },
     {
@@ -66769,6 +66817,55 @@
     {
      "month": "2026-12",
      "errata": [
+      {
+       "id": "RHSA-2026:109167",
+       "synopsis": "Critical: kernel security, bug fix, and enhancement update",
+       "kind": "security",
+       "severity": "Critical",
+       "date": "2026-12-05",
+       "url": "https://access.redhat.com/errata/RHSA-2026:109167",
+       "items": [
+        "kernel: net: pull headers in qdisc_pkt_len_segs_init() (CVE-2026-53091)",
+        "kernel: dm-integrity: don't increment hash_offset twice (CVE-2026-72099)",
+        "kernel: net/iucv: filter frames in afiucv_hs_rcv() by ingress device (CVE-2026-81003)",
+        "kernel: PCI/sysfs: Add lockdown checks to legacy I/O and memory handlers (CVE-2026-90315)",
+        "kernel: kernel: Firewall bypass via IPv6 fragment header offset truncation (CVE-2026-139281)",
+        "[ice] Intermittent ptp failures on GNR-D with two ptp4l instances [rhel-10.0.z] (JIRA:RHEL-148167)",
+        "kernel: net: pull headers in qdisc_pkt_len_segs_init() [rhel-10.0.z] (JIRA:RHEL-188234)",
+        "kernel: dm-integrity: don't increment hash_offset twice [rhel-10.0.z] (JIRA:RHEL-257765)",
+        "kernel: PCI/sysfs: Add lockdown checks to legacy I/O and memory handlers [rhel-10.0.z] (JIRA:RHEL-267080)"
+       ]
+      },
+      {
+       "id": "RHSA-2026:109164",
+       "synopsis": "Critical: kernel security, bug fix, and enhancement update",
+       "kind": "security",
+       "severity": "Critical",
+       "date": "2026-12-05",
+       "url": "https://access.redhat.com/errata/RHSA-2026:109164",
+       "items": [
+        "kernel: ceph: fix memory leak in ceph_mds_auth_match() (CVE-2025-21737)",
+        "kernel: net: usb: qmi_wwan: initialize MAC header offset in qmimux_rx_fixup (CVE-2025-68192)",
+        "kernel: libceph: prevent potential out-of-bounds writes in handle_auth_session_key() (CVE-2025-68284)",
+        "kernel: ceph: only d_add() negative dentries when they are unhashed (CVE-2026-46052)",
+        "kernel: libceph: Fix slab-out-of-bounds access in auth message processing (CVE-2026-46119)",
+        "kernel: libceph: Fix potential null-ptr-deref in decode_choose_args() (CVE-2026-52957)",
+        "kernel: libceph: Fix potential out-of-bounds access in __ceph_x_decrypt() (CVE-2026-52956)",
+        "kernel: tcp: restrict SO_ATTACH_FILTER to priv users (CVE-2026-53236)",
+        "kernel: ALSA: caiaq: fix out-of-bounds read in the Traktor Kontrol S4 input parser (CVE-2026-64487)",
+        "kernel: ethtool: tsconfig: fix missing ethnl_ops_complete() (CVE-2026-64526)",
+        "kernel: net: gro: fix double aggregation of flush-marked skbs (CVE-2026-68136)",
+        "kernel: mac802154: llsec: reject frames shorter than the authentication tag (CVE-2026-68125)",
+        "kernel: libceph: refresh auth->authorizer_buf{,_len} after authorizer update (CVE-2026-68156)",
+        "kernel: net/iucv: take a reference on the socket found in afiucv_hs_rcv() (CVE-2026-68397)",
+        "kernel: ceph: fix pre-auth out-of-bounds read on snaptrace in ceph_handle_caps() (CVE-2026-68160)",
+        "kernel: libceph: Fix multiplication overflow in decode_new_up_state_weight() (CVE-2026-68158)",
+        "kernel: ieee802154: admin-gate legacy LLSEC dump operations (CVE-2026-72049)",
+        "kernel: veth: convert frag_list skbs before running XDP (CVE-2026-74476)",
+        "kernel: mac802154: fix netdev use-after-free in beacon worker (CVE-2026-74661)",
+        "kernel: macvlan: inherit needed_headroom and needed_tailroom from lowerdev (CVE-2026-74743)"
+       ]
+      },
       {
        "id": "RHSA-2026:108008",
        "synopsis": "Red Hat Directory Server 13.3 container image update",
@@ -86459,17 +86556,6 @@
        ]
       },
       {
-       "id": "RHBA-2026:67599",
-       "synopsis": "nmstate bug fix and enhancement update",
-       "kind": "bugfix",
-       "severity": "None",
-       "date": "2026-09-15",
-       "url": "https://access.redhat.com/errata/RHBA-2026:67599",
-       "items": [
-        "nmstate: ignore IP addresses with non-kernel IFA_PROTO when preserving IP stack [rhel-10.2.z] (JIRA:RHEL-253627)"
-       ]
-      },
-      {
        "id": "RHBA-2026:67597",
        "synopsis": "fence-agents bug fix and enhancement update",
        "kind": "bugfix",
@@ -86492,6 +86578,17 @@
        ]
       },
       {
+       "id": "RHBA-2026:67599",
+       "synopsis": "nmstate bug fix and enhancement update",
+       "kind": "bugfix",
+       "severity": "None",
+       "date": "2026-09-15",
+       "url": "https://access.redhat.com/errata/RHBA-2026:67599",
+       "items": [
+        "nmstate: ignore IP addresses with non-kernel IFA_PROTO when preserving IP stack [rhel-10.2.z] (JIRA:RHEL-253627)"
+       ]
+      },
+      {
        "id": "RHBA-2026:67596",
        "synopsis": "gdm and gnome-shell bug fix and enhancement update",
        "kind": "bugfix",
@@ -86502,17 +86599,6 @@
         "Backport passwordless authentication final state to RHEL 10.2 (gnome-shell) (JIRA:RHEL-253707)",
         "Crash in GDM when managing ActUser from AccountsService (RHEL-10.2) (JIRA:RHEL-253934)",
         "Backport passwordless authentication final state to RHEL 10.2 (gdm) (JIRA:RHEL-254767)"
-       ]
-      },
-      {
-       "id": "RHBA-2026:67591",
-       "synopsis": "rh-podman-desktop bug fix and enhancement update",
-       "kind": "bugfix",
-       "severity": "None",
-       "date": "2026-09-15",
-       "url": "https://access.redhat.com/errata/RHBA-2026:67591",
-       "items": [
-        "Release RH Podman Desktop 1.2.0 to RHEL 10.2 Extensions (JIRA:RHEL-246458)"
        ]
       },
       {
@@ -86538,14 +86624,14 @@
        ]
       },
       {
-       "id": "RHBA-2026:67590",
-       "synopsis": "cairo bug fix and enhancement update",
+       "id": "RHBA-2026:67591",
+       "synopsis": "rh-podman-desktop bug fix and enhancement update",
        "kind": "bugfix",
        "severity": "None",
        "date": "2026-09-15",
-       "url": "https://access.redhat.com/errata/RHBA-2026:67590",
+       "url": "https://access.redhat.com/errata/RHBA-2026:67591",
        "items": [
-        "PDF printing fails due to Cairo library bug in RHEL 10 (rhbz#2330100) [rhel-10.2.z] (JIRA:RHEL-238394)"
+        "Release RH Podman Desktop 1.2.0 to RHEL 10.2 Extensions (JIRA:RHEL-246458)"
        ]
       },
       {
@@ -86558,6 +86644,17 @@
        "items": [
         "RHEL-10.2-Z Do not show sentence of improving RH services for disconnected CLA (JIRA:RHEL-236872)",
         "RHEL-10.2.Z Update CLA to align with updated Marketing strategy regarding Lightspeed brand (JIRA:RHEL-236899)"
+       ]
+      },
+      {
+       "id": "RHBA-2026:67590",
+       "synopsis": "cairo bug fix and enhancement update",
+       "kind": "bugfix",
+       "severity": "None",
+       "date": "2026-09-15",
+       "url": "https://access.redhat.com/errata/RHBA-2026:67590",
+       "items": [
+        "PDF printing fails due to Cairo library bug in RHEL 10 (rhbz#2330100) [rhel-10.2.z] (JIRA:RHEL-238394)"
        ]
       },
       {
@@ -88360,6 +88457,17 @@
        ]
       },
       {
+       "id": "RHSA-2026:65132",
+       "synopsis": "Moderate: edk2 security update",
+       "kind": "security",
+       "severity": "Moderate",
+       "date": "2026-09-08",
+       "url": "https://access.redhat.com/errata/RHSA-2026:65132",
+       "items": [
+        "openssl: Out-of-bounds read & write in RFC 3211 KEK Unwrap (CVE-2025-9230)"
+       ]
+      },
+      {
        "id": "RHBA-2026:65133",
        "synopsis": "rust-bootupd bug fix and enhancement update",
        "kind": "bugfix",
@@ -88377,17 +88485,6 @@
        "severity": "None",
        "date": "2026-09-08",
        "url": "https://access.redhat.com/errata/RHBA-2026:65134"
-      },
-      {
-       "id": "RHSA-2026:65132",
-       "synopsis": "Moderate: edk2 security update",
-       "kind": "security",
-       "severity": "Moderate",
-       "date": "2026-09-08",
-       "url": "https://access.redhat.com/errata/RHSA-2026:65132",
-       "items": [
-        "openssl: Out-of-bounds read & write in RFC 3211 KEK Unwrap (CVE-2025-9230)"
-       ]
       },
       {
        "id": "RHSA-2026:65123",
@@ -100576,17 +100673,6 @@
        ]
       },
       {
-       "id": "RHBA-2026:39299",
-       "synopsis": "microcode_ctl bug fix and enhancement update",
-       "kind": "bugfix",
-       "severity": "None",
-       "date": "2026-07-14",
-       "url": "https://access.redhat.com/errata/RHBA-2026:39299",
-       "items": [
-        "[RHEL 10.2.z] Update Intel CPU microcode to the latest version (JIRA:RHEL-176251)"
-       ]
-      },
-      {
        "id": "RHSA-2026:39302",
        "synopsis": "Moderate: cups security update",
        "kind": "security",
@@ -100617,6 +100703,17 @@
        "url": "https://access.redhat.com/errata/RHBA-2026:39301",
        "items": [
         "[libusb1] update to the upstream version 1.0.30 [rhel-10.2.z] (JIRA:RHEL-183223)"
+       ]
+      },
+      {
+       "id": "RHBA-2026:39299",
+       "synopsis": "microcode_ctl bug fix and enhancement update",
+       "kind": "bugfix",
+       "severity": "None",
+       "date": "2026-07-14",
+       "url": "https://access.redhat.com/errata/RHBA-2026:39299",
+       "items": [
+        "[RHEL 10.2.z] Update Intel CPU microcode to the latest version (JIRA:RHEL-176251)"
        ]
       },
       {
@@ -111318,17 +111415,6 @@
        ]
       },
       {
-       "id": "RHBA-2026:19052",
-       "synopsis": "rust-bootupd bug fix and enhancement update",
-       "kind": "bugfix",
-       "severity": "None",
-       "date": "2026-05-19",
-       "url": "https://access.redhat.com/errata/RHBA-2026:19052",
-       "items": [
-        "bootupd - Backport https://github.com/coreos/bootupd/pull/1068 [rhel-10.2.z] (JIRA:RHEL-168653)"
-       ]
-      },
-      {
        "id": "RHBA-2026:19048",
        "synopsis": "iperf3 bug fix and enhancement update",
        "kind": "bugfix",
@@ -111337,6 +111423,17 @@
        "url": "https://access.redhat.com/errata/RHBA-2026:19048",
        "items": [
         "iperf3 authentication no longer works with the new openssl (JIRA:RHEL-151876)"
+       ]
+      },
+      {
+       "id": "RHBA-2026:19052",
+       "synopsis": "rust-bootupd bug fix and enhancement update",
+       "kind": "bugfix",
+       "severity": "None",
+       "date": "2026-05-19",
+       "url": "https://access.redhat.com/errata/RHBA-2026:19052",
+       "items": [
+        "bootupd - Backport https://github.com/coreos/bootupd/pull/1068 [rhel-10.2.z] (JIRA:RHEL-168653)"
        ]
       },
       {
@@ -113543,20 +113640,20 @@
        "url": "https://access.redhat.com/errata/RHBA-2026:18383"
       },
       {
-       "id": "RHBA-2026:18384",
-       "synopsis": "llhttp bug fix and enhancement update",
-       "kind": "bugfix",
-       "severity": "None",
-       "date": "2026-05-19",
-       "url": "https://access.redhat.com/errata/RHBA-2026:18384"
-      },
-      {
        "id": "RHBA-2026:18382",
        "synopsis": "WALinuxAgent bug fix and enhancement update",
        "kind": "bugfix",
        "severity": "None",
        "date": "2026-05-19",
        "url": "https://access.redhat.com/errata/RHBA-2026:18382"
+      },
+      {
+       "id": "RHBA-2026:18384",
+       "synopsis": "llhttp bug fix and enhancement update",
+       "kind": "bugfix",
+       "severity": "None",
+       "date": "2026-05-19",
+       "url": "https://access.redhat.com/errata/RHBA-2026:18384"
       },
       {
        "id": "RHBA-2026:18385",
@@ -113615,14 +113712,6 @@
        "url": "https://access.redhat.com/errata/RHBA-2026:18376"
       },
       {
-       "id": "RHBA-2026:18373",
-       "synopsis": "bpftrace bug fix and enhancement update",
-       "kind": "bugfix",
-       "severity": "None",
-       "date": "2026-05-19",
-       "url": "https://access.redhat.com/errata/RHBA-2026:18373"
-      },
-      {
        "id": "RHBA-2026:18375",
        "synopsis": "rsyslog bug fix and enhancement update",
        "kind": "bugfix",
@@ -113637,6 +113726,14 @@
        "severity": "None",
        "date": "2026-05-19",
        "url": "https://access.redhat.com/errata/RHBA-2026:18374"
+      },
+      {
+       "id": "RHBA-2026:18373",
+       "synopsis": "bpftrace bug fix and enhancement update",
+       "kind": "bugfix",
+       "severity": "None",
+       "date": "2026-05-19",
+       "url": "https://access.redhat.com/errata/RHBA-2026:18373"
       },
       {
        "id": "RHBA-2026:18369",
@@ -115271,20 +115368,20 @@
        "url": "https://access.redhat.com/errata/RHBA-2026:18170"
       },
       {
-       "id": "RHBA-2026:18169",
-       "synopsis": "kexec-tools bug fix and enhancement update",
-       "kind": "bugfix",
-       "severity": "None",
-       "date": "2026-05-19",
-       "url": "https://access.redhat.com/errata/RHBA-2026:18169"
-      },
-      {
        "id": "RHBA-2026:18171",
        "synopsis": "makedumpfile bug fix and enhancement update",
        "kind": "bugfix",
        "severity": "None",
        "date": "2026-05-19",
        "url": "https://access.redhat.com/errata/RHBA-2026:18171"
+      },
+      {
+       "id": "RHBA-2026:18169",
+       "synopsis": "kexec-tools bug fix and enhancement update",
+       "kind": "bugfix",
+       "severity": "None",
+       "date": "2026-05-19",
+       "url": "https://access.redhat.com/errata/RHBA-2026:18169"
       },
       {
        "id": "RHBA-2026:18166",
@@ -115335,6 +115432,21 @@
        "url": "https://access.redhat.com/errata/RHBA-2026:18163"
       },
       {
+       "id": "RHSA-2026:18160",
+       "synopsis": "Moderate: libssh security update",
+       "kind": "security",
+       "severity": "Moderate",
+       "date": "2026-05-19",
+       "url": "https://access.redhat.com/errata/RHSA-2026:18160",
+       "items": [
+        "libssh: Buffer underflow in ssh_get_hexa() on invalid input (CVE-2026-0966)",
+        "libssh: Improper sanitation of paths received from SCP servers (CVE-2026-0964)",
+        "libssh: libssh: Denial of Service via improper configuration file handling (CVE-2026-0965)",
+        "libssh: libssh: Denial of Service via inefficient regular expression processing (CVE-2026-0967)",
+        "libssh: libssh: Denial of Service due to malformed SFTP message (CVE-2026-0968)"
+       ]
+      },
+      {
        "id": "RHBA-2026:18161",
        "synopsis": "policycoreutils bug fix and enhancement update",
        "kind": "bugfix",
@@ -115351,21 +115463,6 @@
        "url": "https://access.redhat.com/errata/RHSA-2026:18162",
        "items": [
         "iputils: iputils integer overflow (CVE-2025-48964)"
-       ]
-      },
-      {
-       "id": "RHSA-2026:18160",
-       "synopsis": "Moderate: libssh security update",
-       "kind": "security",
-       "severity": "Moderate",
-       "date": "2026-05-19",
-       "url": "https://access.redhat.com/errata/RHSA-2026:18160",
-       "items": [
-        "libssh: Buffer underflow in ssh_get_hexa() on invalid input (CVE-2026-0966)",
-        "libssh: Improper sanitation of paths received from SCP servers (CVE-2026-0964)",
-        "libssh: libssh: Denial of Service via improper configuration file handling (CVE-2026-0965)",
-        "libssh: libssh: Denial of Service via inefficient regular expression processing (CVE-2026-0967)",
-        "libssh: libssh: Denial of Service due to malformed SFTP message (CVE-2026-0968)"
        ]
       },
       {
@@ -117427,28 +117524,6 @@
        ]
       },
       {
-       "id": "RHBA-2026:13652",
-       "synopsis": "libdnf bug fix and enhancement update",
-       "kind": "bugfix",
-       "severity": "None",
-       "date": "2026-05-05",
-       "url": "https://access.redhat.com/errata/RHBA-2026:13652",
-       "items": [
-        "[rhel-10.1.z] libdnf fails to import multiple keys from a single file (JIRA:RHEL-156041)"
-       ]
-      },
-      {
-       "id": "RHBA-2026:13649",
-       "synopsis": "grub2 bug fix and enhancement update",
-       "kind": "bugfix",
-       "severity": "None",
-       "date": "2026-05-05",
-       "url": "https://access.redhat.com/errata/RHBA-2026:13649",
-       "items": [
-        "[HPE 10.2 Bug] memory bug in GRUB 2.12 causing BIOS ASSERT [rhel-10.1.z] (JIRA:RHEL-155287)"
-       ]
-      },
-      {
        "id": "RHSA-2026:13651",
        "synopsis": "Moderate: systemd security update",
        "kind": "security",
@@ -117482,26 +117557,25 @@
        ]
       },
       {
-       "id": "RHSA-2026:13643",
-       "synopsis": "Important: osbuild-composer security update",
-       "kind": "security",
-       "severity": "Important",
-       "date": "2026-05-05",
-       "url": "https://access.redhat.com/errata/RHSA-2026:13643",
-       "items": [
-        "net/url: Incorrect parsing of IPv6 host literals in net/url (CVE-2026-25679)"
-       ]
-      },
-      {
-       "id": "RHBA-2026:13645",
-       "synopsis": "passt bug fix and enhancement update",
+       "id": "RHBA-2026:13652",
+       "synopsis": "libdnf bug fix and enhancement update",
        "kind": "bugfix",
        "severity": "None",
        "date": "2026-05-05",
-       "url": "https://access.redhat.com/errata/RHBA-2026:13645",
+       "url": "https://access.redhat.com/errata/RHBA-2026:13652",
        "items": [
-        "FIN_WAIT2 sockets remain open indefinitely when using rootless Podman with pasta [rhel-10.1.z] (JIRA:RHEL-169634)",
-        "passt crashes with \"ASSERTION FAILED in conn_at_sidx (tcp.c:432): flow->f.type == FLOW_TCP [rhel-10.1.z] (JIRA:RHEL-169974)"
+        "[rhel-10.1.z] libdnf fails to import multiple keys from a single file (JIRA:RHEL-156041)"
+       ]
+      },
+      {
+       "id": "RHBA-2026:13649",
+       "synopsis": "grub2 bug fix and enhancement update",
+       "kind": "bugfix",
+       "severity": "None",
+       "date": "2026-05-05",
+       "url": "https://access.redhat.com/errata/RHBA-2026:13649",
+       "items": [
+        "[HPE 10.2 Bug] memory bug in GRUB 2.12 causing BIOS ASSERT [rhel-10.1.z] (JIRA:RHEL-155287)"
        ]
       },
       {
@@ -117528,27 +117602,37 @@
        ]
       },
       {
-       "id": "RHBA-2026:13645",
-       "synopsis": "passt bug fix and enhancement update",
-       "kind": "bugfix",
-       "severity": "None",
-       "date": "2026-05-05",
-       "url": "https://access.redhat.com/errata/RHBA-2026:13645",
-       "items": [
-        "FIN_WAIT2 sockets remain open indefinitely when using rootless Podman with pasta [rhel-10.1.z] (JIRA:RHEL-169634)",
-        "passt crashes with \"ASSERTION FAILED in conn_at_sidx (tcp.c:432): flow->f.type == FLOW_TCP [rhel-10.1.z] (JIRA:RHEL-169974)"
-       ]
-      },
-      {
-       "id": "RHSA-2026:13641",
-       "synopsis": "Moderate: python-tornado security update",
+       "id": "RHSA-2026:13644",
+       "synopsis": "Moderate: corosync security update",
        "kind": "security",
        "severity": "Moderate",
        "date": "2026-05-05",
-       "url": "https://access.redhat.com/errata/RHSA-2026:13641",
+       "url": "https://access.redhat.com/errata/RHSA-2026:13644",
        "items": [
-        "tornado-python: Tornado: Denial of Service via large multipart bodies (CVE-2026-31958)",
-        "tornado: Tornado: Cookie attribute injection due to improper handling of cookie arguments (CVE-2026-35536)"
+        "corosync: Corosync: Denial of Service and information disclosure via crafted UDP packet (CVE-2026-35091)",
+        "corosync: Corosync: Denial of Service via integer overflow in join message validation (CVE-2026-35092)"
+       ]
+      },
+      {
+       "id": "RHBA-2026:13647",
+       "synopsis": "libguestfs bug fix and enhancement update",
+       "kind": "bugfix",
+       "severity": "None",
+       "date": "2026-05-05",
+       "url": "https://access.redhat.com/errata/RHBA-2026:13647",
+       "items": [
+        "virt-v2v with sun partition table and Veritas storage failed with: parted exited with status 1: Warning: The disk CHS geometry reported by the operating system does not match the geometry stored on the disk label [rhel-10.1.z] (JIRA:RHEL-169224)"
+       ]
+      },
+      {
+       "id": "RHBA-2026:13646",
+       "synopsis": "virt-v2v bug fix and enhancement update",
+       "kind": "bugfix",
+       "severity": "None",
+       "date": "2026-05-05",
+       "url": "https://access.redhat.com/errata/RHBA-2026:13646",
+       "items": [
+        "Stop using xfs_repair -m because memory required scales with filesystem size and has sharp edges [rhel-10.1.z] (JIRA:RHEL-169173)"
        ]
       },
       {
@@ -117563,14 +117647,15 @@
        ]
       },
       {
-       "id": "RHBA-2026:13639",
-       "synopsis": "grub2 bug fix and enhancement update",
-       "kind": "bugfix",
-       "severity": "None",
+       "id": "RHSA-2026:13641",
+       "synopsis": "Moderate: python-tornado security update",
+       "kind": "security",
+       "severity": "Moderate",
        "date": "2026-05-05",
-       "url": "https://access.redhat.com/errata/RHBA-2026:13639",
+       "url": "https://access.redhat.com/errata/RHSA-2026:13641",
        "items": [
-        "Update GRUB signing cert to 802 - rhel-10.0 (JIRA:RHEL-129293)"
+        "tornado-python: Tornado: Denial of Service via large multipart bodies (CVE-2026-31958)",
+        "tornado: Tornado: Cookie attribute injection due to improper handling of cookie arguments (CVE-2026-35536)"
        ]
       },
       {
@@ -117596,15 +117681,14 @@
        ]
       },
       {
-       "id": "RHBA-2026:13636",
-       "synopsis": "pacemaker bug fix and enhancement update",
+       "id": "RHBA-2026:13639",
+       "synopsis": "grub2 bug fix and enhancement update",
        "kind": "bugfix",
        "severity": "None",
        "date": "2026-05-05",
-       "url": "https://access.redhat.com/errata/RHBA-2026:13636",
+       "url": "https://access.redhat.com/errata/RHBA-2026:13639",
        "items": [
-        "Fatal error message in SBD service [rhel-10.0.z] (JIRA:RHEL-134512)",
-        "Avoid \"shutdown\" node attribute persisting after shutdown [rhel-10.0.z] (JIRA:RHEL-135092)"
+        "Update GRUB signing cert to 802 - rhel-10.0 (JIRA:RHEL-129293)"
        ]
       },
       {
@@ -117617,6 +117701,18 @@
        "items": [
         "[RHEL 10]snp guest fail to boot with hugepage [rhel-10.0.z] (JIRA:RHEL-129548)",
         "Live migration after workload update fails with operation failed: guest CPU doesn't match specification: missing features: pdcm [rhel-10] (JIRA:RHEL-135454)"
+       ]
+      },
+      {
+       "id": "RHBA-2026:13636",
+       "synopsis": "pacemaker bug fix and enhancement update",
+       "kind": "bugfix",
+       "severity": "None",
+       "date": "2026-05-05",
+       "url": "https://access.redhat.com/errata/RHBA-2026:13636",
+       "items": [
+        "Fatal error message in SBD service [rhel-10.0.z] (JIRA:RHEL-134512)",
+        "Avoid \"shutdown\" node attribute persisting after shutdown [rhel-10.0.z] (JIRA:RHEL-135092)"
        ]
       },
       {
@@ -120720,20 +120816,20 @@
        "url": "https://access.redhat.com/errata/RHBA-2026:8143"
       },
       {
-       "id": "RHBA-2026:8141",
-       "synopsis": "New Application Stream container images",
-       "kind": "bugfix",
-       "severity": "None",
-       "date": "2026-04-14",
-       "url": "https://access.redhat.com/errata/RHBA-2026:8141"
-      },
-      {
        "id": "RHBA-2026:8142",
        "synopsis": "New Application Stream container images",
        "kind": "bugfix",
        "severity": "None",
        "date": "2026-04-14",
        "url": "https://access.redhat.com/errata/RHBA-2026:8142"
+      },
+      {
+       "id": "RHBA-2026:8141",
+       "synopsis": "New Application Stream container images",
+       "kind": "bugfix",
+       "severity": "None",
+       "date": "2026-04-14",
+       "url": "https://access.redhat.com/errata/RHBA-2026:8141"
       },
       {
        "id": "RHBA-2026:8133",
@@ -120772,17 +120868,6 @@
        ]
       },
       {
-       "id": "RHBA-2026:8091",
-       "synopsis": "NetworkManager bug fix and enhancement update",
-       "kind": "bugfix",
-       "severity": "None",
-       "date": "2026-04-14",
-       "url": "https://access.redhat.com/errata/RHBA-2026:8091",
-       "items": [
-        "bond: option lacp_active: mode dependency failed, not supported in mode active-backup(1) [rhel-10.0.z] (JIRA:RHEL-154246)"
-       ]
-      },
-      {
        "id": "RHBA-2026:8089",
        "synopsis": "fwupd-efi bug fix and enhancement update",
        "kind": "bugfix",
@@ -120805,14 +120890,14 @@
        ]
       },
       {
-       "id": "RHBA-2026:8086",
-       "synopsis": "nmstate bug fix and enhancement update",
+       "id": "RHBA-2026:8091",
+       "synopsis": "NetworkManager bug fix and enhancement update",
        "kind": "bugfix",
        "severity": "None",
        "date": "2026-04-14",
-       "url": "https://access.redhat.com/errata/RHBA-2026:8086",
+       "url": "https://access.redhat.com/errata/RHBA-2026:8091",
        "items": [
-        "Backport of mtu-lock route option [rhel-10.0.z] (JIRA:RHEL-151935)"
+        "bond: option lacp_active: mode dependency failed, not supported in mode active-backup(1) [rhel-10.0.z] (JIRA:RHEL-154246)"
        ]
       },
       {
@@ -120847,6 +120932,17 @@
        "url": "https://access.redhat.com/errata/RHBA-2026:8087",
        "items": [
         "RHEL 10.0 [6.12.0-144.el10.ppc64le] Memory mode mismatch, When HMC Memory mode is set to Dedicated Mode while on LPAR it appears as Shared Mode. [rhel-10.0.z] (JIRA:RHEL-141628)"
+       ]
+      },
+      {
+       "id": "RHBA-2026:8086",
+       "synopsis": "nmstate bug fix and enhancement update",
+       "kind": "bugfix",
+       "severity": "None",
+       "date": "2026-04-14",
+       "url": "https://access.redhat.com/errata/RHBA-2026:8086",
+       "items": [
+        "Backport of mtu-lock route option [rhel-10.0.z] (JIRA:RHEL-151935)"
        ]
       },
       {
@@ -126905,6 +127001,17 @@
        ]
       },
       {
+       "id": "RHBA-2026:3161",
+       "synopsis": "samba bug fix and enhancement update",
+       "kind": "bugfix",
+       "severity": "None",
+       "date": "2026-02-24",
+       "url": "https://access.redhat.com/errata/RHBA-2026:3161",
+       "items": [
+        "Winbind group resolution Failure [rhel-10.1.z] (JIRA:RHEL-143402)"
+       ]
+      },
+      {
        "id": "RHBA-2026:3163",
        "synopsis": "opencryptoki bug fix and enhancement update",
        "kind": "bugfix",
@@ -126935,17 +127042,6 @@
        "url": "https://access.redhat.com/errata/RHBA-2026:3162",
        "items": [
         "Update linux-firmware to latest upstream [rhel-10.1.z] (JIRA:RHEL-145532)"
-       ]
-      },
-      {
-       "id": "RHBA-2026:3161",
-       "synopsis": "samba bug fix and enhancement update",
-       "kind": "bugfix",
-       "severity": "None",
-       "date": "2026-02-24",
-       "url": "https://access.redhat.com/errata/RHBA-2026:3161",
-       "items": [
-        "Winbind group resolution Failure [rhel-10.1.z] (JIRA:RHEL-143402)"
        ]
       },
       {
@@ -126986,6 +127082,17 @@
        ]
       },
       {
+       "id": "RHBA-2026:3156",
+       "synopsis": "numpy bug fix and enhancement update",
+       "kind": "bugfix",
+       "severity": "None",
+       "date": "2026-02-24",
+       "url": "https://access.redhat.com/errata/RHBA-2026:3156",
+       "items": [
+        "[Test] TestDivisionIntegerOverflowsAndDivideByZero::* tests fail on ppc64le (JIRA:RHEL-77878)"
+       ]
+      },
+      {
        "id": "RHBA-2026:3154",
        "synopsis": "libvirt bug fix and enhancement update",
        "kind": "bugfix",
@@ -127006,17 +127113,6 @@
        "items": [
         "[MTV] Debian UEFI VM fails to boot after migrating to Openshift Virtualzation.  [rhel-10.1.z] (JIRA:RHEL-144643)",
         "virt-v2v migration from vSphere fails when datastore name has characters like '+' [rhel-10.1.z] (JIRA:RHEL-145321)"
-       ]
-      },
-      {
-       "id": "RHBA-2026:3156",
-       "synopsis": "numpy bug fix and enhancement update",
-       "kind": "bugfix",
-       "severity": "None",
-       "date": "2026-02-24",
-       "url": "https://access.redhat.com/errata/RHBA-2026:3156",
-       "items": [
-        "[Test] TestDivisionIntegerOverflowsAndDivideByZero::* tests fail on ppc64le (JIRA:RHEL-77878)"
        ]
       },
       {
@@ -129736,20 +129832,20 @@
        "url": "https://access.redhat.com/errata/RHBA-2026:1138"
       },
       {
-       "id": "RHBA-2026:1139",
-       "synopsis": "New Application Stream and ubi10 container images",
-       "kind": "bugfix",
-       "severity": "None",
-       "date": "2026-01-26",
-       "url": "https://access.redhat.com/errata/RHBA-2026:1139"
-      },
-      {
        "id": "RHBA-2026:1141",
        "synopsis": "New Application Stream and ubi10 container images",
        "kind": "bugfix",
        "severity": "None",
        "date": "2026-01-26",
        "url": "https://access.redhat.com/errata/RHBA-2026:1141"
+      },
+      {
+       "id": "RHBA-2026:1139",
+       "synopsis": "New Application Stream and ubi10 container images",
+       "kind": "bugfix",
+       "severity": "None",
+       "date": "2026-01-26",
+       "url": "https://access.redhat.com/errata/RHBA-2026:1139"
       },
       {
        "id": "RHBA-2026:1137",
@@ -130164,6 +130260,17 @@
        ]
       },
       {
+       "id": "RHSA-2026:0865",
+       "synopsis": "Moderate: libpq security update",
+       "kind": "security",
+       "severity": "Moderate",
+       "date": "2026-01-20",
+       "url": "https://access.redhat.com/errata/RHSA-2026:0865",
+       "items": [
+        "postgresql: libpq undersizes allocations, via integer wraparound (CVE-2025-12818)"
+       ]
+      },
+      {
        "id": "RHBA-2026:0864",
        "synopsis": "NetworkManager-libreswan bug fix and enhancement update",
        "kind": "bugfix",
@@ -130186,17 +130293,6 @@
        "url": "https://access.redhat.com/errata/RHBA-2026:0863",
        "items": [
         "[rhel-10] cloud-init upgrade is overwriting modifications in disable-sshd-keygen-if-cloud-init-active.conf [rhel-10.0.z] (JIRA:RHEL-128903)"
-       ]
-      },
-      {
-       "id": "RHSA-2026:0865",
-       "synopsis": "Moderate: libpq security update",
-       "kind": "security",
-       "severity": "Moderate",
-       "date": "2026-01-20",
-       "url": "https://access.redhat.com/errata/RHSA-2026:0865",
-       "items": [
-        "postgresql: libpq undersizes allocations, via integer wraparound (CVE-2025-12818)"
        ]
       },
       {
@@ -131353,17 +131449,6 @@
        "url": "https://access.redhat.com/errata/RHEA-2026:0110"
       },
       {
-       "id": "RHSA-2026:0108",
-       "synopsis": "Moderate: gcc-toolset-15-binutils security update",
-       "kind": "security",
-       "severity": "Moderate",
-       "date": "2026-01-06",
-       "url": "https://access.redhat.com/errata/RHSA-2026:0108",
-       "items": [
-        "binutils: GNU Binutils Linker heap-based overflow (CVE-2025-11083)"
-       ]
-      },
-      {
        "id": "RHBA-2026:0107",
        "synopsis": "WALinuxAgent bug fix and enhancement update",
        "kind": "bugfix",
@@ -131372,6 +131457,17 @@
        "url": "https://access.redhat.com/errata/RHBA-2026:0107",
        "items": [
         "Update walagent to 2.14 to support FIPS 140-3 on Azure [rhel-10.1.z] (JIRA:RHEL-129954)"
+       ]
+      },
+      {
+       "id": "RHSA-2026:0108",
+       "synopsis": "Moderate: gcc-toolset-15-binutils security update",
+       "kind": "security",
+       "severity": "Moderate",
+       "date": "2026-01-06",
+       "url": "https://access.redhat.com/errata/RHSA-2026:0108",
+       "items": [
+        "binutils: GNU Binutils Linker heap-based overflow (CVE-2025-11083)"
        ]
       },
       {
@@ -132478,17 +132574,6 @@
        ]
       },
       {
-       "id": "RHBA-2025:23350",
-       "synopsis": "ipmitool bug fix and enhancement update",
-       "kind": "bugfix",
-       "severity": "None",
-       "date": "2025-12-16",
-       "url": "https://access.redhat.com/errata/RHBA-2025:23350",
-       "items": [
-        "\"ipmitool lan print\" returns in error if the BMC doesn't support a given property [rhel-10.0.z] (JIRA:RHEL-126840)"
-       ]
-      },
-      {
        "id": "RHSA-2025:23348",
        "synopsis": "Moderate: skopeo security update",
        "kind": "security",
@@ -132508,6 +132593,17 @@
        "url": "https://access.redhat.com/errata/RHBA-2025:23349",
        "items": [
         "Update net-snmp to support post-quantum cryptography in TLS [rhel-10.0.z] (JIRA:RHEL-112337)"
+       ]
+      },
+      {
+       "id": "RHBA-2025:23350",
+       "synopsis": "ipmitool bug fix and enhancement update",
+       "kind": "bugfix",
+       "severity": "None",
+       "date": "2025-12-16",
+       "url": "https://access.redhat.com/errata/RHBA-2025:23350",
+       "items": [
+        "\"ipmitool lan print\" returns in error if the BMC doesn't support a given property [rhel-10.0.z] (JIRA:RHEL-126840)"
        ]
       },
       {
@@ -132829,6 +132925,17 @@
        ]
       },
       {
+       "id": "RHBA-2025:23283",
+       "synopsis": "unbound bug fix and enhancement update",
+       "kind": "bugfix",
+       "severity": "None",
+       "date": "2025-12-16",
+       "url": "https://access.redhat.com/errata/RHBA-2025:23283",
+       "items": [
+        "generated unbound control key files not matching rpm permissions [rhel-10] (JIRA:RHEL-73862)"
+       ]
+      },
+      {
        "id": "RHBA-2025:23282",
        "synopsis": "resource-agents bug fix and enhancement update",
        "kind": "bugfix",
@@ -132839,17 +132946,6 @@
         "[TNF] podman-etcd should start etcd pod with same oom_score_adj as system-node-critical [rhel-10.1.z] (JIRA:RHEL-113106)",
         "[TNF] Resource agent for podman-etcd [rhel-10.1.z] (JIRA:RHEL-113751)",
         "nginx fails on start [rhel-10.1.z] (JIRA:RHEL-126121)"
-       ]
-      },
-      {
-       "id": "RHBA-2025:23285",
-       "synopsis": "virtio-win bug fix and enhancement update",
-       "kind": "bugfix",
-       "severity": "None",
-       "date": "2025-12-16",
-       "url": "https://access.redhat.com/errata/RHBA-2025:23285",
-       "items": [
-        "Windows BSOD with nbd read and write delay [rhel-10.1.z] (JIRA:RHEL-119049)"
        ]
       },
       {
@@ -148161,6 +148257,17 @@
      "url": "https://access.redhat.com/errata/RHBA-2026:90843"
     },
     {
+     "id": "RHBA-2026:90818",
+     "synopsis": "linux-firmware bug fix and enhancement update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-10-27",
+     "url": "https://access.redhat.com/errata/RHBA-2026:90818",
+     "items": [
+      "Update linux-firmware to latest upstream [rhel-9.8.z] (JIRA:RHEL-262481)"
+     ]
+    },
+    {
      "id": "RHBA-2026:90816",
      "synopsis": "bind bug fix and enhancement update",
      "kind": "bugfix",
@@ -148183,14 +148290,26 @@
      ]
     },
     {
-     "id": "RHBA-2026:90818",
-     "synopsis": "linux-firmware bug fix and enhancement update",
+     "id": "RHBA-2026:90810",
+     "synopsis": "seabios bug fix and enhancement update",
      "kind": "bugfix",
      "severity": "None",
      "date": "2026-10-27",
-     "url": "https://access.redhat.com/errata/RHBA-2026:90818",
+     "url": "https://access.redhat.com/errata/RHBA-2026:90810",
      "items": [
-      "Update linux-firmware to latest upstream [rhel-9.8.z] (JIRA:RHEL-262481)"
+      "Backport opt/org.seabios/pci64 to SeaBIOS 1.16 / el9 [rhel-9.8.z] (JIRA:RHEL-240025)"
+     ]
+    },
+    {
+     "id": "RHSA-2026:90811",
+     "synopsis": "Moderate: grafana security update",
+     "kind": "security",
+     "severity": "Moderate",
+     "date": "2026-10-27",
+     "url": "https://access.redhat.com/errata/RHSA-2026:90811",
+     "items": [
+      "grafana: Grafana: Denial of Service via unbounded memory growth in OAuth login route (CVE-2026-8609)",
+      "grafana: Grafana: Denial of Service via excessive memory allocation from large API request payloads (CVE-2026-33382)"
      ]
     },
     {
@@ -148227,26 +148346,15 @@
      ]
     },
     {
-     "id": "RHBA-2026:90810",
-     "synopsis": "seabios bug fix and enhancement update",
+     "id": "RHBA-2026:90809",
+     "synopsis": "freeradius bug fix and enhancement update",
      "kind": "bugfix",
      "severity": "None",
      "date": "2026-10-27",
-     "url": "https://access.redhat.com/errata/RHBA-2026:90810",
+     "url": "https://access.redhat.com/errata/RHBA-2026:90809",
      "items": [
-      "Backport opt/org.seabios/pci64 to SeaBIOS 1.16 / el9 [rhel-9.8.z] (JIRA:RHEL-240025)"
-     ]
-    },
-    {
-     "id": "RHSA-2026:90811",
-     "synopsis": "Moderate: grafana security update",
-     "kind": "security",
-     "severity": "Moderate",
-     "date": "2026-10-27",
-     "url": "https://access.redhat.com/errata/RHSA-2026:90811",
-     "items": [
-      "grafana: Grafana: Denial of Service via unbounded memory growth in OAuth login route (CVE-2026-8609)",
-      "grafana: Grafana: Denial of Service via excessive memory allocation from large API request payloads (CVE-2026-33382)"
+      "freeradius-3.0.27 crashes with SIGABRT (_fr_talloc_fault_simple) during LDAP reconnect/cleanup [rhel-9.8.z] (JIRA:RHEL-264961)",
+      "[freeradius] Build for 9.8 was released with lower nvr than build for 9.7 (JIRA:RHEL-245268)"
      ]
     },
     {
@@ -148259,18 +148367,6 @@
      "items": [
       "live migration failed or get failed WSFC test result during WSFC testing [rhel-9.8.z] (JIRA:RHEL-166032)",
       "qemu-kvm hung during drain after double pause [rhel-9.8.z] (JIRA:RHEL-190700)"
-     ]
-    },
-    {
-     "id": "RHBA-2026:90809",
-     "synopsis": "freeradius bug fix and enhancement update",
-     "kind": "bugfix",
-     "severity": "None",
-     "date": "2026-10-27",
-     "url": "https://access.redhat.com/errata/RHBA-2026:90809",
-     "items": [
-      "freeradius-3.0.27 crashes with SIGABRT (_fr_talloc_fault_simple) during LDAP reconnect/cleanup [rhel-9.8.z] (JIRA:RHEL-264961)",
-      "[freeradius] Build for 9.8 was released with lower nvr than build for 9.7 (JIRA:RHEL-245268)"
      ]
     },
     {
@@ -157956,6 +158052,17 @@
      "url": "https://access.redhat.com/errata/RHBA-2026:76638"
     },
     {
+     "id": "RHBA-2026:76635",
+     "synopsis": "samba bug fix and enhancement update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-10-06",
+     "url": "https://access.redhat.com/errata/RHBA-2026:76635",
+     "items": [
+      "Winbind lsa_OpenPolicy() fails with NT_STATUS_RPC_CANNOT_SUPPORT on samba-4.23.5-10.el9_8 (JIRA:RHEL-257111)"
+     ]
+    },
+    {
      "id": "RHBA-2026:76636",
      "synopsis": "selinux-policy bug fix and enhancement update",
      "kind": "bugfix",
@@ -157975,28 +158082,6 @@
      "url": "https://access.redhat.com/errata/RHBA-2026:76634",
      "items": [
       "[rhel9.8.z] pvscan of multiple imsm device post-switchroot interrupted resulting in mount/boot failure (JIRA:RHEL-256168)"
-     ]
-    },
-    {
-     "id": "RHBA-2026:76635",
-     "synopsis": "samba bug fix and enhancement update",
-     "kind": "bugfix",
-     "severity": "None",
-     "date": "2026-10-06",
-     "url": "https://access.redhat.com/errata/RHBA-2026:76635",
-     "items": [
-      "Winbind lsa_OpenPolicy() fails with NT_STATUS_RPC_CANNOT_SUPPORT on samba-4.23.5-10.el9_8 (JIRA:RHEL-257111)"
-     ]
-    },
-    {
-     "id": "RHBA-2026:76630",
-     "synopsis": "insights-core bug fix and enhancement update",
-     "kind": "bugfix",
-     "severity": "None",
-     "date": "2026-10-06",
-     "url": "https://access.redhat.com/errata/RHBA-2026:76630",
-     "items": [
-      "[rhel-9] Regular update insights-core to v3.8.2 [rhel-9.8.z] (JIRA:RHEL-271314)"
      ]
     },
     {
@@ -158041,6 +158126,17 @@
      "url": "https://access.redhat.com/errata/RHBA-2026:76631",
      "items": [
       "Incorrect Python parameter name in brotli makes CVE-2025-66471 fixes ineffective (JIRA:RHEL-221134)"
+     ]
+    },
+    {
+     "id": "RHBA-2026:76630",
+     "synopsis": "insights-core bug fix and enhancement update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-10-06",
+     "url": "https://access.redhat.com/errata/RHBA-2026:76630",
+     "items": [
+      "[rhel-9] Regular update insights-core to v3.8.2 [rhel-9.8.z] (JIRA:RHEL-271314)"
      ]
     },
     {
@@ -166448,6 +166544,17 @@
      ]
     },
     {
+     "id": "RHBA-2026:67589",
+     "synopsis": "cockpit bug fix and enhancement update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-09-15",
+     "url": "https://access.redhat.com/errata/RHBA-2026:67589",
+     "items": [
+      "[RHEL 9] Handle encryption passwords in sosreport [rhel-9.8.z] (JIRA:RHEL-220573)"
+     ]
+    },
+    {
      "id": "RHBA-2026:67588",
      "synopsis": "systemd bug fix and enhancement update",
      "kind": "bugfix",
@@ -166471,14 +166578,14 @@
      ]
     },
     {
-     "id": "RHBA-2026:67589",
-     "synopsis": "cockpit bug fix and enhancement update",
-     "kind": "bugfix",
-     "severity": "None",
+     "id": "RHSA-2026:67583",
+     "synopsis": "Low: rsyslog security update",
+     "kind": "security",
+     "severity": "Low",
      "date": "2026-09-15",
-     "url": "https://access.redhat.com/errata/RHBA-2026:67589",
+     "url": "https://access.redhat.com/errata/RHSA-2026:67583",
      "items": [
-      "[RHEL 9] Handle encryption passwords in sosreport [rhel-9.8.z] (JIRA:RHEL-220573)"
+      "rsyslog: A configuration-dependent issue in rsyslog's optional imptcp input module can allow an unauthenticated remote peer to crash rsyslogd (CVE-2026-19654)"
      ]
     },
     {
@@ -166493,14 +166600,14 @@
      ]
     },
     {
-     "id": "RHSA-2026:67583",
-     "synopsis": "Low: rsyslog security update",
-     "kind": "security",
-     "severity": "Low",
+     "id": "RHBA-2026:67577",
+     "synopsis": "samba bug fix and enhancement update",
+     "kind": "bugfix",
+     "severity": "None",
      "date": "2026-09-15",
-     "url": "https://access.redhat.com/errata/RHSA-2026:67583",
+     "url": "https://access.redhat.com/errata/RHBA-2026:67577",
      "items": [
-      "rsyslog: A configuration-dependent issue in rsyslog's optional imptcp input module can allow an unauthenticated remote peer to crash rsyslogd (CVE-2026-19654)"
+      "Winbind chowns / to user when mkhomedir enabled and home is / [rhel-9.8.z] (JIRA:RHEL-180756)"
      ]
     },
     {
@@ -166513,17 +166620,6 @@
      "items": [
       "[rhel-9.8.z] SELinux denial for listen() on SMC socket in unprivileged container (JIRA:RHEL-194512)",
       "[rhel-9] avc:  denied  { prog_run } for  pid=1 comm=\"systemd\" scontext=system_u:system_r:init_t:s0 tcontext=unconfined_u:unconfined_r:container_runtime_t:s0 tclass=bpf (JIRA:RHEL-107507)"
-     ]
-    },
-    {
-     "id": "RHBA-2026:67577",
-     "synopsis": "samba bug fix and enhancement update",
-     "kind": "bugfix",
-     "severity": "None",
-     "date": "2026-09-15",
-     "url": "https://access.redhat.com/errata/RHBA-2026:67577",
-     "items": [
-      "Winbind chowns / to user when mkhomedir enabled and home is / [rhel-9.8.z] (JIRA:RHEL-180756)"
      ]
     },
     {
@@ -166721,20 +166817,20 @@
      ]
     },
     {
-     "id": "RHBA-2026:67306",
-     "synopsis": "NVIDIA OpenGPU RHEL9 kernel module driver container image.",
-     "kind": "bugfix",
-     "severity": "None",
-     "date": "2026-09-14",
-     "url": "https://access.redhat.com/errata/RHBA-2026:67306"
-    },
-    {
      "id": "RHBA-2026:67307",
      "synopsis": "NVIDIA OpenGPU RHEL9 kernel module driver container image.",
      "kind": "bugfix",
      "severity": "None",
      "date": "2026-09-14",
      "url": "https://access.redhat.com/errata/RHBA-2026:67307"
+    },
+    {
+     "id": "RHBA-2026:67306",
+     "synopsis": "NVIDIA OpenGPU RHEL9 kernel module driver container image.",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-09-14",
+     "url": "https://access.redhat.com/errata/RHBA-2026:67306"
     },
     {
      "id": "RHBA-2026:67305",
@@ -172971,14 +173067,14 @@
      "url": "https://access.redhat.com/errata/RHSA-2026:60246"
     },
     {
-     "id": "RHBA-2026:60225",
-     "synopsis": "nftables bug fix and enhancement update",
-     "kind": "bugfix",
-     "severity": "None",
+     "id": "RHSA-2026:60224",
+     "synopsis": "Moderate: pam security update",
+     "kind": "security",
+     "severity": "Moderate",
      "date": "2026-08-26",
-     "url": "https://access.redhat.com/errata/RHBA-2026:60225",
+     "url": "https://access.redhat.com/errata/RHSA-2026:60224",
      "items": [
-      "RHEL9 nftables stable backports (JIRA:RHEL-190549)"
+      "linux-pam: Plaintext password recovery via timing discrepancy in pam_userdb module (CVE-2026-54411)"
      ]
     },
     {
@@ -193889,20 +193985,20 @@
      "url": "https://access.redhat.com/errata/RHBA-2026:30874"
     },
     {
-     "id": "RHBA-2026:30870",
-     "synopsis": "New Application Stream container images",
-     "kind": "bugfix",
-     "severity": "None",
-     "date": "2026-06-29",
-     "url": "https://access.redhat.com/errata/RHBA-2026:30870"
-    },
-    {
      "id": "RHBA-2026:30872",
      "synopsis": "New Application Stream container images",
      "kind": "bugfix",
      "severity": "None",
      "date": "2026-06-29",
      "url": "https://access.redhat.com/errata/RHBA-2026:30872"
+    },
+    {
+     "id": "RHBA-2026:30870",
+     "synopsis": "New Application Stream container images",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-06-29",
+     "url": "https://access.redhat.com/errata/RHBA-2026:30870"
     },
     {
      "id": "RHBA-2026:30868",
@@ -194104,20 +194200,20 @@
      "url": "https://access.redhat.com/errata/RHBA-2026:30159"
     },
     {
-     "id": "RHBA-2026:30158",
-     "synopsis": "New Application Stream container images",
-     "kind": "bugfix",
-     "severity": "None",
-     "date": "2026-06-25",
-     "url": "https://access.redhat.com/errata/RHBA-2026:30158"
-    },
-    {
      "id": "RHBA-2026:30157",
      "synopsis": "New Application Stream container images",
      "kind": "bugfix",
      "severity": "None",
      "date": "2026-06-25",
      "url": "https://access.redhat.com/errata/RHBA-2026:30157"
+    },
+    {
+     "id": "RHBA-2026:30158",
+     "synopsis": "New Application Stream container images",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-06-25",
+     "url": "https://access.redhat.com/errata/RHBA-2026:30158"
     },
     {
      "id": "RHBA-2026:30156",
@@ -202615,6 +202711,18 @@
      ]
     },
     {
+     "id": "RHSA-2026:19368",
+     "synopsis": "Important: rsync security update",
+     "kind": "security",
+     "severity": "Important",
+     "date": "2026-05-19",
+     "url": "https://access.redhat.com/errata/RHSA-2026:19368",
+     "items": [
+      "rsync: rsync server leaks arbitrary client files (CVE-2024-12086)",
+      "rsync: Rsync: Use-after-free vulnerability in extended attribute handling (CVE-2026-41035)"
+     ]
+    },
+    {
      "id": "RHSA-2026:19371",
      "synopsis": "Critical: nginx:1.24 security update",
      "kind": "security",
@@ -202652,15 +202760,15 @@
      ]
     },
     {
-     "id": "RHSA-2026:19368",
-     "synopsis": "Important: rsync security update",
+     "id": "RHSA-2026:19365",
+     "synopsis": "Important: jq security update",
      "kind": "security",
      "severity": "Important",
      "date": "2026-05-19",
-     "url": "https://access.redhat.com/errata/RHSA-2026:19368",
+     "url": "https://access.redhat.com/errata/RHSA-2026:19365",
      "items": [
-      "rsync: rsync server leaks arbitrary client files (CVE-2024-12086)",
-      "rsync: Rsync: Use-after-free vulnerability in extended attribute handling (CVE-2026-41035)"
+      "jq: out-of-bounds read in jv_parse_sized() on error formatting for non-NUL-terminated buffers (CVE-2026-39979)",
+      "jq: jq: Denial of Service via crafted JSON object causing hash collisions (CVE-2026-40164)"
      ]
     },
     {
@@ -202696,45 +202804,6 @@
       "dovecot: ManageSieve: Denial of Service via crafted SASL initial response in AUTHENTICATE command (CVE-2025-59032)",
       "dovecot: denial of service via crafted message before authentication (CVE-2026-27858)",
       "dovecot: denial of service via specially crafted NOOP command (CVE-2026-27857)"
-     ]
-    },
-    {
-     "id": "RHSA-2026:19365",
-     "synopsis": "Important: jq security update",
-     "kind": "security",
-     "severity": "Important",
-     "date": "2026-05-19",
-     "url": "https://access.redhat.com/errata/RHSA-2026:19365",
-     "items": [
-      "jq: out-of-bounds read in jv_parse_sized() on error formatting for non-NUL-terminated buffers (CVE-2026-39979)",
-      "jq: jq: Denial of Service via crafted JSON object causing hash collisions (CVE-2026-40164)"
-     ]
-    },
-    {
-     "id": "RHSA-2026:19362",
-     "synopsis": "Important: gimp security update",
-     "kind": "security",
-     "severity": "Important",
-     "date": "2026-05-19",
-     "url": "https://access.redhat.com/errata/RHSA-2026:19362",
-     "items": [
-      "gimp: GIMP:Memory disclosure and denial of service via specially crafted PCX image (CVE-2026-4887)",
-      "gimp: GIMP: Remote Code Execution via XPM File Parsing Integer Overflow (CVE-2026-4154)",
-      "gimp: GIMP: Remote Code Execution via ANI File Parsing Integer Overflow (CVE-2026-4151)",
-      "gimp: GIMP: Remote Code Execution via malicious JP2 file parsing (CVE-2026-4152)",
-      "GIMP: GIMP: Arbitrary code execution via specially crafted PSD file (CVE-2026-4150)",
-      "gimp: GIMP: Remote Code Execution via PSP file parsing (CVE-2026-4153)"
-     ]
-    },
-    {
-     "id": "RHSA-2026:19359",
-     "synopsis": "Important: openexr security update",
-     "kind": "security",
-     "severity": "Important",
-     "date": "2026-05-19",
-     "url": "https://access.redhat.com/errata/RHSA-2026:19359",
-     "items": [
-      "OpenEXR: OpenEXR: Arbitrary code execution and information disclosure via crafted EXR file (CVE-2026-34588)"
      ]
     },
     {
@@ -202779,6 +202848,63 @@
      ]
     },
     {
+     "id": "RHSA-2026:19362",
+     "synopsis": "Important: gimp security update",
+     "kind": "security",
+     "severity": "Important",
+     "date": "2026-05-19",
+     "url": "https://access.redhat.com/errata/RHSA-2026:19362",
+     "items": [
+      "gimp: GIMP:Memory disclosure and denial of service via specially crafted PCX image (CVE-2026-4887)",
+      "gimp: GIMP: Remote Code Execution via XPM File Parsing Integer Overflow (CVE-2026-4154)",
+      "gimp: GIMP: Remote Code Execution via ANI File Parsing Integer Overflow (CVE-2026-4151)",
+      "gimp: GIMP: Remote Code Execution via malicious JP2 file parsing (CVE-2026-4152)",
+      "GIMP: GIMP: Arbitrary code execution via specially crafted PSD file (CVE-2026-4150)",
+      "gimp: GIMP: Remote Code Execution via PSP file parsing (CVE-2026-4153)"
+     ]
+    },
+    {
+     "id": "RHSA-2026:19359",
+     "synopsis": "Important: openexr security update",
+     "kind": "security",
+     "severity": "Important",
+     "date": "2026-05-19",
+     "url": "https://access.redhat.com/errata/RHSA-2026:19359",
+     "items": [
+      "OpenEXR: OpenEXR: Arbitrary code execution and information disclosure via crafted EXR file (CVE-2026-34588)"
+     ]
+    },
+    {
+     "id": "RHSA-2026:19357",
+     "synopsis": "Important: krb5 security update",
+     "kind": "security",
+     "severity": "Important",
+     "date": "2026-05-19",
+     "url": "https://access.redhat.com/errata/RHSA-2026:19357",
+     "items": [
+      "krb5: MIT Kerberos 5 (krb5): Denial of Service via integer underflow and out-of-bounds read (CVE-2026-40356)",
+      "krb5: MIT Kerberos 5: Denial of Service via NULL pointer dereference in NegoEx mechanism (CVE-2026-40355)"
+     ]
+    },
+    {
+     "id": "RHSA-2026:19353",
+     "synopsis": "Important: opentelemetry-collector security update",
+     "kind": "security",
+     "severity": "Important",
+     "date": "2026-05-19",
+     "url": "https://access.redhat.com/errata/RHSA-2026:19353",
+     "items": [
+      "net/url: Incorrect parsing of IPv6 host literals in net/url (CVE-2026-25679)",
+      "google.golang.org/grpc/grpc-go: google.golang.org/grpc/authz: gRPC-Go: Authorization bypass due to improper HTTP/2 path validation (CVE-2026-33186)",
+      "github.com/go-jose/go-jose/v3: github.com/go-jose/go-jose/v4: Go JOSE: Denial of Service via crafted JSON Web Encryption (JWE) object (CVE-2026-34986)",
+      "crypto/x509: golang: Go crypto/x509: Denial of Service via inefficient certificate chain validation (CVE-2026-32281)",
+      "crypto/x509: golang: Go crypto/x509: Certificate validation bypass due to incorrect DNS constraint application (CVE-2026-33810)",
+      "golang: internal/syscall/unix: Root.Chmod can follow symlinks out of the root (CVE-2026-32282)",
+      "crypto/tls: golang: Go crypto/tls: Denial of Service via multiple TLS 1.3 key update messages (CVE-2026-32283)",
+      "crypto/x509: crypto/tls: golang: Go: Denial of Service vulnerability in certificate chain building (CVE-2026-32280)"
+     ]
+    },
+    {
      "id": "RHSA-2026:19356",
      "synopsis": "Moderate: libsoup security update",
      "kind": "security",
@@ -202814,30 +202940,14 @@
      ]
     },
     {
-     "id": "RHSA-2026:19357",
-     "synopsis": "Important: krb5 security update",
+     "id": "RHSA-2026:19350",
+     "synopsis": "Important: git-lfs security update",
      "kind": "security",
      "severity": "Important",
      "date": "2026-05-19",
-     "url": "https://access.redhat.com/errata/RHSA-2026:19357",
-     "items": [
-      "krb5: MIT Kerberos 5 (krb5): Denial of Service via integer underflow and out-of-bounds read (CVE-2026-40356)",
-      "krb5: MIT Kerberos 5: Denial of Service via NULL pointer dereference in NegoEx mechanism (CVE-2026-40355)"
-     ]
-    },
-    {
-     "id": "RHSA-2026:19353",
-     "synopsis": "Important: opentelemetry-collector security update",
-     "kind": "security",
-     "severity": "Important",
-     "date": "2026-05-19",
-     "url": "https://access.redhat.com/errata/RHSA-2026:19353",
+     "url": "https://access.redhat.com/errata/RHSA-2026:19350",
      "items": [
       "net/url: Incorrect parsing of IPv6 host literals in net/url (CVE-2026-25679)",
-      "google.golang.org/grpc/grpc-go: google.golang.org/grpc/authz: gRPC-Go: Authorization bypass due to improper HTTP/2 path validation (CVE-2026-33186)",
-      "github.com/go-jose/go-jose/v3: github.com/go-jose/go-jose/v4: Go JOSE: Denial of Service via crafted JSON Web Encryption (JWE) object (CVE-2026-34986)",
-      "crypto/x509: golang: Go crypto/x509: Denial of Service via inefficient certificate chain validation (CVE-2026-32281)",
-      "crypto/x509: golang: Go crypto/x509: Certificate validation bypass due to incorrect DNS constraint application (CVE-2026-33810)",
       "golang: internal/syscall/unix: Root.Chmod can follow symlinks out of the root (CVE-2026-32282)",
       "crypto/tls: golang: Go crypto/tls: Denial of Service via multiple TLS 1.3 key update messages (CVE-2026-32283)",
       "crypto/x509: crypto/tls: golang: Go: Denial of Service vulnerability in certificate chain building (CVE-2026-32280)"
@@ -202881,17 +202991,26 @@
      ]
     },
     {
-     "id": "RHSA-2026:19350",
-     "synopsis": "Important: git-lfs security update",
+     "id": "RHSA-2026:19346",
+     "synopsis": "Important: libcap security update",
      "kind": "security",
      "severity": "Important",
      "date": "2026-05-19",
-     "url": "https://access.redhat.com/errata/RHSA-2026:19350",
+     "url": "https://access.redhat.com/errata/RHSA-2026:19346",
      "items": [
-      "net/url: Incorrect parsing of IPv6 host literals in net/url (CVE-2026-25679)",
-      "golang: internal/syscall/unix: Root.Chmod can follow symlinks out of the root (CVE-2026-32282)",
-      "crypto/tls: golang: Go crypto/tls: Denial of Service via multiple TLS 1.3 key update messages (CVE-2026-32283)",
-      "crypto/x509: crypto/tls: golang: Go: Denial of Service vulnerability in certificate chain building (CVE-2026-32280)"
+      "libcap: libcap: Privilege escalation via TOCTOU race condition in cap_set_file() (CVE-2026-4878)"
+     ]
+    },
+    {
+     "id": "RHSA-2026:19345",
+     "synopsis": "Important: LibRaw security update",
+     "kind": "security",
+     "severity": "Important",
+     "date": "2026-05-19",
+     "url": "https://access.redhat.com/errata/RHSA-2026:19345",
+     "items": [
+      "LibRaw: LibRaw: Arbitrary code execution via a specially crafted malicious file (CVE-2026-24450)",
+      "LibRaw: LibRaw: Arbitrary code execution via heap-based buffer overflow in lossless JPEG loading (CVE-2026-21413)"
      ]
     },
     {
@@ -202936,42 +203055,6 @@
      ]
     },
     {
-     "id": "RHSA-2026:19346",
-     "synopsis": "Important: libcap security update",
-     "kind": "security",
-     "severity": "Important",
-     "date": "2026-05-19",
-     "url": "https://access.redhat.com/errata/RHSA-2026:19346",
-     "items": [
-      "libcap: libcap: Privilege escalation via TOCTOU race condition in cap_set_file() (CVE-2026-4878)"
-     ]
-    },
-    {
-     "id": "RHSA-2026:19345",
-     "synopsis": "Important: LibRaw security update",
-     "kind": "security",
-     "severity": "Important",
-     "date": "2026-05-19",
-     "url": "https://access.redhat.com/errata/RHSA-2026:19345",
-     "items": [
-      "LibRaw: LibRaw: Arbitrary code execution via a specially crafted malicious file (CVE-2026-24450)",
-      "LibRaw: LibRaw: Arbitrary code execution via heap-based buffer overflow in lossless JPEG loading (CVE-2026-21413)"
-     ]
-    },
-    {
-     "id": "RHSA-2026:19343",
-     "synopsis": "Important: xorg-x11-server security update",
-     "kind": "security",
-     "severity": "Important",
-     "date": "2026-05-19",
-     "url": "https://access.redhat.com/errata/RHSA-2026:19343",
-     "items": [
-      "xorg: xwayland: X.Org X server: Denial of Service via integer underflow in XKB compatibility map handling (CVE-2026-33999)",
-      "xorg: xwayland: X.Org X server: Use-after-free vulnerability leads to server crash and potential memory corruption (CVE-2026-34001)",
-      "xorg: xwayland: X.Org X server: Information exposure and denial of service via out-of-bounds memory access (CVE-2026-34003)"
-     ]
-    },
-    {
      "id": "RHSA-2026:19344",
      "synopsis": "Important: xorg-x11-server-Xwayland security update",
      "kind": "security",
@@ -202997,6 +203080,19 @@
       "xorg: xwayland: X.Org X server: Use-after-free vulnerability leads to server crash and potential memory corruption (CVE-2026-34001)",
       "xorg: xwayland: X.Org X server: Information exposure and denial of service via out-of-bounds memory access (CVE-2026-34003)",
       "TigerVNC: x0vncserver: TigerVNC x0vncserver: Information disclosure, data manipulation, and denial of service via incorrect permissions (CVE-2026-34352)"
+     ]
+    },
+    {
+     "id": "RHSA-2026:19343",
+     "synopsis": "Important: xorg-x11-server security update",
+     "kind": "security",
+     "severity": "Important",
+     "date": "2026-05-19",
+     "url": "https://access.redhat.com/errata/RHSA-2026:19343",
+     "items": [
+      "xorg: xwayland: X.Org X server: Denial of Service via integer underflow in XKB compatibility map handling (CVE-2026-33999)",
+      "xorg: xwayland: X.Org X server: Use-after-free vulnerability leads to server crash and potential memory corruption (CVE-2026-34001)",
+      "xorg: xwayland: X.Org X server: Information exposure and denial of service via out-of-bounds memory access (CVE-2026-34003)"
      ]
     },
     {
@@ -203086,6 +203182,17 @@
      ]
     },
     {
+     "id": "RHBA-2026:19223",
+     "synopsis": "cups bug fix and enhancement update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-05-19",
+     "url": "https://access.redhat.com/errata/RHBA-2026:19223",
+     "items": [
+      "endless poll loop in http_write when POLLHUP is returned [RHEL 9] (JIRA:RHEL-147214)"
+     ]
+    },
+    {
      "id": "RHBA-2026:19222",
      "synopsis": "samba bug fix and enhancement update",
      "kind": "bugfix",
@@ -203122,29 +203229,16 @@
      ]
     },
     {
-     "id": "RHBA-2026:19223",
-     "synopsis": "cups bug fix and enhancement update",
-     "kind": "bugfix",
-     "severity": "None",
-     "date": "2026-05-19",
-     "url": "https://access.redhat.com/errata/RHBA-2026:19223",
-     "items": [
-      "endless poll loop in http_write when POLLHUP is returned [RHEL 9] (JIRA:RHEL-147214)"
-     ]
-    },
-    {
-     "id": "RHSA-2026:19219",
-     "synopsis": "Important: openssh security update",
+     "id": "RHSA-2026:19216",
+     "synopsis": "Important: python3.9 security update",
      "kind": "security",
      "severity": "Important",
      "date": "2026-05-19",
-     "url": "https://access.redhat.com/errata/RHSA-2026:19219",
+     "url": "https://access.redhat.com/errata/RHSA-2026:19216",
      "items": [
-      "OpenSSH: OpenSSH: Privilege escalation via scp legacy protocol when not preserving file mode (CVE-2026-35385)",
-      "OpenSSH: OpenSSH: Security bypass via mishandling of authorized_keys principals option (CVE-2026-35414)",
-      "OpenSSH: OpenSSH: Information disclosure due to unintended cryptographic algorithm usage (CVE-2026-35387)",
-      "OpenSSH: OpenSSH: Low integrity impact from unconfirmed proxy-mode multiplexing sessions (CVE-2026-35388)",
-      "OpenSSH: OpenSSH: Arbitrary command execution via shell metacharacters in username (CVE-2026-35386)"
+      "python: Python: Command-line option injection in webbrowser.open() via crafted URLs (CVE-2026-4519)",
+      "python: Python: Arbitrary code execution or information disclosure via use-after-free in decompression modules (CVE-2026-6100)",
+      "python: cpython: Python: Arbitrary code execution via command injection in webbrowser.open() API (CVE-2026-4786)"
      ]
     },
     {
@@ -203478,6 +203572,17 @@
      ]
     },
     {
+     "id": "RHBA-2026:19191",
+     "synopsis": "awscli2 bug fix and enhancement update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-05-19",
+     "url": "https://access.redhat.com/errata/RHBA-2026:19191",
+     "items": [
+      "[RFE] Update awscli2 package to the newest upstream version (JIRA:RHEL-157870)"
+     ]
+    },
+    {
      "id": "RHBA-2026:19194",
      "synopsis": "python-awscrt bug fix and enhancement update",
      "kind": "bugfix",
@@ -203521,17 +203626,6 @@
      "url": "https://access.redhat.com/errata/RHBA-2026:19192",
      "items": [
       "[RFE] Update python-prompt-toolkit package to the newest upstream version (JIRA:RHEL-162818)"
-     ]
-    },
-    {
-     "id": "RHBA-2026:19191",
-     "synopsis": "awscli2 bug fix and enhancement update",
-     "kind": "bugfix",
-     "severity": "None",
-     "date": "2026-05-19",
-     "url": "https://access.redhat.com/errata/RHBA-2026:19191",
-     "items": [
-      "[RFE] Update awscli2 package to the newest upstream version (JIRA:RHEL-157870)"
      ]
     },
     {
@@ -205482,6 +205576,14 @@
      "url": "https://access.redhat.com/errata/RHBA-2026:18766"
     },
     {
+     "id": "RHBA-2026:18761",
+     "synopsis": "xorg-x11-server-Xwayland bug fix and enhancement update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-05-19",
+     "url": "https://access.redhat.com/errata/RHBA-2026:18761"
+    },
+    {
      "id": "RHBA-2026:18764",
      "synopsis": "cockpit-ostree bug fix and enhancement update",
      "kind": "bugfix",
@@ -205496,14 +205598,6 @@
      "severity": "None",
      "date": "2026-05-19",
      "url": "https://access.redhat.com/errata/RHBA-2026:18763"
-    },
-    {
-     "id": "RHBA-2026:18761",
-     "synopsis": "xorg-x11-server-Xwayland bug fix and enhancement update",
-     "kind": "bugfix",
-     "severity": "None",
-     "date": "2026-05-19",
-     "url": "https://access.redhat.com/errata/RHBA-2026:18761"
     },
     {
      "id": "RHBA-2026:18765",
@@ -209865,6 +209959,18 @@
      ]
     },
     {
+     "id": "RHSA-2026:13673",
+     "synopsis": "Moderate: corosync security update",
+     "kind": "security",
+     "severity": "Moderate",
+     "date": "2026-05-05",
+     "url": "https://access.redhat.com/errata/RHSA-2026:13673",
+     "items": [
+      "corosync: Corosync: Denial of Service and information disclosure via crafted UDP packet (CVE-2026-35091)",
+      "corosync: Corosync: Denial of Service via integer overflow in join message validation (CVE-2026-35092)"
+     ]
+    },
+    {
      "id": "RHBA-2026:13676",
      "synopsis": "linux-firmware bug fix and enhancement update",
      "kind": "bugfix",
@@ -209885,18 +209991,6 @@
      "items": [
       "cryptography: cryptography Subgroup Attack Due to Missing Subgroup Validation for SECT Curves (CVE-2026-26007)",
       "pyjwt: PyJWT accepts unknown `crit` header extensions (RFC 7515 ?4.1.11 MUST violation) (CVE-2026-32597)"
-     ]
-    },
-    {
-     "id": "RHSA-2026:13673",
-     "synopsis": "Moderate: corosync security update",
-     "kind": "security",
-     "severity": "Moderate",
-     "date": "2026-05-05",
-     "url": "https://access.redhat.com/errata/RHSA-2026:13673",
-     "items": [
-      "corosync: Corosync: Denial of Service and information disclosure via crafted UDP packet (CVE-2026-35091)",
-      "corosync: Corosync: Denial of Service via integer overflow in join message validation (CVE-2026-35092)"
      ]
     },
     {
@@ -212416,6 +212510,17 @@
      "url": "https://access.redhat.com/errata/RHBA-2026:9337"
     },
     {
+     "id": "RHBA-2026:9328",
+     "synopsis": "krb5 bug fix and enhancement update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-04-21",
+     "url": "https://access.redhat.com/errata/RHBA-2026:9328",
+     "items": [
+      "krad: packet ID fetched from uninitialized variable [rhel-9.7.z] (JIRA:RHEL-150953)"
+     ]
+    },
+    {
      "id": "RHBA-2026:9327",
      "synopsis": "microcode_ctl bug fix and enhancement update",
      "kind": "bugfix",
@@ -212427,14 +212532,26 @@
      ]
     },
     {
-     "id": "RHBA-2026:9328",
-     "synopsis": "krb5 bug fix and enhancement update",
+     "id": "RHBA-2026:9324",
+     "synopsis": "rust-coreos-installer bug fix and enhancement update",
      "kind": "bugfix",
      "severity": "None",
      "date": "2026-04-21",
-     "url": "https://access.redhat.com/errata/RHBA-2026:9328",
+     "url": "https://access.redhat.com/errata/RHBA-2026:9324",
      "items": [
-      "krad: packet ID fetched from uninitialized variable [rhel-9.7.z] (JIRA:RHEL-150953)"
+      "Backport https://github.com/coreos/coreos-installer/pull/1699 [rhel-9.7.z] (JIRA:RHEL-135350)",
+      "Backport https://github.com/coreos/coreos-installer/pull/1692 [rhel-9.7.z] (JIRA:RHEL-135671)"
+     ]
+    },
+    {
+     "id": "RHBA-2026:9323",
+     "synopsis": "booth bug fix and enhancement update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-04-21",
+     "url": "https://access.redhat.com/errata/RHBA-2026:9323",
+     "items": [
+      "Booth Arbitrator Hangs with default config in RHEL 9.6 [rhel-9.7.z] (JIRA:RHEL-133741)"
      ]
     },
     {
@@ -212459,29 +212576,6 @@
      "url": "https://access.redhat.com/errata/RHBA-2026:9325",
      "items": [
       "Selinux type container_engine_t is missing permissions to allow write to audit log [rhel-9.7.z] (JIRA:RHEL-150544)"
-     ]
-    },
-    {
-     "id": "RHBA-2026:9324",
-     "synopsis": "rust-coreos-installer bug fix and enhancement update",
-     "kind": "bugfix",
-     "severity": "None",
-     "date": "2026-04-21",
-     "url": "https://access.redhat.com/errata/RHBA-2026:9324",
-     "items": [
-      "Backport https://github.com/coreos/coreos-installer/pull/1699 [rhel-9.7.z] (JIRA:RHEL-135350)",
-      "Backport https://github.com/coreos/coreos-installer/pull/1692 [rhel-9.7.z] (JIRA:RHEL-135671)"
-     ]
-    },
-    {
-     "id": "RHBA-2026:9323",
-     "synopsis": "booth bug fix and enhancement update",
-     "kind": "bugfix",
-     "severity": "None",
-     "date": "2026-04-21",
-     "url": "https://access.redhat.com/errata/RHBA-2026:9323",
-     "items": [
-      "Booth Arbitrator Hangs with default config in RHEL 9.6 [rhel-9.7.z] (JIRA:RHEL-133741)"
      ]
     },
     {
@@ -236772,6 +236866,17 @@
        "url": "https://access.redhat.com/errata/RHBA-2026:90843"
       },
       {
+       "id": "RHBA-2026:90818",
+       "synopsis": "linux-firmware bug fix and enhancement update",
+       "kind": "bugfix",
+       "severity": "None",
+       "date": "2026-10-27",
+       "url": "https://access.redhat.com/errata/RHBA-2026:90818",
+       "items": [
+        "Update linux-firmware to latest upstream [rhel-9.8.z] (JIRA:RHEL-262481)"
+       ]
+      },
+      {
        "id": "RHBA-2026:90816",
        "synopsis": "bind bug fix and enhancement update",
        "kind": "bugfix",
@@ -236794,14 +236899,26 @@
        ]
       },
       {
-       "id": "RHBA-2026:90818",
-       "synopsis": "linux-firmware bug fix and enhancement update",
+       "id": "RHBA-2026:90810",
+       "synopsis": "seabios bug fix and enhancement update",
        "kind": "bugfix",
        "severity": "None",
        "date": "2026-10-27",
-       "url": "https://access.redhat.com/errata/RHBA-2026:90818",
+       "url": "https://access.redhat.com/errata/RHBA-2026:90810",
        "items": [
-        "Update linux-firmware to latest upstream [rhel-9.8.z] (JIRA:RHEL-262481)"
+        "Backport opt/org.seabios/pci64 to SeaBIOS 1.16 / el9 [rhel-9.8.z] (JIRA:RHEL-240025)"
+       ]
+      },
+      {
+       "id": "RHSA-2026:90811",
+       "synopsis": "Moderate: grafana security update",
+       "kind": "security",
+       "severity": "Moderate",
+       "date": "2026-10-27",
+       "url": "https://access.redhat.com/errata/RHSA-2026:90811",
+       "items": [
+        "grafana: Grafana: Denial of Service via unbounded memory growth in OAuth login route (CVE-2026-8609)",
+        "grafana: Grafana: Denial of Service via excessive memory allocation from large API request payloads (CVE-2026-33382)"
        ]
       },
       {
@@ -236838,26 +236955,15 @@
        ]
       },
       {
-       "id": "RHBA-2026:90810",
-       "synopsis": "seabios bug fix and enhancement update",
+       "id": "RHBA-2026:90809",
+       "synopsis": "freeradius bug fix and enhancement update",
        "kind": "bugfix",
        "severity": "None",
        "date": "2026-10-27",
-       "url": "https://access.redhat.com/errata/RHBA-2026:90810",
+       "url": "https://access.redhat.com/errata/RHBA-2026:90809",
        "items": [
-        "Backport opt/org.seabios/pci64 to SeaBIOS 1.16 / el9 [rhel-9.8.z] (JIRA:RHEL-240025)"
-       ]
-      },
-      {
-       "id": "RHSA-2026:90811",
-       "synopsis": "Moderate: grafana security update",
-       "kind": "security",
-       "severity": "Moderate",
-       "date": "2026-10-27",
-       "url": "https://access.redhat.com/errata/RHSA-2026:90811",
-       "items": [
-        "grafana: Grafana: Denial of Service via unbounded memory growth in OAuth login route (CVE-2026-8609)",
-        "grafana: Grafana: Denial of Service via excessive memory allocation from large API request payloads (CVE-2026-33382)"
+        "freeradius-3.0.27 crashes with SIGABRT (_fr_talloc_fault_simple) during LDAP reconnect/cleanup [rhel-9.8.z] (JIRA:RHEL-264961)",
+        "[freeradius] Build for 9.8 was released with lower nvr than build for 9.7 (JIRA:RHEL-245268)"
        ]
       },
       {
@@ -236870,18 +236976,6 @@
        "items": [
         "live migration failed or get failed WSFC test result during WSFC testing [rhel-9.8.z] (JIRA:RHEL-166032)",
         "qemu-kvm hung during drain after double pause [rhel-9.8.z] (JIRA:RHEL-190700)"
-       ]
-      },
-      {
-       "id": "RHBA-2026:90809",
-       "synopsis": "freeradius bug fix and enhancement update",
-       "kind": "bugfix",
-       "severity": "None",
-       "date": "2026-10-27",
-       "url": "https://access.redhat.com/errata/RHBA-2026:90809",
-       "items": [
-        "freeradius-3.0.27 crashes with SIGABRT (_fr_talloc_fault_simple) during LDAP reconnect/cleanup [rhel-9.8.z] (JIRA:RHEL-264961)",
-        "[freeradius] Build for 9.8 was released with lower nvr than build for 9.7 (JIRA:RHEL-245268)"
        ]
       },
       {
@@ -246567,6 +246661,17 @@
        "url": "https://access.redhat.com/errata/RHBA-2026:76638"
       },
       {
+       "id": "RHBA-2026:76635",
+       "synopsis": "samba bug fix and enhancement update",
+       "kind": "bugfix",
+       "severity": "None",
+       "date": "2026-10-06",
+       "url": "https://access.redhat.com/errata/RHBA-2026:76635",
+       "items": [
+        "Winbind lsa_OpenPolicy() fails with NT_STATUS_RPC_CANNOT_SUPPORT on samba-4.23.5-10.el9_8 (JIRA:RHEL-257111)"
+       ]
+      },
+      {
        "id": "RHBA-2026:76636",
        "synopsis": "selinux-policy bug fix and enhancement update",
        "kind": "bugfix",
@@ -246586,28 +246691,6 @@
        "url": "https://access.redhat.com/errata/RHBA-2026:76634",
        "items": [
         "[rhel9.8.z] pvscan of multiple imsm device post-switchroot interrupted resulting in mount/boot failure (JIRA:RHEL-256168)"
-       ]
-      },
-      {
-       "id": "RHBA-2026:76635",
-       "synopsis": "samba bug fix and enhancement update",
-       "kind": "bugfix",
-       "severity": "None",
-       "date": "2026-10-06",
-       "url": "https://access.redhat.com/errata/RHBA-2026:76635",
-       "items": [
-        "Winbind lsa_OpenPolicy() fails with NT_STATUS_RPC_CANNOT_SUPPORT on samba-4.23.5-10.el9_8 (JIRA:RHEL-257111)"
-       ]
-      },
-      {
-       "id": "RHBA-2026:76630",
-       "synopsis": "insights-core bug fix and enhancement update",
-       "kind": "bugfix",
-       "severity": "None",
-       "date": "2026-10-06",
-       "url": "https://access.redhat.com/errata/RHBA-2026:76630",
-       "items": [
-        "[rhel-9] Regular update insights-core to v3.8.2 [rhel-9.8.z] (JIRA:RHEL-271314)"
        ]
       },
       {
@@ -246652,6 +246735,17 @@
        "url": "https://access.redhat.com/errata/RHBA-2026:76631",
        "items": [
         "Incorrect Python parameter name in brotli makes CVE-2025-66471 fixes ineffective (JIRA:RHEL-221134)"
+       ]
+      },
+      {
+       "id": "RHBA-2026:76630",
+       "synopsis": "insights-core bug fix and enhancement update",
+       "kind": "bugfix",
+       "severity": "None",
+       "date": "2026-10-06",
+       "url": "https://access.redhat.com/errata/RHBA-2026:76630",
+       "items": [
+        "[rhel-9] Regular update insights-core to v3.8.2 [rhel-9.8.z] (JIRA:RHEL-271314)"
        ]
       },
       {
@@ -255064,6 +255158,17 @@
        ]
       },
       {
+       "id": "RHBA-2026:67589",
+       "synopsis": "cockpit bug fix and enhancement update",
+       "kind": "bugfix",
+       "severity": "None",
+       "date": "2026-09-15",
+       "url": "https://access.redhat.com/errata/RHBA-2026:67589",
+       "items": [
+        "[RHEL 9] Handle encryption passwords in sosreport [rhel-9.8.z] (JIRA:RHEL-220573)"
+       ]
+      },
+      {
        "id": "RHBA-2026:67588",
        "synopsis": "systemd bug fix and enhancement update",
        "kind": "bugfix",
@@ -255087,14 +255192,14 @@
        ]
       },
       {
-       "id": "RHBA-2026:67589",
-       "synopsis": "cockpit bug fix and enhancement update",
-       "kind": "bugfix",
-       "severity": "None",
+       "id": "RHSA-2026:67583",
+       "synopsis": "Low: rsyslog security update",
+       "kind": "security",
+       "severity": "Low",
        "date": "2026-09-15",
-       "url": "https://access.redhat.com/errata/RHBA-2026:67589",
+       "url": "https://access.redhat.com/errata/RHSA-2026:67583",
        "items": [
-        "[RHEL 9] Handle encryption passwords in sosreport [rhel-9.8.z] (JIRA:RHEL-220573)"
+        "rsyslog: A configuration-dependent issue in rsyslog's optional imptcp input module can allow an unauthenticated remote peer to crash rsyslogd (CVE-2026-19654)"
        ]
       },
       {
@@ -255109,14 +255214,14 @@
        ]
       },
       {
-       "id": "RHSA-2026:67583",
-       "synopsis": "Low: rsyslog security update",
-       "kind": "security",
-       "severity": "Low",
+       "id": "RHBA-2026:67577",
+       "synopsis": "samba bug fix and enhancement update",
+       "kind": "bugfix",
+       "severity": "None",
        "date": "2026-09-15",
-       "url": "https://access.redhat.com/errata/RHSA-2026:67583",
+       "url": "https://access.redhat.com/errata/RHBA-2026:67577",
        "items": [
-        "rsyslog: A configuration-dependent issue in rsyslog's optional imptcp input module can allow an unauthenticated remote peer to crash rsyslogd (CVE-2026-19654)"
+        "Winbind chowns / to user when mkhomedir enabled and home is / [rhel-9.8.z] (JIRA:RHEL-180756)"
        ]
       },
       {
@@ -255129,17 +255234,6 @@
        "items": [
         "[rhel-9.8.z] SELinux denial for listen() on SMC socket in unprivileged container (JIRA:RHEL-194512)",
         "[rhel-9] avc:  denied  { prog_run } for  pid=1 comm=\"systemd\" scontext=system_u:system_r:init_t:s0 tcontext=unconfined_u:unconfined_r:container_runtime_t:s0 tclass=bpf (JIRA:RHEL-107507)"
-       ]
-      },
-      {
-       "id": "RHBA-2026:67577",
-       "synopsis": "samba bug fix and enhancement update",
-       "kind": "bugfix",
-       "severity": "None",
-       "date": "2026-09-15",
-       "url": "https://access.redhat.com/errata/RHBA-2026:67577",
-       "items": [
-        "Winbind chowns / to user when mkhomedir enabled and home is / [rhel-9.8.z] (JIRA:RHEL-180756)"
        ]
       },
       {
@@ -255337,20 +255431,20 @@
        ]
       },
       {
-       "id": "RHBA-2026:67306",
-       "synopsis": "NVIDIA OpenGPU RHEL9 kernel module driver container image.",
-       "kind": "bugfix",
-       "severity": "None",
-       "date": "2026-09-14",
-       "url": "https://access.redhat.com/errata/RHBA-2026:67306"
-      },
-      {
        "id": "RHBA-2026:67307",
        "synopsis": "NVIDIA OpenGPU RHEL9 kernel module driver container image.",
        "kind": "bugfix",
        "severity": "None",
        "date": "2026-09-14",
        "url": "https://access.redhat.com/errata/RHBA-2026:67307"
+      },
+      {
+       "id": "RHBA-2026:67306",
+       "synopsis": "NVIDIA OpenGPU RHEL9 kernel module driver container image.",
+       "kind": "bugfix",
+       "severity": "None",
+       "date": "2026-09-14",
+       "url": "https://access.redhat.com/errata/RHBA-2026:67306"
       },
       {
        "id": "RHBA-2026:67305",
@@ -261592,14 +261686,14 @@
        "url": "https://access.redhat.com/errata/RHSA-2026:60246"
       },
       {
-       "id": "RHBA-2026:60225",
-       "synopsis": "nftables bug fix and enhancement update",
-       "kind": "bugfix",
-       "severity": "None",
+       "id": "RHSA-2026:60224",
+       "synopsis": "Moderate: pam security update",
+       "kind": "security",
+       "severity": "Moderate",
        "date": "2026-08-26",
-       "url": "https://access.redhat.com/errata/RHBA-2026:60225",
+       "url": "https://access.redhat.com/errata/RHSA-2026:60224",
        "items": [
-        "RHEL9 nftables stable backports (JIRA:RHEL-190549)"
+        "linux-pam: Plaintext password recovery via timing discrepancy in pam_userdb module (CVE-2026-54411)"
        ]
       },
       {
@@ -282520,20 +282614,20 @@
        "url": "https://access.redhat.com/errata/RHBA-2026:30874"
       },
       {
-       "id": "RHBA-2026:30870",
-       "synopsis": "New Application Stream container images",
-       "kind": "bugfix",
-       "severity": "None",
-       "date": "2026-06-29",
-       "url": "https://access.redhat.com/errata/RHBA-2026:30870"
-      },
-      {
        "id": "RHBA-2026:30872",
        "synopsis": "New Application Stream container images",
        "kind": "bugfix",
        "severity": "None",
        "date": "2026-06-29",
        "url": "https://access.redhat.com/errata/RHBA-2026:30872"
+      },
+      {
+       "id": "RHBA-2026:30870",
+       "synopsis": "New Application Stream container images",
+       "kind": "bugfix",
+       "severity": "None",
+       "date": "2026-06-29",
+       "url": "https://access.redhat.com/errata/RHBA-2026:30870"
       },
       {
        "id": "RHBA-2026:30868",
@@ -282735,20 +282829,20 @@
        "url": "https://access.redhat.com/errata/RHBA-2026:30159"
       },
       {
-       "id": "RHBA-2026:30158",
-       "synopsis": "New Application Stream container images",
-       "kind": "bugfix",
-       "severity": "None",
-       "date": "2026-06-25",
-       "url": "https://access.redhat.com/errata/RHBA-2026:30158"
-      },
-      {
        "id": "RHBA-2026:30157",
        "synopsis": "New Application Stream container images",
        "kind": "bugfix",
        "severity": "None",
        "date": "2026-06-25",
        "url": "https://access.redhat.com/errata/RHBA-2026:30157"
+      },
+      {
+       "id": "RHBA-2026:30158",
+       "synopsis": "New Application Stream container images",
+       "kind": "bugfix",
+       "severity": "None",
+       "date": "2026-06-25",
+       "url": "https://access.redhat.com/errata/RHBA-2026:30158"
       },
       {
        "id": "RHBA-2026:30156",
@@ -291251,6 +291345,18 @@
        ]
       },
       {
+       "id": "RHSA-2026:19368",
+       "synopsis": "Important: rsync security update",
+       "kind": "security",
+       "severity": "Important",
+       "date": "2026-05-19",
+       "url": "https://access.redhat.com/errata/RHSA-2026:19368",
+       "items": [
+        "rsync: rsync server leaks arbitrary client files (CVE-2024-12086)",
+        "rsync: Rsync: Use-after-free vulnerability in extended attribute handling (CVE-2026-41035)"
+       ]
+      },
+      {
        "id": "RHSA-2026:19371",
        "synopsis": "Critical: nginx:1.24 security update",
        "kind": "security",
@@ -291288,15 +291394,15 @@
        ]
       },
       {
-       "id": "RHSA-2026:19368",
-       "synopsis": "Important: rsync security update",
+       "id": "RHSA-2026:19365",
+       "synopsis": "Important: jq security update",
        "kind": "security",
        "severity": "Important",
        "date": "2026-05-19",
-       "url": "https://access.redhat.com/errata/RHSA-2026:19368",
+       "url": "https://access.redhat.com/errata/RHSA-2026:19365",
        "items": [
-        "rsync: rsync server leaks arbitrary client files (CVE-2024-12086)",
-        "rsync: Rsync: Use-after-free vulnerability in extended attribute handling (CVE-2026-41035)"
+        "jq: out-of-bounds read in jv_parse_sized() on error formatting for non-NUL-terminated buffers (CVE-2026-39979)",
+        "jq: jq: Denial of Service via crafted JSON object causing hash collisions (CVE-2026-40164)"
        ]
       },
       {
@@ -291332,45 +291438,6 @@
         "dovecot: ManageSieve: Denial of Service via crafted SASL initial response in AUTHENTICATE command (CVE-2025-59032)",
         "dovecot: denial of service via crafted message before authentication (CVE-2026-27858)",
         "dovecot: denial of service via specially crafted NOOP command (CVE-2026-27857)"
-       ]
-      },
-      {
-       "id": "RHSA-2026:19365",
-       "synopsis": "Important: jq security update",
-       "kind": "security",
-       "severity": "Important",
-       "date": "2026-05-19",
-       "url": "https://access.redhat.com/errata/RHSA-2026:19365",
-       "items": [
-        "jq: out-of-bounds read in jv_parse_sized() on error formatting for non-NUL-terminated buffers (CVE-2026-39979)",
-        "jq: jq: Denial of Service via crafted JSON object causing hash collisions (CVE-2026-40164)"
-       ]
-      },
-      {
-       "id": "RHSA-2026:19362",
-       "synopsis": "Important: gimp security update",
-       "kind": "security",
-       "severity": "Important",
-       "date": "2026-05-19",
-       "url": "https://access.redhat.com/errata/RHSA-2026:19362",
-       "items": [
-        "gimp: GIMP:Memory disclosure and denial of service via specially crafted PCX image (CVE-2026-4887)",
-        "gimp: GIMP: Remote Code Execution via XPM File Parsing Integer Overflow (CVE-2026-4154)",
-        "gimp: GIMP: Remote Code Execution via ANI File Parsing Integer Overflow (CVE-2026-4151)",
-        "gimp: GIMP: Remote Code Execution via malicious JP2 file parsing (CVE-2026-4152)",
-        "GIMP: GIMP: Arbitrary code execution via specially crafted PSD file (CVE-2026-4150)",
-        "gimp: GIMP: Remote Code Execution via PSP file parsing (CVE-2026-4153)"
-       ]
-      },
-      {
-       "id": "RHSA-2026:19359",
-       "synopsis": "Important: openexr security update",
-       "kind": "security",
-       "severity": "Important",
-       "date": "2026-05-19",
-       "url": "https://access.redhat.com/errata/RHSA-2026:19359",
-       "items": [
-        "OpenEXR: OpenEXR: Arbitrary code execution and information disclosure via crafted EXR file (CVE-2026-34588)"
        ]
       },
       {
@@ -291415,6 +291482,63 @@
        ]
       },
       {
+       "id": "RHSA-2026:19362",
+       "synopsis": "Important: gimp security update",
+       "kind": "security",
+       "severity": "Important",
+       "date": "2026-05-19",
+       "url": "https://access.redhat.com/errata/RHSA-2026:19362",
+       "items": [
+        "gimp: GIMP:Memory disclosure and denial of service via specially crafted PCX image (CVE-2026-4887)",
+        "gimp: GIMP: Remote Code Execution via XPM File Parsing Integer Overflow (CVE-2026-4154)",
+        "gimp: GIMP: Remote Code Execution via ANI File Parsing Integer Overflow (CVE-2026-4151)",
+        "gimp: GIMP: Remote Code Execution via malicious JP2 file parsing (CVE-2026-4152)",
+        "GIMP: GIMP: Arbitrary code execution via specially crafted PSD file (CVE-2026-4150)",
+        "gimp: GIMP: Remote Code Execution via PSP file parsing (CVE-2026-4153)"
+       ]
+      },
+      {
+       "id": "RHSA-2026:19359",
+       "synopsis": "Important: openexr security update",
+       "kind": "security",
+       "severity": "Important",
+       "date": "2026-05-19",
+       "url": "https://access.redhat.com/errata/RHSA-2026:19359",
+       "items": [
+        "OpenEXR: OpenEXR: Arbitrary code execution and information disclosure via crafted EXR file (CVE-2026-34588)"
+       ]
+      },
+      {
+       "id": "RHSA-2026:19357",
+       "synopsis": "Important: krb5 security update",
+       "kind": "security",
+       "severity": "Important",
+       "date": "2026-05-19",
+       "url": "https://access.redhat.com/errata/RHSA-2026:19357",
+       "items": [
+        "krb5: MIT Kerberos 5 (krb5): Denial of Service via integer underflow and out-of-bounds read (CVE-2026-40356)",
+        "krb5: MIT Kerberos 5: Denial of Service via NULL pointer dereference in NegoEx mechanism (CVE-2026-40355)"
+       ]
+      },
+      {
+       "id": "RHSA-2026:19353",
+       "synopsis": "Important: opentelemetry-collector security update",
+       "kind": "security",
+       "severity": "Important",
+       "date": "2026-05-19",
+       "url": "https://access.redhat.com/errata/RHSA-2026:19353",
+       "items": [
+        "net/url: Incorrect parsing of IPv6 host literals in net/url (CVE-2026-25679)",
+        "google.golang.org/grpc/grpc-go: google.golang.org/grpc/authz: gRPC-Go: Authorization bypass due to improper HTTP/2 path validation (CVE-2026-33186)",
+        "github.com/go-jose/go-jose/v3: github.com/go-jose/go-jose/v4: Go JOSE: Denial of Service via crafted JSON Web Encryption (JWE) object (CVE-2026-34986)",
+        "crypto/x509: golang: Go crypto/x509: Denial of Service via inefficient certificate chain validation (CVE-2026-32281)",
+        "crypto/x509: golang: Go crypto/x509: Certificate validation bypass due to incorrect DNS constraint application (CVE-2026-33810)",
+        "golang: internal/syscall/unix: Root.Chmod can follow symlinks out of the root (CVE-2026-32282)",
+        "crypto/tls: golang: Go crypto/tls: Denial of Service via multiple TLS 1.3 key update messages (CVE-2026-32283)",
+        "crypto/x509: crypto/tls: golang: Go: Denial of Service vulnerability in certificate chain building (CVE-2026-32280)"
+       ]
+      },
+      {
        "id": "RHSA-2026:19356",
        "synopsis": "Moderate: libsoup security update",
        "kind": "security",
@@ -291450,30 +291574,14 @@
        ]
       },
       {
-       "id": "RHSA-2026:19357",
-       "synopsis": "Important: krb5 security update",
+       "id": "RHSA-2026:19350",
+       "synopsis": "Important: git-lfs security update",
        "kind": "security",
        "severity": "Important",
        "date": "2026-05-19",
-       "url": "https://access.redhat.com/errata/RHSA-2026:19357",
-       "items": [
-        "krb5: MIT Kerberos 5 (krb5): Denial of Service via integer underflow and out-of-bounds read (CVE-2026-40356)",
-        "krb5: MIT Kerberos 5: Denial of Service via NULL pointer dereference in NegoEx mechanism (CVE-2026-40355)"
-       ]
-      },
-      {
-       "id": "RHSA-2026:19353",
-       "synopsis": "Important: opentelemetry-collector security update",
-       "kind": "security",
-       "severity": "Important",
-       "date": "2026-05-19",
-       "url": "https://access.redhat.com/errata/RHSA-2026:19353",
+       "url": "https://access.redhat.com/errata/RHSA-2026:19350",
        "items": [
         "net/url: Incorrect parsing of IPv6 host literals in net/url (CVE-2026-25679)",
-        "google.golang.org/grpc/grpc-go: google.golang.org/grpc/authz: gRPC-Go: Authorization bypass due to improper HTTP/2 path validation (CVE-2026-33186)",
-        "github.com/go-jose/go-jose/v3: github.com/go-jose/go-jose/v4: Go JOSE: Denial of Service via crafted JSON Web Encryption (JWE) object (CVE-2026-34986)",
-        "crypto/x509: golang: Go crypto/x509: Denial of Service via inefficient certificate chain validation (CVE-2026-32281)",
-        "crypto/x509: golang: Go crypto/x509: Certificate validation bypass due to incorrect DNS constraint application (CVE-2026-33810)",
         "golang: internal/syscall/unix: Root.Chmod can follow symlinks out of the root (CVE-2026-32282)",
         "crypto/tls: golang: Go crypto/tls: Denial of Service via multiple TLS 1.3 key update messages (CVE-2026-32283)",
         "crypto/x509: crypto/tls: golang: Go: Denial of Service vulnerability in certificate chain building (CVE-2026-32280)"
@@ -291517,17 +291625,26 @@
        ]
       },
       {
-       "id": "RHSA-2026:19350",
-       "synopsis": "Important: git-lfs security update",
+       "id": "RHSA-2026:19346",
+       "synopsis": "Important: libcap security update",
        "kind": "security",
        "severity": "Important",
        "date": "2026-05-19",
-       "url": "https://access.redhat.com/errata/RHSA-2026:19350",
+       "url": "https://access.redhat.com/errata/RHSA-2026:19346",
        "items": [
-        "net/url: Incorrect parsing of IPv6 host literals in net/url (CVE-2026-25679)",
-        "golang: internal/syscall/unix: Root.Chmod can follow symlinks out of the root (CVE-2026-32282)",
-        "crypto/tls: golang: Go crypto/tls: Denial of Service via multiple TLS 1.3 key update messages (CVE-2026-32283)",
-        "crypto/x509: crypto/tls: golang: Go: Denial of Service vulnerability in certificate chain building (CVE-2026-32280)"
+        "libcap: libcap: Privilege escalation via TOCTOU race condition in cap_set_file() (CVE-2026-4878)"
+       ]
+      },
+      {
+       "id": "RHSA-2026:19345",
+       "synopsis": "Important: LibRaw security update",
+       "kind": "security",
+       "severity": "Important",
+       "date": "2026-05-19",
+       "url": "https://access.redhat.com/errata/RHSA-2026:19345",
+       "items": [
+        "LibRaw: LibRaw: Arbitrary code execution via a specially crafted malicious file (CVE-2026-24450)",
+        "LibRaw: LibRaw: Arbitrary code execution via heap-based buffer overflow in lossless JPEG loading (CVE-2026-21413)"
        ]
       },
       {
@@ -291572,42 +291689,6 @@
        ]
       },
       {
-       "id": "RHSA-2026:19346",
-       "synopsis": "Important: libcap security update",
-       "kind": "security",
-       "severity": "Important",
-       "date": "2026-05-19",
-       "url": "https://access.redhat.com/errata/RHSA-2026:19346",
-       "items": [
-        "libcap: libcap: Privilege escalation via TOCTOU race condition in cap_set_file() (CVE-2026-4878)"
-       ]
-      },
-      {
-       "id": "RHSA-2026:19345",
-       "synopsis": "Important: LibRaw security update",
-       "kind": "security",
-       "severity": "Important",
-       "date": "2026-05-19",
-       "url": "https://access.redhat.com/errata/RHSA-2026:19345",
-       "items": [
-        "LibRaw: LibRaw: Arbitrary code execution via a specially crafted malicious file (CVE-2026-24450)",
-        "LibRaw: LibRaw: Arbitrary code execution via heap-based buffer overflow in lossless JPEG loading (CVE-2026-21413)"
-       ]
-      },
-      {
-       "id": "RHSA-2026:19343",
-       "synopsis": "Important: xorg-x11-server security update",
-       "kind": "security",
-       "severity": "Important",
-       "date": "2026-05-19",
-       "url": "https://access.redhat.com/errata/RHSA-2026:19343",
-       "items": [
-        "xorg: xwayland: X.Org X server: Denial of Service via integer underflow in XKB compatibility map handling (CVE-2026-33999)",
-        "xorg: xwayland: X.Org X server: Use-after-free vulnerability leads to server crash and potential memory corruption (CVE-2026-34001)",
-        "xorg: xwayland: X.Org X server: Information exposure and denial of service via out-of-bounds memory access (CVE-2026-34003)"
-       ]
-      },
-      {
        "id": "RHSA-2026:19344",
        "synopsis": "Important: xorg-x11-server-Xwayland security update",
        "kind": "security",
@@ -291633,6 +291714,19 @@
         "xorg: xwayland: X.Org X server: Use-after-free vulnerability leads to server crash and potential memory corruption (CVE-2026-34001)",
         "xorg: xwayland: X.Org X server: Information exposure and denial of service via out-of-bounds memory access (CVE-2026-34003)",
         "TigerVNC: x0vncserver: TigerVNC x0vncserver: Information disclosure, data manipulation, and denial of service via incorrect permissions (CVE-2026-34352)"
+       ]
+      },
+      {
+       "id": "RHSA-2026:19343",
+       "synopsis": "Important: xorg-x11-server security update",
+       "kind": "security",
+       "severity": "Important",
+       "date": "2026-05-19",
+       "url": "https://access.redhat.com/errata/RHSA-2026:19343",
+       "items": [
+        "xorg: xwayland: X.Org X server: Denial of Service via integer underflow in XKB compatibility map handling (CVE-2026-33999)",
+        "xorg: xwayland: X.Org X server: Use-after-free vulnerability leads to server crash and potential memory corruption (CVE-2026-34001)",
+        "xorg: xwayland: X.Org X server: Information exposure and denial of service via out-of-bounds memory access (CVE-2026-34003)"
        ]
       },
       {
@@ -291722,6 +291816,17 @@
        ]
       },
       {
+       "id": "RHBA-2026:19223",
+       "synopsis": "cups bug fix and enhancement update",
+       "kind": "bugfix",
+       "severity": "None",
+       "date": "2026-05-19",
+       "url": "https://access.redhat.com/errata/RHBA-2026:19223",
+       "items": [
+        "endless poll loop in http_write when POLLHUP is returned [RHEL 9] (JIRA:RHEL-147214)"
+       ]
+      },
+      {
        "id": "RHBA-2026:19222",
        "synopsis": "samba bug fix and enhancement update",
        "kind": "bugfix",
@@ -291758,29 +291863,16 @@
        ]
       },
       {
-       "id": "RHBA-2026:19223",
-       "synopsis": "cups bug fix and enhancement update",
-       "kind": "bugfix",
-       "severity": "None",
-       "date": "2026-05-19",
-       "url": "https://access.redhat.com/errata/RHBA-2026:19223",
-       "items": [
-        "endless poll loop in http_write when POLLHUP is returned [RHEL 9] (JIRA:RHEL-147214)"
-       ]
-      },
-      {
-       "id": "RHSA-2026:19219",
-       "synopsis": "Important: openssh security update",
+       "id": "RHSA-2026:19216",
+       "synopsis": "Important: python3.9 security update",
        "kind": "security",
        "severity": "Important",
        "date": "2026-05-19",
-       "url": "https://access.redhat.com/errata/RHSA-2026:19219",
+       "url": "https://access.redhat.com/errata/RHSA-2026:19216",
        "items": [
-        "OpenSSH: OpenSSH: Privilege escalation via scp legacy protocol when not preserving file mode (CVE-2026-35385)",
-        "OpenSSH: OpenSSH: Security bypass via mishandling of authorized_keys principals option (CVE-2026-35414)",
-        "OpenSSH: OpenSSH: Information disclosure due to unintended cryptographic algorithm usage (CVE-2026-35387)",
-        "OpenSSH: OpenSSH: Low integrity impact from unconfirmed proxy-mode multiplexing sessions (CVE-2026-35388)",
-        "OpenSSH: OpenSSH: Arbitrary command execution via shell metacharacters in username (CVE-2026-35386)"
+        "python: Python: Command-line option injection in webbrowser.open() via crafted URLs (CVE-2026-4519)",
+        "python: Python: Arbitrary code execution or information disclosure via use-after-free in decompression modules (CVE-2026-6100)",
+        "python: cpython: Python: Arbitrary code execution via command injection in webbrowser.open() API (CVE-2026-4786)"
        ]
       },
       {
@@ -292114,6 +292206,17 @@
        ]
       },
       {
+       "id": "RHBA-2026:19191",
+       "synopsis": "awscli2 bug fix and enhancement update",
+       "kind": "bugfix",
+       "severity": "None",
+       "date": "2026-05-19",
+       "url": "https://access.redhat.com/errata/RHBA-2026:19191",
+       "items": [
+        "[RFE] Update awscli2 package to the newest upstream version (JIRA:RHEL-157870)"
+       ]
+      },
+      {
        "id": "RHBA-2026:19194",
        "synopsis": "python-awscrt bug fix and enhancement update",
        "kind": "bugfix",
@@ -292157,17 +292260,6 @@
        "url": "https://access.redhat.com/errata/RHBA-2026:19192",
        "items": [
         "[RFE] Update python-prompt-toolkit package to the newest upstream version (JIRA:RHEL-162818)"
-       ]
-      },
-      {
-       "id": "RHBA-2026:19191",
-       "synopsis": "awscli2 bug fix and enhancement update",
-       "kind": "bugfix",
-       "severity": "None",
-       "date": "2026-05-19",
-       "url": "https://access.redhat.com/errata/RHBA-2026:19191",
-       "items": [
-        "[RFE] Update awscli2 package to the newest upstream version (JIRA:RHEL-157870)"
        ]
       },
       {
@@ -294118,6 +294210,14 @@
        "url": "https://access.redhat.com/errata/RHBA-2026:18766"
       },
       {
+       "id": "RHBA-2026:18761",
+       "synopsis": "xorg-x11-server-Xwayland bug fix and enhancement update",
+       "kind": "bugfix",
+       "severity": "None",
+       "date": "2026-05-19",
+       "url": "https://access.redhat.com/errata/RHBA-2026:18761"
+      },
+      {
        "id": "RHBA-2026:18764",
        "synopsis": "cockpit-ostree bug fix and enhancement update",
        "kind": "bugfix",
@@ -294132,14 +294232,6 @@
        "severity": "None",
        "date": "2026-05-19",
        "url": "https://access.redhat.com/errata/RHBA-2026:18763"
-      },
-      {
-       "id": "RHBA-2026:18761",
-       "synopsis": "xorg-x11-server-Xwayland bug fix and enhancement update",
-       "kind": "bugfix",
-       "severity": "None",
-       "date": "2026-05-19",
-       "url": "https://access.redhat.com/errata/RHBA-2026:18761"
       },
       {
        "id": "RHBA-2026:18765",
@@ -298501,6 +298593,18 @@
        ]
       },
       {
+       "id": "RHSA-2026:13673",
+       "synopsis": "Moderate: corosync security update",
+       "kind": "security",
+       "severity": "Moderate",
+       "date": "2026-05-05",
+       "url": "https://access.redhat.com/errata/RHSA-2026:13673",
+       "items": [
+        "corosync: Corosync: Denial of Service and information disclosure via crafted UDP packet (CVE-2026-35091)",
+        "corosync: Corosync: Denial of Service via integer overflow in join message validation (CVE-2026-35092)"
+       ]
+      },
+      {
        "id": "RHBA-2026:13676",
        "synopsis": "linux-firmware bug fix and enhancement update",
        "kind": "bugfix",
@@ -298521,18 +298625,6 @@
        "items": [
         "cryptography: cryptography Subgroup Attack Due to Missing Subgroup Validation for SECT Curves (CVE-2026-26007)",
         "pyjwt: PyJWT accepts unknown `crit` header extensions (RFC 7515 ?4.1.11 MUST violation) (CVE-2026-32597)"
-       ]
-      },
-      {
-       "id": "RHSA-2026:13673",
-       "synopsis": "Moderate: corosync security update",
-       "kind": "security",
-       "severity": "Moderate",
-       "date": "2026-05-05",
-       "url": "https://access.redhat.com/errata/RHSA-2026:13673",
-       "items": [
-        "corosync: Corosync: Denial of Service and information disclosure via crafted UDP packet (CVE-2026-35091)",
-        "corosync: Corosync: Denial of Service via integer overflow in join message validation (CVE-2026-35092)"
        ]
       },
       {
@@ -301057,6 +301149,17 @@
        "url": "https://access.redhat.com/errata/RHBA-2026:9337"
       },
       {
+       "id": "RHBA-2026:9328",
+       "synopsis": "krb5 bug fix and enhancement update",
+       "kind": "bugfix",
+       "severity": "None",
+       "date": "2026-04-21",
+       "url": "https://access.redhat.com/errata/RHBA-2026:9328",
+       "items": [
+        "krad: packet ID fetched from uninitialized variable [rhel-9.7.z] (JIRA:RHEL-150953)"
+       ]
+      },
+      {
        "id": "RHBA-2026:9327",
        "synopsis": "microcode_ctl bug fix and enhancement update",
        "kind": "bugfix",
@@ -301068,14 +301171,26 @@
        ]
       },
       {
-       "id": "RHBA-2026:9328",
-       "synopsis": "krb5 bug fix and enhancement update",
+       "id": "RHBA-2026:9324",
+       "synopsis": "rust-coreos-installer bug fix and enhancement update",
        "kind": "bugfix",
        "severity": "None",
        "date": "2026-04-21",
-       "url": "https://access.redhat.com/errata/RHBA-2026:9328",
+       "url": "https://access.redhat.com/errata/RHBA-2026:9324",
        "items": [
-        "krad: packet ID fetched from uninitialized variable [rhel-9.7.z] (JIRA:RHEL-150953)"
+        "Backport https://github.com/coreos/coreos-installer/pull/1699 [rhel-9.7.z] (JIRA:RHEL-135350)",
+        "Backport https://github.com/coreos/coreos-installer/pull/1692 [rhel-9.7.z] (JIRA:RHEL-135671)"
+       ]
+      },
+      {
+       "id": "RHBA-2026:9323",
+       "synopsis": "booth bug fix and enhancement update",
+       "kind": "bugfix",
+       "severity": "None",
+       "date": "2026-04-21",
+       "url": "https://access.redhat.com/errata/RHBA-2026:9323",
+       "items": [
+        "Booth Arbitrator Hangs with default config in RHEL 9.6 [rhel-9.7.z] (JIRA:RHEL-133741)"
        ]
       },
       {
@@ -301100,29 +301215,6 @@
        "url": "https://access.redhat.com/errata/RHBA-2026:9325",
        "items": [
         "Selinux type container_engine_t is missing permissions to allow write to audit log [rhel-9.7.z] (JIRA:RHEL-150544)"
-       ]
-      },
-      {
-       "id": "RHBA-2026:9324",
-       "synopsis": "rust-coreos-installer bug fix and enhancement update",
-       "kind": "bugfix",
-       "severity": "None",
-       "date": "2026-04-21",
-       "url": "https://access.redhat.com/errata/RHBA-2026:9324",
-       "items": [
-        "Backport https://github.com/coreos/coreos-installer/pull/1699 [rhel-9.7.z] (JIRA:RHEL-135350)",
-        "Backport https://github.com/coreos/coreos-installer/pull/1692 [rhel-9.7.z] (JIRA:RHEL-135671)"
-       ]
-      },
-      {
-       "id": "RHBA-2026:9323",
-       "synopsis": "booth bug fix and enhancement update",
-       "kind": "bugfix",
-       "severity": "None",
-       "date": "2026-04-21",
-       "url": "https://access.redhat.com/errata/RHBA-2026:9323",
-       "items": [
-        "Booth Arbitrator Hangs with default config in RHEL 9.6 [rhel-9.7.z] (JIRA:RHEL-133741)"
        ]
       },
       {
@@ -333278,29 +333370,6 @@
      ]
     },
     {
-     "id": "RHBA-2026:56135",
-     "synopsis": "smc-tools bug fix and enhancement update",
-     "kind": "bugfix",
-     "severity": "None",
-     "date": "2026-08-18",
-     "url": "https://access.redhat.com/errata/RHBA-2026:56135",
-     "items": [
-      "RHEL8.10 - smc-tools: smc_rnics is not listing the NetH/NetD cards inside the guest (JIRA:RHEL-159089)",
-      "fix rpminspect errors (JIRA:RHEL-224216)"
-     ]
-    },
-    {
-     "id": "RHSA-2026:56131",
-     "synopsis": "Moderate: pam security update",
-     "kind": "security",
-     "severity": "Moderate",
-     "date": "2026-08-18",
-     "url": "https://access.redhat.com/errata/RHSA-2026:56131",
-     "items": [
-      "linux-pam: Plaintext password recovery via timing discrepancy in pam_userdb module (CVE-2026-54411)"
-     ]
-    },
-    {
      "id": "RHBA-2026:56132",
      "synopsis": "firewalld bug fix and enhancement update",
      "kind": "bugfix",
@@ -333335,15 +333404,26 @@
      ]
     },
     {
-     "id": "RHSA-2026:56130",
-     "synopsis": "Important: sg3_utils security, bug fix, and enhancement update",
-     "kind": "security",
-     "severity": "Important",
+     "id": "RHBA-2026:56135",
+     "synopsis": "smc-tools bug fix and enhancement update",
+     "kind": "bugfix",
+     "severity": "None",
      "date": "2026-08-18",
-     "url": "https://access.redhat.com/errata/RHSA-2026:56130",
+     "url": "https://access.redhat.com/errata/RHBA-2026:56135",
      "items": [
-      "sg3_utils: sg3_utils: arbitrary command execution via udev property injection in sg_inq --export (CVE-2026-16313)",
-      "sg_inq output conformance for SCSI name string and ATA fields [rhel-8.10.z] (JIRA:RHEL-188162)"
+      "RHEL8.10 - smc-tools: smc_rnics is not listing the NetH/NetD cards inside the guest (JIRA:RHEL-159089)",
+      "fix rpminspect errors (JIRA:RHEL-224216)"
+     ]
+    },
+    {
+     "id": "RHSA-2026:56131",
+     "synopsis": "Moderate: pam security update",
+     "kind": "security",
+     "severity": "Moderate",
+     "date": "2026-08-18",
+     "url": "https://access.redhat.com/errata/RHSA-2026:56131",
+     "items": [
+      "linux-pam: Plaintext password recovery via timing discrepancy in pam_userdb module (CVE-2026-54411)"
      ]
     },
     {
@@ -333368,6 +333448,18 @@
      "url": "https://access.redhat.com/errata/RHBA-2026:56129",
      "items": [
       "gvfs-trash monitoring mount points changes caused a spike in CPU usage [rhel-8] (JIRA:RHEL-127445)"
+     ]
+    },
+    {
+     "id": "RHSA-2026:56130",
+     "synopsis": "Important: sg3_utils security, bug fix, and enhancement update",
+     "kind": "security",
+     "severity": "Important",
+     "date": "2026-08-18",
+     "url": "https://access.redhat.com/errata/RHSA-2026:56130",
+     "items": [
+      "sg3_utils: sg3_utils: arbitrary command execution via udev property injection in sg_inq --export (CVE-2026-16313)",
+      "sg_inq output conformance for SCSI name string and ATA fields [rhel-8.10.z] (JIRA:RHEL-188162)"
      ]
     },
     {
@@ -339521,17 +339613,6 @@
      ]
     },
     {
-     "id": "RHBA-2026:36723",
-     "synopsis": "gnome-shell-extensions bug fix and enhancement update",
-     "kind": "bugfix",
-     "severity": "None",
-     "date": "2026-07-08",
-     "url": "https://access.redhat.com/errata/RHBA-2026:36723",
-     "items": [
-      "[RFE] make available an option to tune the dash-to panel extension for the \"1 pixel boundary\" (JIRA:RHEL-144435)"
-     ]
-    },
-    {
      "id": "RHSA-2026:36721",
      "synopsis": "Moderate: edk2 security, bug fix, and enhancement update",
      "kind": "security",
@@ -339541,6 +339622,17 @@
      "items": [
       "openssl: Out-of-bounds read & write in RFC 3211 KEK Unwrap (CVE-2025-9230)",
       "[FJ8.10 Bug] How to Update Secure Boot Certificates with Microsoft 2023 in KVM Guests (JIRA:RHEL-151949)"
+     ]
+    },
+    {
+     "id": "RHBA-2026:36723",
+     "synopsis": "gnome-shell-extensions bug fix and enhancement update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-07-08",
+     "url": "https://access.redhat.com/errata/RHBA-2026:36723",
+     "items": [
+      "[RFE] make available an option to tune the dash-to panel extension for the \"1 pixel boundary\" (JIRA:RHEL-144435)"
      ]
     },
     {
@@ -342203,6 +342295,17 @@
      ]
     },
     {
+     "id": "RHSA-2026:26348",
+     "synopsis": "Moderate: libpng12 security update",
+     "kind": "security",
+     "severity": "Moderate",
+     "date": "2026-06-16",
+     "url": "https://access.redhat.com/errata/RHSA-2026:26348",
+     "items": [
+      "libpng: libpng: Arbitrary code execution due to use-after-free vulnerability (CVE-2026-33416)"
+     ]
+    },
+    {
      "id": "RHBA-2026:26351",
      "synopsis": "mutter bug fix and enhancement update",
      "kind": "bugfix",
@@ -342222,17 +342325,6 @@
      "url": "https://access.redhat.com/errata/RHBA-2026:26349",
      "items": [
       "gnuplot fails with QList::insert(): Index out of range (JIRA:RHEL-5368)"
-     ]
-    },
-    {
-     "id": "RHSA-2026:26348",
-     "synopsis": "Moderate: libpng12 security update",
-     "kind": "security",
-     "severity": "Moderate",
-     "date": "2026-06-16",
-     "url": "https://access.redhat.com/errata/RHSA-2026:26348",
-     "items": [
-      "libpng: libpng: Arbitrary code execution due to use-after-free vulnerability (CVE-2026-33416)"
      ]
     },
     {
@@ -356943,15 +357035,17 @@
      ]
     },
     {
-     "id": "RHBA-2026:0885",
-     "synopsis": "cockpit bug fix and enhancement update",
+     "id": "RHBA-2026:0884",
+     "synopsis": "systemd bug fix and enhancement update",
      "kind": "bugfix",
      "severity": "None",
      "date": "2026-01-20",
-     "url": "https://access.redhat.com/errata/RHBA-2026:0885",
+     "url": "https://access.redhat.com/errata/RHBA-2026:0884",
      "items": [
-      "Cockpit networking tab goes blank [rhel-8.10.z] (JIRA:RHEL-131244)",
-      "[Network] Bridge rename not working as expected [rhel-8.10.z] (JIRA:RHEL-131249)"
+      "systemd-cryptsetup-generator fails to successfully parse all device entries in /etc/crypttab when a unit file for a device exists, and/or a duplicate entry is present. (JIRA:RHEL-38859)",
+      "Fix parse-hwdb on RHEL 8.10 (JIRA:RHEL-130979)",
+      "user-runtime-dir@.service fails to stop if the given user doesn't exist anymore (JIRA:RHEL-132175)",
+      "[FJ8.10 Bug]: systemd: encountering ordering cycle triggers segmentation fault (JIRA:RHEL-132317)"
      ]
     },
     {
@@ -356966,17 +357060,15 @@
      ]
     },
     {
-     "id": "RHBA-2026:0884",
-     "synopsis": "systemd bug fix and enhancement update",
+     "id": "RHBA-2026:0885",
+     "synopsis": "cockpit bug fix and enhancement update",
      "kind": "bugfix",
      "severity": "None",
      "date": "2026-01-20",
-     "url": "https://access.redhat.com/errata/RHBA-2026:0884",
+     "url": "https://access.redhat.com/errata/RHBA-2026:0885",
      "items": [
-      "systemd-cryptsetup-generator fails to successfully parse all device entries in /etc/crypttab when a unit file for a device exists, and/or a duplicate entry is present. (JIRA:RHEL-38859)",
-      "Fix parse-hwdb on RHEL 8.10 (JIRA:RHEL-130979)",
-      "user-runtime-dir@.service fails to stop if the given user doesn't exist anymore (JIRA:RHEL-132175)",
-      "[FJ8.10 Bug]: systemd: encountering ordering cycle triggers segmentation fault (JIRA:RHEL-132317)"
+      "Cockpit networking tab goes blank [rhel-8.10.z] (JIRA:RHEL-131244)",
+      "[Network] Bridge rename not working as expected [rhel-8.10.z] (JIRA:RHEL-131249)"
      ]
     },
     {
@@ -380467,29 +380559,6 @@
        ]
       },
       {
-       "id": "RHBA-2026:56135",
-       "synopsis": "smc-tools bug fix and enhancement update",
-       "kind": "bugfix",
-       "severity": "None",
-       "date": "2026-08-18",
-       "url": "https://access.redhat.com/errata/RHBA-2026:56135",
-       "items": [
-        "RHEL8.10 - smc-tools: smc_rnics is not listing the NetH/NetD cards inside the guest (JIRA:RHEL-159089)",
-        "fix rpminspect errors (JIRA:RHEL-224216)"
-       ]
-      },
-      {
-       "id": "RHSA-2026:56131",
-       "synopsis": "Moderate: pam security update",
-       "kind": "security",
-       "severity": "Moderate",
-       "date": "2026-08-18",
-       "url": "https://access.redhat.com/errata/RHSA-2026:56131",
-       "items": [
-        "linux-pam: Plaintext password recovery via timing discrepancy in pam_userdb module (CVE-2026-54411)"
-       ]
-      },
-      {
        "id": "RHBA-2026:56132",
        "synopsis": "firewalld bug fix and enhancement update",
        "kind": "bugfix",
@@ -380524,15 +380593,26 @@
        ]
       },
       {
-       "id": "RHSA-2026:56130",
-       "synopsis": "Important: sg3_utils security, bug fix, and enhancement update",
-       "kind": "security",
-       "severity": "Important",
+       "id": "RHBA-2026:56135",
+       "synopsis": "smc-tools bug fix and enhancement update",
+       "kind": "bugfix",
+       "severity": "None",
        "date": "2026-08-18",
-       "url": "https://access.redhat.com/errata/RHSA-2026:56130",
+       "url": "https://access.redhat.com/errata/RHBA-2026:56135",
        "items": [
-        "sg3_utils: sg3_utils: arbitrary command execution via udev property injection in sg_inq --export (CVE-2026-16313)",
-        "sg_inq output conformance for SCSI name string and ATA fields [rhel-8.10.z] (JIRA:RHEL-188162)"
+        "RHEL8.10 - smc-tools: smc_rnics is not listing the NetH/NetD cards inside the guest (JIRA:RHEL-159089)",
+        "fix rpminspect errors (JIRA:RHEL-224216)"
+       ]
+      },
+      {
+       "id": "RHSA-2026:56131",
+       "synopsis": "Moderate: pam security update",
+       "kind": "security",
+       "severity": "Moderate",
+       "date": "2026-08-18",
+       "url": "https://access.redhat.com/errata/RHSA-2026:56131",
+       "items": [
+        "linux-pam: Plaintext password recovery via timing discrepancy in pam_userdb module (CVE-2026-54411)"
        ]
       },
       {
@@ -380557,6 +380637,18 @@
        "url": "https://access.redhat.com/errata/RHBA-2026:56129",
        "items": [
         "gvfs-trash monitoring mount points changes caused a spike in CPU usage [rhel-8] (JIRA:RHEL-127445)"
+       ]
+      },
+      {
+       "id": "RHSA-2026:56130",
+       "synopsis": "Important: sg3_utils security, bug fix, and enhancement update",
+       "kind": "security",
+       "severity": "Important",
+       "date": "2026-08-18",
+       "url": "https://access.redhat.com/errata/RHSA-2026:56130",
+       "items": [
+        "sg3_utils: sg3_utils: arbitrary command execution via udev property injection in sg_inq --export (CVE-2026-16313)",
+        "sg_inq output conformance for SCSI name string and ATA fields [rhel-8.10.z] (JIRA:RHEL-188162)"
        ]
       },
       {
@@ -386715,17 +386807,6 @@
        ]
       },
       {
-       "id": "RHBA-2026:36723",
-       "synopsis": "gnome-shell-extensions bug fix and enhancement update",
-       "kind": "bugfix",
-       "severity": "None",
-       "date": "2026-07-08",
-       "url": "https://access.redhat.com/errata/RHBA-2026:36723",
-       "items": [
-        "[RFE] make available an option to tune the dash-to panel extension for the \"1 pixel boundary\" (JIRA:RHEL-144435)"
-       ]
-      },
-      {
        "id": "RHSA-2026:36721",
        "synopsis": "Moderate: edk2 security, bug fix, and enhancement update",
        "kind": "security",
@@ -386735,6 +386816,17 @@
        "items": [
         "openssl: Out-of-bounds read & write in RFC 3211 KEK Unwrap (CVE-2025-9230)",
         "[FJ8.10 Bug] How to Update Secure Boot Certificates with Microsoft 2023 in KVM Guests (JIRA:RHEL-151949)"
+       ]
+      },
+      {
+       "id": "RHBA-2026:36723",
+       "synopsis": "gnome-shell-extensions bug fix and enhancement update",
+       "kind": "bugfix",
+       "severity": "None",
+       "date": "2026-07-08",
+       "url": "https://access.redhat.com/errata/RHBA-2026:36723",
+       "items": [
+        "[RFE] make available an option to tune the dash-to panel extension for the \"1 pixel boundary\" (JIRA:RHEL-144435)"
        ]
       },
       {
@@ -389402,6 +389494,17 @@
        ]
       },
       {
+       "id": "RHSA-2026:26348",
+       "synopsis": "Moderate: libpng12 security update",
+       "kind": "security",
+       "severity": "Moderate",
+       "date": "2026-06-16",
+       "url": "https://access.redhat.com/errata/RHSA-2026:26348",
+       "items": [
+        "libpng: libpng: Arbitrary code execution due to use-after-free vulnerability (CVE-2026-33416)"
+       ]
+      },
+      {
        "id": "RHBA-2026:26351",
        "synopsis": "mutter bug fix and enhancement update",
        "kind": "bugfix",
@@ -389421,17 +389524,6 @@
        "url": "https://access.redhat.com/errata/RHBA-2026:26349",
        "items": [
         "gnuplot fails with QList::insert(): Index out of range (JIRA:RHEL-5368)"
-       ]
-      },
-      {
-       "id": "RHSA-2026:26348",
-       "synopsis": "Moderate: libpng12 security update",
-       "kind": "security",
-       "severity": "Moderate",
-       "date": "2026-06-16",
-       "url": "https://access.redhat.com/errata/RHSA-2026:26348",
-       "items": [
-        "libpng: libpng: Arbitrary code execution due to use-after-free vulnerability (CVE-2026-33416)"
        ]
       },
       {
@@ -404167,15 +404259,17 @@
        ]
       },
       {
-       "id": "RHBA-2026:0885",
-       "synopsis": "cockpit bug fix and enhancement update",
+       "id": "RHBA-2026:0884",
+       "synopsis": "systemd bug fix and enhancement update",
        "kind": "bugfix",
        "severity": "None",
        "date": "2026-01-20",
-       "url": "https://access.redhat.com/errata/RHBA-2026:0885",
+       "url": "https://access.redhat.com/errata/RHBA-2026:0884",
        "items": [
-        "Cockpit networking tab goes blank [rhel-8.10.z] (JIRA:RHEL-131244)",
-        "[Network] Bridge rename not working as expected [rhel-8.10.z] (JIRA:RHEL-131249)"
+        "systemd-cryptsetup-generator fails to successfully parse all device entries in /etc/crypttab when a unit file for a device exists, and/or a duplicate entry is present. (JIRA:RHEL-38859)",
+        "Fix parse-hwdb on RHEL 8.10 (JIRA:RHEL-130979)",
+        "user-runtime-dir@.service fails to stop if the given user doesn't exist anymore (JIRA:RHEL-132175)",
+        "[FJ8.10 Bug]: systemd: encountering ordering cycle triggers segmentation fault (JIRA:RHEL-132317)"
        ]
       },
       {
@@ -404190,17 +404284,15 @@
        ]
       },
       {
-       "id": "RHBA-2026:0884",
-       "synopsis": "systemd bug fix and enhancement update",
+       "id": "RHBA-2026:0885",
+       "synopsis": "cockpit bug fix and enhancement update",
        "kind": "bugfix",
        "severity": "None",
        "date": "2026-01-20",
-       "url": "https://access.redhat.com/errata/RHBA-2026:0884",
+       "url": "https://access.redhat.com/errata/RHBA-2026:0885",
        "items": [
-        "systemd-cryptsetup-generator fails to successfully parse all device entries in /etc/crypttab when a unit file for a device exists, and/or a duplicate entry is present. (JIRA:RHEL-38859)",
-        "Fix parse-hwdb on RHEL 8.10 (JIRA:RHEL-130979)",
-        "user-runtime-dir@.service fails to stop if the given user doesn't exist anymore (JIRA:RHEL-132175)",
-        "[FJ8.10 Bug]: systemd: encountering ordering cycle triggers segmentation fault (JIRA:RHEL-132317)"
+        "Cockpit networking tab goes blank [rhel-8.10.z] (JIRA:RHEL-131244)",
+        "[Network] Bridge rename not working as expected [rhel-8.10.z] (JIRA:RHEL-131249)"
        ]
       },
       {
