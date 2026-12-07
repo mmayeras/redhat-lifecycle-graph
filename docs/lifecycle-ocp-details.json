@@ -1,7 +1,7 @@
 {
  "product": "ocp",
  "title": "OCP Lifecycle",
- "generated": "2026-12-06T15:29:54Z",
+ "generated": "2026-12-07T18:57:45Z",
  "minors": [
   {
    "minor": "5.0",
@@ -182,6 +182,14 @@
     }
    ],
    "unversioned": [
+    {
+     "id": "RHBA-2026:109342",
+     "synopsis": "OpenShift Container Platform 5.0 latency tests extras update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-07",
+     "url": "https://access.redhat.com/errata/RHBA-2026:109342"
+    },
     {
      "id": "RHBA-2026:107378",
      "synopsis": "OpenShift Container Platform 5.0 dpdk-base extras update",
@@ -5681,6 +5689,14 @@
    ],
    "unversioned": [
     {
+     "id": "RHBA-2026:109524",
+     "synopsis": "OpenShift Container Platform 4.21 NUMA resources operator extras update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-07",
+     "url": "https://access.redhat.com/errata/RHBA-2026:109524"
+    },
+    {
      "id": "RHBA-2026:102201",
      "synopsis": "OpenShift Container Platform 4.21 dpdk-base extras update",
      "kind": "bugfix",
@@ -9914,6 +9930,14 @@
     }
    ],
    "unversioned": [
+    {
+     "id": "RHBA-2026:109238",
+     "synopsis": "OpenShift Container Platform 4.20 dpdk-base extras update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-07",
+     "url": "https://access.redhat.com/errata/RHBA-2026:109238"
+    },
     {
      "id": "RHBA-2026:105811",
      "synopsis": "OpenShift Container Platform 4.20 dpdk-base extras update",
@@ -14549,6 +14573,22 @@
    ],
    "unversioned": [
     {
+     "id": "RHBA-2026:109514",
+     "synopsis": "OpenShift Container Platform 4.19 Node Resource Topology aware Scheduler extras update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-07",
+     "url": "https://access.redhat.com/errata/RHBA-2026:109514"
+    },
+    {
+     "id": "RHBA-2026:109513",
+     "synopsis": "OpenShift Container Platform 4.19 NUMA resources operator extras update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-07",
+     "url": "https://access.redhat.com/errata/RHBA-2026:109513"
+    },
+    {
      "id": "RHBA-2026:108010",
      "synopsis": "Custom Metrics Autoscaler Operator for Red Hat OpenShift 2.20.2",
      "kind": "bugfix",
@@ -18608,20 +18648,20 @@
        "url": "https://access.redhat.com/errata/RHBA-2025:3295"
       },
       {
-       "id": "RHBA-2025:3293",
-       "synopsis": "OpenShift Container Platform 4.18.7 bug fix update",
-       "kind": "bugfix",
-       "severity": "None",
-       "date": "2025-04-03",
-       "url": "https://access.redhat.com/errata/RHBA-2025:3293"
-      },
-      {
        "id": "RHBA-2025:3292",
        "synopsis": "OpenShift Container Platform 4.18.7 extras update",
        "kind": "bugfix",
        "severity": "None",
        "date": "2025-04-03",
        "url": "https://access.redhat.com/errata/RHBA-2025:3292"
+      },
+      {
+       "id": "RHBA-2025:3293",
+       "synopsis": "OpenShift Container Platform 4.18.7 bug fix update",
+       "kind": "bugfix",
+       "severity": "None",
+       "date": "2025-04-03",
+       "url": "https://access.redhat.com/errata/RHBA-2025:3293"
       }
      ]
     },
@@ -37769,6 +37809,14 @@
    ],
    "unversioned": [
     {
+     "id": "RHBA-2026:109341",
+     "synopsis": "OpenShift Container Platform 4.14 latency tests extras update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-07",
+     "url": "https://access.redhat.com/errata/RHBA-2026:109341"
+    },
+    {
      "id": "RHBA-2026:107374",
      "synopsis": "OpenShift Container Platform 4.14 dpdk-base extras update",
      "kind": "bugfix",
@@ -41563,6 +41611,14 @@
        "url": "https://access.redhat.com/errata/RHBA-2024:0661"
       },
       {
+       "id": "RHBA-2024:0662",
+       "synopsis": "OpenShift Container Platform 4.13.32 packages and security update",
+       "kind": "bugfix",
+       "severity": "None",
+       "date": "2024-02-07",
+       "url": "https://access.redhat.com/errata/RHBA-2024:0662"
+      },
+      {
        "id": "RHSA-2024:0662",
        "synopsis": "Moderate: OpenShift Container Platform 4.13.32 packages and security update",
        "kind": "security",
@@ -41572,14 +41628,6 @@
        "items": [
         "runc: file descriptor leak \"Leaky Vessels\" (CVE-2024-21626)"
        ]
-      },
-      {
-       "id": "RHBA-2024:0662",
-       "synopsis": "OpenShift Container Platform 4.13.32 packages and security update",
-       "kind": "bugfix",
-       "severity": "None",
-       "date": "2024-02-07",
-       "url": "https://access.redhat.com/errata/RHBA-2024:0662"
       },
       {
        "id": "RHSA-2024:0660",
@@ -48397,6 +48445,14 @@
    ],
    "unversioned": [
     {
+     "id": "RHBA-2026:109237",
+     "synopsis": "OpenShift Container Platform 4.12 dpdk-base extras update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-07",
+     "url": "https://access.redhat.com/errata/RHBA-2026:109237"
+    },
+    {
      "id": "RHBA-2026:107645",
      "synopsis": "OpenShift Container Platform 4.12 ztp-site-generate container",
      "kind": "bugfix",
@@ -52222,20 +52278,20 @@
        "url": "https://access.redhat.com/errata/RHBA-2022:6808"
       },
       {
-       "id": "RHBA-2022:6810",
-       "synopsis": "OpenShift Container Platform 4.11.8 extras update",
-       "kind": "bugfix",
-       "severity": "None",
-       "date": "2022-10-12",
-       "url": "https://access.redhat.com/errata/RHBA-2022:6810"
-      },
-      {
        "id": "RHBA-2022:6809",
        "synopsis": "OpenShift Container Platform 4.11.8 bug fix update",
        "kind": "bugfix",
        "severity": "None",
        "date": "2022-10-12",
        "url": "https://access.redhat.com/errata/RHBA-2022:6809"
+      },
+      {
+       "id": "RHBA-2022:6810",
+       "synopsis": "OpenShift Container Platform 4.11.8 extras update",
+       "kind": "bugfix",
+       "severity": "None",
+       "date": "2022-10-12",
+       "url": "https://access.redhat.com/errata/RHBA-2022:6810"
       }
      ]
     },
@@ -64901,20 +64957,20 @@
        "url": "https://access.redhat.com/errata/RHBA-2021:4887"
       },
       {
-       "id": "RHBA-2021:4886",
-       "synopsis": "OpenShift Container Platform 4.7.39 extras update",
-       "kind": "bugfix",
-       "severity": "None",
-       "date": "2021-12-08",
-       "url": "https://access.redhat.com/errata/RHBA-2021:4886"
-      },
-      {
        "id": "RHBA-2021:4885",
        "synopsis": "OpenShift Container Platform 4.7.39 bug fix update",
        "kind": "bugfix",
        "severity": "None",
        "date": "2021-12-08",
        "url": "https://access.redhat.com/errata/RHBA-2021:4885"
+      },
+      {
+       "id": "RHBA-2021:4886",
+       "synopsis": "OpenShift Container Platform 4.7.39 extras update",
+       "kind": "bugfix",
+       "severity": "None",
+       "date": "2021-12-08",
+       "url": "https://access.redhat.com/errata/RHBA-2021:4886"
       },
       {
        "id": "RHBA-2021:4884",

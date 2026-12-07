@@ -1,10 +1,7 @@
 # Red Hat Satellite
 
-| Version | GA | Full Support ends | Maintenance ends | EUS-1 ends | Status |
-|---|---|---|---|---|---|
-| 6.20 | 2026-12-03 | 2027-05-31 | - | - | Full Support |
-| 6.19 | 2026-05-06 | 2026-11-30 | 2027-11-30 | 2028-11-30 | Maintenance |
-| 6.18 | 2025-11-04 | 2026-05-06 | 2027-05-31 | - | Maintenance |
-| 6.16 | 2024-11-05 | 2025-05-31 | 2026-05-31 | 2027-05-31 | EUS-1 |
+| Version | GA | Full Support ends | Maintenance ends | Status |
+|---|---|---|---|---|
+| 6.18 | 2025-11-04 | 2026-05-06 | 2027-05-06 | Maintenance |
 
-Generated 2026-12-06. Source: <https://access.redhat.com/support/policy/updates/satellite>
+Generated 2026-12-07. Source: <https://access.redhat.com/support/policy/updates/satellite>
