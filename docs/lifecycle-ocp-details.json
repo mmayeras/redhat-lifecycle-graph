@@ -1,7 +1,7 @@
 {
  "product": "ocp",
  "title": "OCP Lifecycle",
- "generated": "2026-12-07T18:57:45Z",
+ "generated": "2026-12-08T17:59:55Z",
  "minors": [
   {
    "minor": "5.0",
@@ -14572,6 +14572,14 @@
     }
    ],
    "unversioned": [
+    {
+     "id": "RHBA-2026:109838",
+     "synopsis": "OpenShift Container Platform 4.19 NUMA resources must-gather extras update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-07",
+     "url": "https://access.redhat.com/errata/RHBA-2026:109838"
+    },
     {
      "id": "RHBA-2026:109514",
      "synopsis": "OpenShift Container Platform 4.19 Node Resource Topology aware Scheduler extras update",
