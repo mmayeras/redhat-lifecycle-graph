@@ -1,12 +1,26 @@
 {
  "product": "rhoai",
  "title": "RHOAI Lifecycle",
- "generated": "2026-12-08T18:05:13Z",
+ "generated": "2026-12-09T20:32:11Z",
  "minors": [
   {
    "minor": "3.5",
    "release_notes_url": "https://docs.redhat.com/en/documentation/red_hat_openshift_ai_self-managed/3.5/html/release_notes/",
    "zstreams": [
+    {
+     "version": "3.5.5",
+     "date": "2026-12-09",
+     "errata": [
+      {
+       "id": "RHSA-2026:111323",
+       "synopsis": "RHOAI 3.5.5 - Red Hat OpenShift AI",
+       "kind": "security",
+       "severity": "Critical",
+       "date": "2026-12-09",
+       "url": "https://access.redhat.com/errata/RHSA-2026:111323"
+      }
+     ]
+    },
     {
      "version": "3.5.4",
      "date": "2026-11-24",

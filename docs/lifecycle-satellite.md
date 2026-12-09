@@ -4,4 +4,4 @@
 |---|---|---|---|---|
 | 6.18 | 2025-11-04 | 2026-05-06 | 2027-05-06 | Maintenance |
 
-Generated 2026-12-08. Source: <https://access.redhat.com/support/policy/updates/satellite>
+Generated 2026-12-09. Source: <https://access.redhat.com/support/policy/updates/satellite>

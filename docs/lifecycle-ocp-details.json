@@ -1,12 +1,26 @@
 {
  "product": "ocp",
  "title": "OCP Lifecycle",
- "generated": "2026-12-08T17:59:55Z",
+ "generated": "2026-12-09T20:27:07Z",
  "minors": [
   {
    "minor": "5.0",
    "release_notes_url": "https://docs.redhat.com/en/documentation/openshift_container_platform/5.0/html/release_notes/",
    "zstreams": [
+    {
+     "version": "5.0.4",
+     "date": "2026-12-08",
+     "errata": [
+      {
+       "id": "RHSA-2026:108005",
+       "synopsis": "OpenShift Container Platform 5.0.4 bug fix and security update",
+       "kind": "security",
+       "severity": "Important",
+       "date": "2026-12-08",
+       "url": "https://access.redhat.com/errata/RHSA-2026:108005"
+      }
+     ]
+    },
     {
      "version": "5.0.3",
      "date": "2026-11-30",
@@ -888,6 +902,20 @@
    "minor": "4.22",
    "release_notes_url": "https://docs.redhat.com/en/documentation/openshift_container_platform/4.22/html/release_notes/",
    "zstreams": [
+    {
+     "version": "4.22.25",
+     "date": "2026-12-08",
+     "errata": [
+      {
+       "id": "RHSA-2026:108659",
+       "synopsis": "OpenShift Container Platform 4.22.25 bug fix and security update",
+       "kind": "security",
+       "severity": "Important",
+       "date": "2026-12-08",
+       "url": "https://access.redhat.com/errata/RHSA-2026:108659"
+      }
+     ]
+    },
     {
      "version": "4.22.24",
      "date": "2026-11-30",
@@ -2050,6 +2078,46 @@
     }
    ],
    "unversioned": [
+    {
+     "id": "RHSA-2026:111368",
+     "synopsis": "Logging for Red Hat OpenShift - 6.6.3",
+     "kind": "security",
+     "severity": "Important",
+     "date": "2026-12-09",
+     "url": "https://access.redhat.com/errata/RHSA-2026:111368"
+    },
+    {
+     "id": "RHBA-2026:111351",
+     "synopsis": "OpenShift Container Platform 4.22 CNF IBU extras update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-09",
+     "url": "https://access.redhat.com/errata/RHBA-2026:111351"
+    },
+    {
+     "id": "RHBA-2026:111350",
+     "synopsis": "OpenShift Container Platform 4.22 CNF vRAN extras topology aware lifecycle manager update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-09",
+     "url": "https://access.redhat.com/errata/RHBA-2026:111350"
+    },
+    {
+     "id": "RHBA-2026:111334",
+     "synopsis": "OpenShift Container Platform 4.22 ztp-site-generate container",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-09",
+     "url": "https://access.redhat.com/errata/RHBA-2026:111334"
+    },
+    {
+     "id": "RHBA-2026:111087",
+     "synopsis": "OpenShift Container Platform 4.22 dpdk-base extras update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-09",
+     "url": "https://access.redhat.com/errata/RHBA-2026:111087"
+    },
     {
      "id": "RHBA-2026:107373",
      "synopsis": "OpenShift Container Platform 4.22 dpdk-base extras update",
@@ -3637,6 +3705,20 @@
    "minor": "4.21",
    "release_notes_url": "https://docs.redhat.com/en/documentation/openshift_container_platform/4.21/html/release_notes/",
    "zstreams": [
+    {
+     "version": "4.21.45",
+     "date": "2026-12-08",
+     "errata": [
+      {
+       "id": "RHSA-2026:108660",
+       "synopsis": "OpenShift Container Platform 4.21.45 bug fix and security update",
+       "kind": "security",
+       "severity": "Important",
+       "date": "2026-12-08",
+       "url": "https://access.redhat.com/errata/RHSA-2026:108660"
+      }
+     ]
+    },
     {
      "version": "4.21.44",
      "date": "2026-11-30",
@@ -5689,6 +5771,46 @@
    ],
    "unversioned": [
     {
+     "id": "RHSA-2026:111644",
+     "synopsis": "Logging for Red Hat OpenShift - 6.5.5",
+     "kind": "security",
+     "severity": "Important",
+     "date": "2026-12-09",
+     "url": "https://access.redhat.com/errata/RHSA-2026:111644"
+    },
+    {
+     "id": "RHBA-2026:111510",
+     "synopsis": "OpenShift Container Platform 4.21 CNF IBU extras update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-09",
+     "url": "https://access.redhat.com/errata/RHBA-2026:111510"
+    },
+    {
+     "id": "RHBA-2026:111347",
+     "synopsis": "OpenShift Container Platform 4.21 ztp-site-generate container",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-09",
+     "url": "https://access.redhat.com/errata/RHBA-2026:111347"
+    },
+    {
+     "id": "RHBA-2026:111338",
+     "synopsis": "OpenShift Container Platform 4.21 telco core RDS extras update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-09",
+     "url": "https://access.redhat.com/errata/RHBA-2026:111338"
+    },
+    {
+     "id": "RHBA-2026:111354",
+     "synopsis": "OpenShift Container Platform 4.21 CNF vRAN extras topology aware lifecycle manager update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-09",
+     "url": "https://access.redhat.com/errata/RHBA-2026:111354"
+    },
+    {
      "id": "RHBA-2026:109524",
      "synopsis": "OpenShift Container Platform 4.21 NUMA resources operator extras update",
      "kind": "bugfix",
@@ -7679,6 +7801,20 @@
    "minor": "4.20",
    "release_notes_url": "https://docs.redhat.com/en/documentation/openshift_container_platform/4.20/html/release_notes/",
    "zstreams": [
+    {
+     "version": "4.20.49",
+     "date": "2026-12-08",
+     "errata": [
+      {
+       "id": "RHSA-2026:108661",
+       "synopsis": "OpenShift Container Platform 4.20.49 bug fix and security update",
+       "kind": "security",
+       "severity": "Important",
+       "date": "2026-12-08",
+       "url": "https://access.redhat.com/errata/RHSA-2026:108661"
+      }
+     ]
+    },
     {
      "version": "4.20.48",
      "date": "2026-12-01",
@@ -9931,6 +10067,22 @@
    ],
    "unversioned": [
     {
+     "id": "RHBA-2026:111348",
+     "synopsis": "OpenShift Container Platform 4.20 ztp-site-generate container",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-09",
+     "url": "https://access.redhat.com/errata/RHBA-2026:111348"
+    },
+    {
+     "id": "RHBA-2026:111336",
+     "synopsis": "OpenShift Container Platform 4.20 CNF vRAN extras topology aware lifecycle manager update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-09",
+     "url": "https://access.redhat.com/errata/RHBA-2026:111336"
+    },
+    {
      "id": "RHBA-2026:109238",
      "synopsis": "OpenShift Container Platform 4.20 dpdk-base extras update",
      "kind": "bugfix",
@@ -11834,6 +11986,20 @@
    "minor": "4.19",
    "release_notes_url": "https://docs.redhat.com/en/documentation/openshift_container_platform/4.19/html/release_notes/",
    "zstreams": [
+    {
+     "version": "4.19.58",
+     "date": "2026-12-08",
+     "errata": [
+      {
+       "id": "RHSA-2026:108662",
+       "synopsis": "OpenShift Container Platform 4.19.58 bug fix and security update",
+       "kind": "security",
+       "severity": "Important",
+       "date": "2026-12-08",
+       "url": "https://access.redhat.com/errata/RHSA-2026:108662"
+      }
+     ]
+    },
     {
      "version": "4.19.57",
      "date": "2026-12-01",
@@ -14573,6 +14739,30 @@
    ],
    "unversioned": [
     {
+     "id": "RHBA-2026:111352",
+     "synopsis": "OpenShift Container Platform 4.19 ztp-site-generate container",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-09",
+     "url": "https://access.redhat.com/errata/RHBA-2026:111352"
+    },
+    {
+     "id": "RHBA-2026:111341",
+     "synopsis": "OpenShift Container Platform 4.19 CNF vRAN extras topology aware lifecycle manager update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-09",
+     "url": "https://access.redhat.com/errata/RHBA-2026:111341"
+    },
+    {
+     "id": "RHBA-2026:111335",
+     "synopsis": "OpenShift Container Platform 4.19 telco core RDS extras update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-09",
+     "url": "https://access.redhat.com/errata/RHBA-2026:111335"
+    },
+    {
      "id": "RHBA-2026:109838",
      "synopsis": "OpenShift Container Platform 4.19 NUMA resources must-gather extras update",
      "kind": "bugfix",
@@ -16000,6 +16190,20 @@
    "minor": "4.18",
    "release_notes_url": "https://docs.redhat.com/en/documentation/openshift_container_platform/4.18/html/release_notes/",
    "zstreams": [
+    {
+     "version": "4.18.62",
+     "date": "2026-12-08",
+     "errata": [
+      {
+       "id": "RHSA-2026:110671",
+       "synopsis": "OpenShift Container Platform 4.18.62 bug fix and security update",
+       "kind": "security",
+       "severity": "Important",
+       "date": "2026-12-08",
+       "url": "https://access.redhat.com/errata/RHSA-2026:110671"
+      }
+     ]
+    },
     {
      "version": "4.18.61",
      "date": "2026-12-03",
@@ -18949,6 +19153,22 @@
     }
    ],
    "unversioned": [
+    {
+     "id": "RHBA-2026:111345",
+     "synopsis": "OpenShift Container Platform 4.18 CNF vRAN extras topology aware lifecycle manager update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-09",
+     "url": "https://access.redhat.com/errata/RHBA-2026:111345"
+    },
+    {
+     "id": "RHBA-2026:111333",
+     "synopsis": "OpenShift Container Platform 4.18 ztp-site-generate container",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-09",
+     "url": "https://access.redhat.com/errata/RHBA-2026:111333"
+    },
     {
      "id": "RHBA-2026:107369",
      "synopsis": "Advisory for publishing Helm 3.19.5.4 CVE fix release for OCP 4.18",
@@ -24764,6 +24984,20 @@
    "release_notes_url": "https://docs.redhat.com/en/documentation/openshift_container_platform/4.16/html/release_notes/",
    "zstreams": [
     {
+     "version": "4.16.77",
+     "date": "2026-12-08",
+     "errata": [
+      {
+       "id": "RHSA-2026:110673",
+       "synopsis": "OpenShift Container Platform 4.16.77 bug fix and security update",
+       "kind": "security",
+       "severity": "Important",
+       "date": "2026-12-08",
+       "url": "https://access.redhat.com/errata/RHSA-2026:110673"
+      }
+     ]
+    },
+    {
      "version": "4.16.76",
      "date": "2026-12-03",
      "errata": [
@@ -28356,6 +28590,22 @@
     }
    ],
    "unversioned": [
+    {
+     "id": "RHBA-2026:111398",
+     "synopsis": "OpenShift Container Platform 4.16 CNF vRAN extras topology aware lifecycle manager update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-09",
+     "url": "https://access.redhat.com/errata/RHBA-2026:111398"
+    },
+    {
+     "id": "RHBA-2026:111342",
+     "synopsis": "OpenShift Container Platform 4.16 ztp-site-generate container",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-09",
+     "url": "https://access.redhat.com/errata/RHBA-2026:111342"
+    },
     {
      "id": "RHSA-2026:107045",
      "synopsis": "Logging for Red Hat OpenShift - 6.0.18",
@@ -34011,6 +34261,20 @@
    "release_notes_url": "https://docs.redhat.com/en/documentation/openshift_container_platform/4.14/html/release_notes/",
    "zstreams": [
     {
+     "version": "4.14.80",
+     "date": "2026-12-08",
+     "errata": [
+      {
+       "id": "RHSA-2026:110672",
+       "synopsis": "OpenShift Container Platform 4.14.80 bug fix and security update",
+       "kind": "security",
+       "severity": "Important",
+       "date": "2026-12-08",
+       "url": "https://access.redhat.com/errata/RHSA-2026:110672"
+      }
+     ]
+    },
+    {
      "version": "4.14.79",
      "date": "2026-12-03",
      "errata": [
@@ -37816,6 +38080,14 @@
     }
    ],
    "unversioned": [
+    {
+     "id": "RHBA-2026:111086",
+     "synopsis": "OpenShift Container Platform 4.14 dpdk-base extras update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-09",
+     "url": "https://access.redhat.com/errata/RHBA-2026:111086"
+    },
     {
      "id": "RHBA-2026:109341",
      "synopsis": "OpenShift Container Platform 4.14 latency tests extras update",
@@ -44186,6 +44458,20 @@
    "release_notes_url": "https://docs.redhat.com/en/documentation/openshift_container_platform/4.12/html/release_notes/",
    "zstreams": [
     {
+     "version": "4.12.105",
+     "date": "2026-12-08",
+     "errata": [
+      {
+       "id": "RHSA-2026:110674",
+       "synopsis": "OpenShift Container Platform 4.12.105 bug fix and security update",
+       "kind": "security",
+       "severity": "Important",
+       "date": "2026-12-08",
+       "url": "https://access.redhat.com/errata/RHSA-2026:110674"
+      }
+     ]
+    },
+    {
      "version": "4.12.104",
      "date": "2026-12-03",
      "errata": [
@@ -48452,6 +48738,14 @@
     }
    ],
    "unversioned": [
+    {
+     "id": "RHBA-2026:111491",
+     "synopsis": "OpenShift Container Platform 4.12 CNF vRAN extras topology aware lifecycle manager update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-09",
+     "url": "https://access.redhat.com/errata/RHBA-2026:111491"
+    },
     {
      "id": "RHBA-2026:109237",
      "synopsis": "OpenShift Container Platform 4.12 dpdk-base extras update",
@@ -64965,20 +65259,20 @@
        "url": "https://access.redhat.com/errata/RHBA-2021:4887"
       },
       {
-       "id": "RHBA-2021:4885",
-       "synopsis": "OpenShift Container Platform 4.7.39 bug fix update",
-       "kind": "bugfix",
-       "severity": "None",
-       "date": "2021-12-08",
-       "url": "https://access.redhat.com/errata/RHBA-2021:4885"
-      },
-      {
        "id": "RHBA-2021:4886",
        "synopsis": "OpenShift Container Platform 4.7.39 extras update",
        "kind": "bugfix",
        "severity": "None",
        "date": "2021-12-08",
        "url": "https://access.redhat.com/errata/RHBA-2021:4886"
+      },
+      {
+       "id": "RHBA-2021:4885",
+       "synopsis": "OpenShift Container Platform 4.7.39 bug fix update",
+       "kind": "bugfix",
+       "severity": "None",
+       "date": "2021-12-08",
+       "url": "https://access.redhat.com/errata/RHBA-2021:4885"
       },
       {
        "id": "RHBA-2021:4884",
