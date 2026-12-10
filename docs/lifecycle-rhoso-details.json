@@ -1,7 +1,7 @@
 {
  "product": "rhoso",
  "title": "OpenStack on OpenShift",
- "generated": "2026-12-09T20:32:43Z",
+ "generated": "2026-12-10T22:23:18Z",
  "minors": [
   {
    "minor": "18.0",
@@ -11,6 +11,14 @@
      "version": "18.0.24",
      "date": "2026-11-24",
      "errata": [
+      {
+       "id": "RHBA-2026:112827",
+       "synopsis": "Red Hat OpenStack Services on OpenShift 18.0.24 bug fix advisory",
+       "kind": "bugfix",
+       "severity": "None",
+       "date": "2026-12-10",
+       "url": "https://access.redhat.com/errata/RHBA-2026:112827"
+      },
       {
        "id": "RHSA-2026:102936",
        "synopsis": "Release of containers for RHOSO 18.0.24 security update",

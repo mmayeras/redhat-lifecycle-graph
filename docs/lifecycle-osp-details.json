@@ -1,7 +1,7 @@
 {
  "product": "osp",
  "title": "OpenStack Platform",
- "generated": "2026-12-09T20:32:41Z",
+ "generated": "2026-12-10T22:23:16Z",
  "minors": [
   {
    "minor": "17.1",
@@ -605,6 +605,29 @@
     }
    ],
    "unversioned": [
+    {
+     "id": "RHSA-2026:113209",
+     "synopsis": "Important: Red Hat OpenStack Platform 17.1 (python-webob) security update",
+     "kind": "security",
+     "severity": "Important",
+     "date": "2026-12-10",
+     "url": "https://access.redhat.com/errata/RHSA-2026:113209",
+     "items": [
+      "WebOb: Open redirect vulnerability leading to phishing and token theft (CVE-2026-54770)"
+     ]
+    },
+    {
+     "id": "RHSA-2026:113207",
+     "synopsis": "Important: Red Hat OpenStack Platform 17.1 (python-urllib3) security update",
+     "kind": "security",
+     "severity": "Important",
+     "date": "2026-12-10",
+     "url": "https://access.redhat.com/errata/RHSA-2026:113207",
+     "items": [
+      "urllib3: Traffic interception via HTTPS proxy TLS configuration override (CVE-2026-97687)",
+      "urllib3: Denial of Service via unbounded memory allocation in chunk parser (CVE-2026-97689)"
+     ]
+    },
     {
      "id": "RHSA-2026:99947",
      "synopsis": "Critical: Red Hat OpenStack Platform 17.1 (openstack-manila) security update",
@@ -2206,6 +2229,32 @@
     }
    ],
    "unversioned": [
+    {
+     "id": "RHSA-2026:113212",
+     "synopsis": "Important: Red Hat OpenStack Platform 16.2 (python-webob) security update",
+     "kind": "security",
+     "severity": "Important",
+     "date": "2026-12-10",
+     "url": "https://access.redhat.com/errata/RHSA-2026:113212",
+     "items": [
+      "WebOb: Open redirect vulnerability leading to phishing and token theft (CVE-2026-54770)"
+     ]
+    },
+    {
+     "id": "RHSA-2026:113211",
+     "synopsis": "Important: Red Hat OpenStack Platform 16.2 (python-pyasn1) security update",
+     "kind": "security",
+     "severity": "Important",
+     "date": "2026-12-10",
+     "url": "https://access.redhat.com/errata/RHSA-2026:113211",
+     "items": [
+      "pyasn1: Denial of Service via hash collisions in schemaless decoding (CVE-2026-119194)",
+      "pyasn1: Denial of Service via quadratic processing of fragmented ASN.1 data (CVE-2026-119195)",
+      "pyasn1: Denial of Service via constructed bit string decoding (CVE-2026-119196)",
+      "pyasn1: Denial of Service via quadratic complexity in binary REAL decoding (CVE-2026-119197)",
+      "pyasn1: Denial of Service via crafted ASN.1 REAL values (CVE-2026-59886)"
+     ]
+    },
     {
      "id": "RHBA-2026:110645",
      "synopsis": "Updated Red Hat OpenStack Platform 16.2 ELS for RHEL 8 container images",
@@ -3865,20 +3914,20 @@
        "url": "https://access.redhat.com/errata/RHEA-2022:8859"
       },
       {
-       "id": "RHBA-2022:8795",
-       "synopsis": "Red Hat OpenStack Platform 16.1.9 bug fix and enhancement advisory",
-       "kind": "bugfix",
-       "severity": "None",
-       "date": "2022-12-07",
-       "url": "https://access.redhat.com/errata/RHBA-2022:8795"
-      },
-      {
        "id": "RHEA-2022:8858",
        "synopsis": "Red Hat OpenStack Platform 16.1.9 director images",
        "kind": "enhancement",
        "severity": "None",
        "date": "2022-12-07",
        "url": "https://access.redhat.com/errata/RHEA-2022:8858"
+      },
+      {
+       "id": "RHBA-2022:8795",
+       "synopsis": "Red Hat OpenStack Platform 16.1.9 bug fix and enhancement advisory",
+       "kind": "bugfix",
+       "severity": "None",
+       "date": "2022-12-07",
+       "url": "https://access.redhat.com/errata/RHBA-2022:8795"
       }
      ]
     },
@@ -4667,17 +4716,6 @@
      ]
     },
     {
-     "id": "RHSA-2022:0989",
-     "synopsis": "Moderate: Red Hat OpenStack Platform 16.1 (golang-qpid-apache) security update",
-     "kind": "security",
-     "severity": "Moderate",
-     "date": "2022-03-24",
-     "url": "https://access.redhat.com/errata/RHSA-2022:0989",
-     "items": [
-      "net: incorrect parsing of extraneous zero characters at the beginning of an IP address octet (CVE-2021-29923)"
-     ]
-    },
-    {
      "id": "RHSA-2022:0990",
      "synopsis": "Moderate: Red Hat OpenStack Platform 16.1 (openstack-neutron) security update",
      "kind": "security",
@@ -4686,6 +4724,17 @@
      "url": "https://access.redhat.com/errata/RHSA-2022:0990",
      "items": [
       "Routes middleware memory leak for nonexistent controllers (CVE-2021-40797)"
+     ]
+    },
+    {
+     "id": "RHSA-2022:0989",
+     "synopsis": "Moderate: Red Hat OpenStack Platform 16.1 (golang-qpid-apache) security update",
+     "kind": "security",
+     "severity": "Moderate",
+     "date": "2022-03-24",
+     "url": "https://access.redhat.com/errata/RHSA-2022:0989",
+     "items": [
+      "net: incorrect parsing of extraneous zero characters at the beginning of an IP address octet (CVE-2021-29923)"
      ]
     },
     {

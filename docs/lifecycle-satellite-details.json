@@ -1,7 +1,7 @@
 {
  "product": "satellite",
  "title": "Red Hat Satellite",
- "generated": "2026-12-09T20:33:13Z",
+ "generated": "2026-12-10T22:23:48Z",
  "minors": [
   {
    "minor": "6.19",
@@ -223,6 +223,22 @@
     }
    ],
    "unversioned": [
+    {
+     "id": "RHSA-2026:112937",
+     "synopsis": "Important: Satellite 6.19 security update",
+     "kind": "security",
+     "severity": "Important",
+     "date": "2026-12-10",
+     "url": "https://access.redhat.com/errata/RHSA-2026:112937",
+     "items": [
+      "rubygem-websocket-driver: websocket-driver: Denial of Service via unbounded buffer growth during connection closure (CVE-2026-140015)",
+      "rubygem-websocket-driver: websocket-driver: Message corruption and denial of service triggered by crafted client message (CVE-2026-140016)",
+      "mosquitto: mosquitto: Authentication bypass via unchecked password hash function return value (CVE-2026-126708)",
+      "ansible-core: ansible-galaxy collection install path traversal via unvalidated artifact-derived collection name allows file writes and directory deletion outside the collections path (CVE-2026-130644)",
+      "python3.12-djangorestframework: djangorestframework: Denial of Service via improper charset handling in JSON parser (CVE-2026-114136)",
+      "python3.12-djangorestframework: djangorestframework: Denial of Service via unbounded Accept header parsing (CVE-2026-114138)"
+     ]
+    },
     {
      "id": "RHBA-2026:103816",
      "synopsis": "Satellite 6.19 Update",
@@ -706,6 +722,22 @@
     }
    ],
    "unversioned": [
+    {
+     "id": "RHSA-2026:112936",
+     "synopsis": "Important: Satellite 6.18 security update",
+     "kind": "security",
+     "severity": "Important",
+     "date": "2026-12-10",
+     "url": "https://access.redhat.com/errata/RHSA-2026:112936",
+     "items": [
+      "rubygem-websocket-driver: websocket-driver: Denial of Service via unbounded buffer growth during connection closure (CVE-2026-140015)",
+      "rubygem-websocket-driver: websocket-driver: Message corruption and denial of service triggered by crafted client message (CVE-2026-140016)",
+      "mosquitto: mosquitto: Authentication bypass via unchecked password hash function return value (CVE-2026-126708)",
+      "ansible-core: ansible-galaxy collection install path traversal via unvalidated artifact-derived collection name allows file writes and directory deletion outside the collections path (CVE-2026-130644)",
+      "python3.12-djangorestframework: djangorestframework: Denial of Service via improper charset handling in JSON parser (CVE-2026-114136)",
+      "python3.12-djangorestframework: djangorestframework: Denial of Service via unbounded Accept header parsing (CVE-2026-114138)"
+     ]
+    },
     {
      "id": "RHSA-2026:103535",
      "synopsis": "Critical: Satellite 6.18 security update",
@@ -1294,6 +1326,22 @@
     }
    ],
    "unversioned": [
+    {
+     "id": "RHSA-2026:112933",
+     "synopsis": "Important: Satellite 6.17 security update",
+     "kind": "security",
+     "severity": "Important",
+     "date": "2026-12-10",
+     "url": "https://access.redhat.com/errata/RHSA-2026:112933",
+     "items": [
+      "rubygem-websocket-driver: websocket-driver: Denial of Service via unbounded buffer growth during connection closure (CVE-2026-140015)",
+      "rubygem-websocket-driver: websocket-driver: Message corruption and denial of service triggered by crafted client message (CVE-2026-140016)",
+      "mosquitto: mosquitto: Authentication bypass via unchecked password hash function return value (CVE-2026-126708)",
+      "ansible-core: ansible-galaxy collection install path traversal via unvalidated artifact-derived collection name allows file writes and directory deletion outside the collections path (CVE-2026-130644)",
+      "python-djangorestframework: djangorestframework: Denial of Service via improper charset handling in JSON parser (CVE-2026-114136)",
+      "python-djangorestframework: djangorestframework: Denial of Service via unbounded Accept header parsing (CVE-2026-114138)"
+     ]
+    },
     {
      "id": "RHSA-2026:107043",
      "synopsis": "Moderate: Satellite 6.17 security update",
@@ -2024,6 +2072,21 @@
     }
    ],
    "unversioned": [
+    {
+     "id": "RHSA-2026:112931",
+     "synopsis": "Important: Satellite 6.16 EUS security update",
+     "kind": "security",
+     "severity": "Important",
+     "date": "2026-12-10",
+     "url": "https://access.redhat.com/errata/RHSA-2026:112931",
+     "items": [
+      "rubygem-websocket-driver: websocket-driver: Denial of Service via unbounded buffer growth during connection closure (CVE-2026-140015)",
+      "rubygem-websocket-driver: websocket-driver: Message corruption and denial of service triggered by crafted client message (CVE-2026-140016)",
+      "mosquitto: mosquitto: Authentication bypass via unchecked password hash function return value (CVE-2026-126708)",
+      "python-djangorestframework: djangorestframework: Denial of Service via improper charset handling in JSON parser (CVE-2026-114136)",
+      "python-djangorestframework: djangorestframework: Denial of Service via unbounded Accept header parsing (CVE-2026-114138)"
+     ]
+    },
     {
      "id": "RHSA-2026:103537",
      "synopsis": "Critical: Satellite 6.16 EUS security update",

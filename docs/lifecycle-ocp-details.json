@@ -1,7 +1,7 @@
 {
  "product": "ocp",
  "title": "OCP Lifecycle",
- "generated": "2026-12-09T20:27:07Z",
+ "generated": "2026-12-10T22:17:58Z",
  "minors": [
   {
    "minor": "5.0",
@@ -196,6 +196,30 @@
     }
    ],
    "unversioned": [
+    {
+     "id": "RHBA-2026:112896",
+     "synopsis": "OpenShift Container Platform 5.0 openperouter-operator extras update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-10",
+     "url": "https://access.redhat.com/errata/RHBA-2026:112896"
+    },
+    {
+     "id": "RHBA-2026:112816",
+     "synopsis": "OpenShift Container Platform 5.0 openperouter-operator extras update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-10",
+     "url": "https://access.redhat.com/errata/RHBA-2026:112816"
+    },
+    {
+     "id": "RHBA-2026:112726",
+     "synopsis": "OpenShift Container Platform 5.0 openperouter-operator extras update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-10",
+     "url": "https://access.redhat.com/errata/RHBA-2026:112726"
+    },
     {
      "id": "RHBA-2026:109342",
      "synopsis": "OpenShift Container Platform 5.0 latency tests extras update",
@@ -2078,6 +2102,30 @@
     }
    ],
    "unversioned": [
+    {
+     "id": "RHBA-2026:113076",
+     "synopsis": "OpenShift Container Platform 4.22 openperouter-operator extras update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-10",
+     "url": "https://access.redhat.com/errata/RHBA-2026:113076"
+    },
+    {
+     "id": "RHBA-2026:113007",
+     "synopsis": "OpenShift Container Platform 4.22 openperouter-operator extras update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-10",
+     "url": "https://access.redhat.com/errata/RHBA-2026:113007"
+    },
+    {
+     "id": "RHBA-2026:112637",
+     "synopsis": "OpenShift Container Platform 4.22 openperouter-operator extras update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-10",
+     "url": "https://access.redhat.com/errata/RHBA-2026:112637"
+    },
     {
      "id": "RHSA-2026:111368",
      "synopsis": "Logging for Red Hat OpenShift - 6.6.3",
@@ -10067,6 +10115,14 @@
    ],
    "unversioned": [
     {
+     "id": "RHBA-2026:112643",
+     "synopsis": "OpenShift Container Platform 4.20 CNF IBU extras update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-10",
+     "url": "https://access.redhat.com/errata/RHBA-2026:112643"
+    },
+    {
      "id": "RHBA-2026:111348",
      "synopsis": "OpenShift Container Platform 4.20 ztp-site-generate container",
      "kind": "bugfix",
@@ -14738,6 +14794,14 @@
     }
    ],
    "unversioned": [
+    {
+     "id": "RHBA-2026:112642",
+     "synopsis": "OpenShift Container Platform 4.19 CNF IBU extras update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-10",
+     "url": "https://access.redhat.com/errata/RHBA-2026:112642"
+    },
     {
      "id": "RHBA-2026:111352",
      "synopsis": "OpenShift Container Platform 4.19 ztp-site-generate container",
@@ -30391,6 +30455,83 @@
    "release_notes_url": "https://docs.redhat.com/en/documentation/openshift_container_platform/4.15/html/release_notes/",
    "zstreams": [
     {
+     "version": "4.15.72",
+     "date": "2026-12-10",
+     "errata": [
+      {
+       "id": "RHBA-2026:106670",
+       "synopsis": "OpenShift Container Platform 4.15.72 OLM Operators metadata update",
+       "kind": "bugfix",
+       "severity": "None",
+       "date": "2026-12-10",
+       "url": "https://access.redhat.com/errata/RHBA-2026:106670"
+      },
+      {
+       "id": "RHSA-2026:106666",
+       "synopsis": "Critical: OpenShift Container Platform 4.15.72 bug fix and security update",
+       "kind": "security",
+       "severity": "Critical",
+       "date": "2026-12-10",
+       "url": "https://access.redhat.com/errata/RHSA-2026:106666",
+       "items": [
+        "ca-certificates: Distrust eMudhra intermediate CA certificates due to security concerns (CVE-2026-114406)",
+        "bind: BIND 9 server memory exhaustion during GSS-API TKEY negotiation (CVE-2026-3039)",
+        "dnsmasq: NSEC bitmap parsing infinite loop (CVE-2026-4890)",
+        "dnsmasq: RRSIG rdlen underflow leading to heap OOB read (CVE-2026-4891)",
+        "dnsmasq: DHCPv6 CLID buffer overflow in helper process (CVE-2026-4892)",
+        "bind: BIND: Denial of Service via specially crafted DNS messages (CVE-2026-5946)",
+        "bind: bind9: DNSSEC Validation Bypass via Out-of-Zone NSEC Next Field (CVE-2026-13321)",
+        "bind: BIND: Denial of Service via unbounded processing of crafted DNS messages (CVE-2026-19630)",
+        "bind: BIND: Denial of Service via malformed DNS64 responses (CVE-2026-19666)",
+        "bind9: bind: BIND 9: Denial of Service via 16-bit length truncation in DNS negative cache handling (CVE-2026-19667)",
+        "openssl: Heap Use-After-Free in OpenSSL PKCS7_verify() (CVE-2026-45447)",
+        "openssh: OpenSSH sshd: Security bypass due to incorrect handling of forwarding and tunneling options (CVE-2026-59999)",
+        "openssh: OpenSSH: Use-after-free vulnerability during host key re-exchange on the client side (CVE-2026-60002)",
+        "bind: BIND: Denial of Service via crafted DNSSEC reply (CVE-2026-80274)",
+        "kernel: ipv6: fix use-after-free in ip6_finish_output2() (CVE-2026-80792)",
+        "libxml2: libxml2: Arbitrary code execution via stack-based buffer overflow in xmlSnprintfElements (CVE-2026-86140)",
+        "kernel: nvme-tcp: fix host memory disclosure on R2T for a read command (CVE-2026-89481)",
+        "kernel: scsi: qla2xxx: Bound rsp_info_len to avoid OOB sense-data read (CVE-2026-89846)",
+        "bind: bind: Arbitrary code execution via GSS-TSIG UDP message replay (CVE-2026-94300)",
+        "bind: bind: Denial of Service via assertion failure during redirect processing (CVE-2026-96888)"
+       ]
+      },
+      {
+       "id": "RHSA-2026:106665",
+       "synopsis": "Important: OpenShift Container Platform 4.15.72 packages and security update",
+       "kind": "security",
+       "severity": "Important",
+       "date": "2026-12-10",
+       "url": "https://access.redhat.com/errata/RHSA-2026:106665",
+       "items": [
+        "net/http/internal/http2: golang: golang.org/x/net: Go HTTP/2: Denial of Service via malformed SETTINGS_MAX_FRAME_SIZE frame (CVE-2026-33814)",
+        "Kubelet: CRI-O: kube-apiserver: Kubelet, CRI-O, kube-apiserver: Denial of Service via SPDY streaming code (CVE-2026-35469)",
+        "golang.org/x/net/idna: golang: net/http: golang.org/x/net/idna: Privilege escalation via incorrect Punycode label processing (CVE-2026-39821)"
+       ]
+      },
+      {
+       "id": "RHSA-2026:106668",
+       "synopsis": "OpenShift Container Platform 4.15.72 bug fix and security update",
+       "kind": "security",
+       "severity": "Important",
+       "date": "2026-12-10",
+       "url": "https://access.redhat.com/errata/RHSA-2026:106668"
+      },
+      {
+       "id": "RHSA-2026:106669",
+       "synopsis": "OpenShift Container Platform 4.15.72 security and extras update",
+       "kind": "security",
+       "severity": "Important",
+       "date": "2026-12-10",
+       "url": "https://access.redhat.com/errata/RHSA-2026:106669",
+       "items": [
+        "google.golang.org/protobuf: golang-protobuf: Denial of Service via infinite loop when unmarshaling invalid JSON (CVE-2024-24786)",
+        "net/http/internal/http2: golang: golang.org/x/net: Go HTTP/2: Denial of Service via malformed SETTINGS_MAX_FRAME_SIZE frame (CVE-2026-33814)"
+       ]
+      }
+     ]
+    },
+    {
      "version": "4.15.71",
      "date": "2026-11-10",
      "errata": [
@@ -38081,6 +38222,30 @@
    ],
    "unversioned": [
     {
+     "id": "RHEA-2026:112856",
+     "synopsis": "Advisory for publishing Helm 3.15.4.5 CVE fix release for OCP 4.14",
+     "kind": "enhancement",
+     "severity": "None",
+     "date": "2026-12-10",
+     "url": "https://access.redhat.com/errata/RHEA-2026:112856"
+    },
+    {
+     "id": "RHBA-2026:112747",
+     "synopsis": "OpenShift Container Platform 4.14 CNF vRAN extras topology aware lifecycle manager update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-10",
+     "url": "https://access.redhat.com/errata/RHBA-2026:112747"
+    },
+    {
+     "id": "RHBA-2026:112740",
+     "synopsis": "OpenShift Container Platform 4.14 ztp-site-generate container",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-10",
+     "url": "https://access.redhat.com/errata/RHBA-2026:112740"
+    },
+    {
      "id": "RHBA-2026:111086",
      "synopsis": "OpenShift Container Platform 4.14 dpdk-base extras update",
      "kind": "bugfix",
@@ -40123,6 +40288,44 @@
    "minor": "4.13",
    "release_notes_url": "https://docs.redhat.com/en/documentation/openshift_container_platform/4.13/html/release_notes/",
    "zstreams": [
+    {
+     "version": "4.13.74",
+     "date": "2026-12-10",
+     "errata": [
+      {
+       "id": "RHBA-2026:106687",
+       "synopsis": "OpenShift Container Platform 4.13.74 OLM Operators metadata update",
+       "kind": "bugfix",
+       "severity": "None",
+       "date": "2026-12-10",
+       "url": "https://access.redhat.com/errata/RHBA-2026:106687"
+      },
+      {
+       "id": "RHSA-2026:106684",
+       "synopsis": "Important: OpenShift Container Platform 4.13.74 bug fix and security update",
+       "kind": "security",
+       "severity": "Important",
+       "date": "2026-12-10",
+       "url": "https://access.redhat.com/errata/RHSA-2026:106684"
+      },
+      {
+       "id": "RHSA-2026:106685",
+       "synopsis": "OpenShift Container Platform 4.13.74 bug fix and security update",
+       "kind": "security",
+       "severity": "Important",
+       "date": "2026-12-10",
+       "url": "https://access.redhat.com/errata/RHSA-2026:106685"
+      },
+      {
+       "id": "RHSA-2026:106686",
+       "synopsis": "OpenShift Container Platform 4.13.74 security and extras update",
+       "kind": "security",
+       "severity": "Important",
+       "date": "2026-12-10",
+       "url": "https://access.redhat.com/errata/RHSA-2026:106686"
+      }
+     ]
+    },
     {
      "version": "4.13.73",
      "date": "2026-11-10",
@@ -65259,20 +65462,20 @@
        "url": "https://access.redhat.com/errata/RHBA-2021:4887"
       },
       {
-       "id": "RHBA-2021:4886",
-       "synopsis": "OpenShift Container Platform 4.7.39 extras update",
-       "kind": "bugfix",
-       "severity": "None",
-       "date": "2021-12-08",
-       "url": "https://access.redhat.com/errata/RHBA-2021:4886"
-      },
-      {
        "id": "RHBA-2021:4885",
        "synopsis": "OpenShift Container Platform 4.7.39 bug fix update",
        "kind": "bugfix",
        "severity": "None",
        "date": "2021-12-08",
        "url": "https://access.redhat.com/errata/RHBA-2021:4885"
+      },
+      {
+       "id": "RHBA-2021:4886",
+       "synopsis": "OpenShift Container Platform 4.7.39 extras update",
+       "kind": "bugfix",
+       "severity": "None",
+       "date": "2021-12-08",
+       "url": "https://access.redhat.com/errata/RHBA-2021:4886"
       },
       {
        "id": "RHBA-2021:4884",
