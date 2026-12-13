@@ -1,7 +1,7 @@
 {
  "product": "ocp",
  "title": "OCP Lifecycle",
- "generated": "2026-12-12T21:55:43Z",
+ "generated": "2026-12-13T21:13:19Z",
  "minors": [
   {
    "minor": "5.0",
@@ -16350,6 +16350,14 @@
      "date": "2026-11-06",
      "errata": [
       {
+       "id": "RHBA-2026:95104",
+       "synopsis": "OpenShift Container Platform 4.18.60 bug fix update",
+       "kind": "bugfix",
+       "severity": "None",
+       "date": "2026-11-09",
+       "url": "https://access.redhat.com/errata/RHBA-2026:95104"
+      },
+      {
        "id": "RHSA-2026:95104",
        "synopsis": "Critical: OpenShift Container Platform 4.18.60 bug fix update",
        "kind": "security",
@@ -16360,14 +16368,6 @@
         "brotli: Out-of-Bounds Write in Google Brotli Decoder (CVE-2026-111497)",
         "kernel: ipv4: free inet_opt and ireq_opt after an RCU grace period (CVE-2026-98432)"
        ]
-      },
-      {
-       "id": "RHBA-2026:95104",
-       "synopsis": "OpenShift Container Platform 4.18.60 bug fix update",
-       "kind": "bugfix",
-       "severity": "None",
-       "date": "2026-11-09",
-       "url": "https://access.redhat.com/errata/RHBA-2026:95104"
       },
       {
        "id": "RHBA-2026:95107",
