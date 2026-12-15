@@ -108,9 +108,8 @@
 
 | Version | GA | Full Support ends | Maintenance ends | Status |
 |---|---|---|---|---|
-| 5.0 | 2026-11-05 | 2027-02-02 | 2027-08-07 | Full Support |
-| 2.12 | 2026-06-16 | 2027-02-01 | 2027-06-01 | Full Support |
-| 2.11 | 2026-02-23 | 2026-10-06 | 2027-02-01 | Maintenance |
+| 2.12 | 2026-06-16 | 2027-01-15 | - | Full Support |
+| 2.11 | 2026-02-23 | 2026-10-01 | 2027-02-01 | Maintenance |
 
 ## Multicluster Engine
 
@@ -389,4 +388,4 @@
 | 10.20 | 2025-10-22 | 2026-05-03 | 2027-04-21 | Maintenance |
 | 10.19 | 2025-07-17 | 2026-01-21 | 2026-12-17 | Maintenance |
 
-Generated 2026-12-13.
+Generated 2026-12-15.

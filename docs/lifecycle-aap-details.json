@@ -1,7 +1,7 @@
 {
  "product": "aap",
  "title": "AAP Lifecycle",
- "generated": "2026-12-13T21:17:25Z",
+ "generated": "2026-12-15T01:19:09Z",
  "minors": [
   {
    "minor": "2.7",
@@ -1863,6 +1863,22 @@
    "release_notes_url": "https://docs.redhat.com/en/documentation/red_hat_ansible_automation_platform/2.5/html/release_notes/",
    "zstreams": [],
    "unversioned": [
+    {
+     "id": "RHBA-2026:114781",
+     "synopsis": "Red Hat Ansible Automation Platform 2.5 Container Release Update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-14",
+     "url": "https://access.redhat.com/errata/RHBA-2026:114781"
+    },
+    {
+     "id": "RHBA-2026:114369",
+     "synopsis": "Red Hat Ansible Automation Platform 2.5 Container Release Update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-14",
+     "url": "https://access.redhat.com/errata/RHBA-2026:114369"
+    },
     {
      "id": "RHBA-2026:109851",
      "synopsis": "Red Hat Ansible Automation Platform 2.5 Setup Bundle Release Update",
@@ -4921,6 +4937,22 @@
    "release_notes_url": "https://docs.redhat.com/en/documentation/red_hat_ansible_automation_platform/2.4/html/release_notes/",
    "zstreams": [],
    "unversioned": [
+    {
+     "id": "RHBA-2026:114486",
+     "synopsis": "Red Hat Ansible Automation Platform 2.4 Container Release Update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-14",
+     "url": "https://access.redhat.com/errata/RHBA-2026:114486"
+    },
+    {
+     "id": "RHBA-2026:114366",
+     "synopsis": "Red Hat Ansible Automation Platform 2.4 Container Release Update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-14",
+     "url": "https://access.redhat.com/errata/RHBA-2026:114366"
+    },
     {
      "id": "RHBA-2026:107770",
      "synopsis": "Red Hat Ansible Automation Platform 2.4 Setup Bundle Release Update",

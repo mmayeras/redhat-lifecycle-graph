@@ -1,7 +1,7 @@
 {
  "product": "satellite",
  "title": "Red Hat Satellite",
- "generated": "2026-12-13T21:19:30Z",
+ "generated": "2026-12-15T01:21:29Z",
  "minors": [
   {
    "minor": "6.19",
@@ -236,7 +236,9 @@
       "mosquitto: mosquitto: Authentication bypass via unchecked password hash function return value (CVE-2026-126708)",
       "ansible-core: ansible-galaxy collection install path traversal via unvalidated artifact-derived collection name allows file writes and directory deletion outside the collections path (CVE-2026-130644)",
       "python3.12-djangorestframework: djangorestframework: Denial of Service via improper charset handling in JSON parser (CVE-2026-114136)",
-      "python3.12-djangorestframework: djangorestframework: Denial of Service via unbounded Accept header parsing (CVE-2026-114138)"
+      "python3.12-djangorestframework: djangorestframework: Denial of Service via unbounded Accept header parsing (CVE-2026-114138)",
+      "ansible-core: ansible-galaxy role install path traversal via unvalidated role name allows file writes and directory deletion outside the roles directory (CVE-2026-105929)",
+      "ansible-core: ansible-core: ansible.builtin.git invokes git without a `--` separator, allowing argument injection via a `-`-leading repository URL (e.g. --upload-pack) -> RCE (CVE-2026-84503)"
      ]
     },
     {
@@ -1367,7 +1369,8 @@
       "python-aiohttp: Denial of Service via memory exhaustion during WebSocket frame reassembly (CVE-2026-123817)",
       "python-cryptography: Duplicate self-signed intermediates can cause exponential path-building (CVE-2026-69249)",
       "python-markdown: Denial of Service via inefficient inline link parsing (CVE-2019-25781)",
-      "python-sqlparse: Arbitrary code execution via unescaped PHP output formatting (CVE-2026-112307)"
+      "python-sqlparse: Arbitrary code execution via unescaped PHP output formatting (CVE-2026-112307)",
+      "python-cryptography: cryptography Subgroup Attack Due to Missing Subgroup Validation for SECT Curves (CVE-2026-26007)"
      ]
     },
     {
@@ -2101,7 +2104,8 @@
       "python-aiohttp: Denial of Service via memory exhaustion during WebSocket frame reassembly (CVE-2026-123817)",
       "python-cryptography: Duplicate self-signed intermediates can cause exponential path-building (CVE-2026-69249)",
       "python-markdown: Denial of Service via inefficient inline link parsing (CVE-2019-25781)",
-      "python-sqlparse: Arbitrary code execution via unescaped PHP output formatting (CVE-2026-112307)"
+      "python-sqlparse: Arbitrary code execution via unescaped PHP output formatting (CVE-2026-112307)",
+      "python-cryptography: cryptography Subgroup Attack Due to Missing Subgroup Validation for SECT Curves (CVE-2026-26007)"
      ]
     },
     {

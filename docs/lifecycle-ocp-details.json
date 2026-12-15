@@ -1,12 +1,45 @@
 {
  "product": "ocp",
  "title": "OCP Lifecycle",
- "generated": "2026-12-13T21:13:19Z",
+ "generated": "2026-12-15T01:14:29Z",
  "minors": [
   {
    "minor": "5.0",
    "release_notes_url": "https://docs.redhat.com/en/documentation/openshift_container_platform/5.0/html/release_notes/",
    "zstreams": [
+    {
+     "version": "5.0.5",
+     "date": "2026-12-14",
+     "errata": [
+      {
+       "id": "RHBA-2026:113678",
+       "synopsis": "OpenShift Container Platform 5.0.5 OLM Operators metadata update",
+       "kind": "bugfix",
+       "severity": "None",
+       "date": "2026-12-14",
+       "url": "https://access.redhat.com/errata/RHBA-2026:113678"
+      },
+      {
+       "id": "RHSA-2026:113676",
+       "synopsis": "OpenShift Container Platform 5.0.5 bug fix and security update",
+       "kind": "security",
+       "severity": "Important",
+       "date": "2026-12-14",
+       "url": "https://access.redhat.com/errata/RHSA-2026:113676"
+      },
+      {
+       "id": "RHSA-2026:113677",
+       "synopsis": "OpenShift Container Platform 5.0.5 security and extras update",
+       "kind": "security",
+       "severity": "Moderate",
+       "date": "2026-12-14",
+       "url": "https://access.redhat.com/errata/RHSA-2026:113677",
+       "items": [
+        "ansible-core: ansible-core: ansible.builtin.git invokes git without a `--` separator, allowing argument injection via a `-`-leading repository URL (e.g. --upload-pack) -> RCE (CVE-2026-84503)"
+       ]
+      }
+     ]
+    },
     {
      "version": "5.0.4",
      "date": "2026-12-08",
@@ -196,6 +229,14 @@
     }
    ],
    "unversioned": [
+    {
+     "id": "RHBA-2026:114095",
+     "synopsis": "OpenShift Container Platform 5.0 openperouter-operator extras update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-14",
+     "url": "https://access.redhat.com/errata/RHBA-2026:114095"
+    },
     {
      "id": "RHBA-2026:112896",
      "synopsis": "OpenShift Container Platform 5.0 openperouter-operator extras update",
@@ -926,6 +967,41 @@
    "minor": "4.22",
    "release_notes_url": "https://docs.redhat.com/en/documentation/openshift_container_platform/4.22/html/release_notes/",
    "zstreams": [
+    {
+     "version": "4.22.26",
+     "date": "2026-12-14",
+     "errata": [
+      {
+       "id": "RHBA-2026:113673",
+       "synopsis": "OpenShift Container Platform 4.22.26 OLM Operators metadata update",
+       "kind": "bugfix",
+       "severity": "None",
+       "date": "2026-12-14",
+       "url": "https://access.redhat.com/errata/RHBA-2026:113673"
+      },
+      {
+       "id": "RHSA-2026:113671",
+       "synopsis": "OpenShift Container Platform 4.22.26 bug fix and security update",
+       "kind": "security",
+       "severity": "Important",
+       "date": "2026-12-14",
+       "url": "https://access.redhat.com/errata/RHSA-2026:113671"
+      },
+      {
+       "id": "RHSA-2026:113672",
+       "synopsis": "OpenShift Container Platform 4.22.26 security and extras update",
+       "kind": "security",
+       "severity": "Important",
+       "date": "2026-12-14",
+       "url": "https://access.redhat.com/errata/RHSA-2026:113672",
+       "items": [
+        "ansible-core: ansible-core: ansible.builtin.git invokes git without a `--` separator, allowing argument injection via a `-`-leading repository URL (e.g. --upload-pack) -> RCE (CVE-2026-84503)",
+        "net/http: golang.org/x/net/http2: golang: net/http: Denial of Service via HTTP/2 trailer header memory exhaustion (CVE-2026-78659)",
+        "net/http/internal/http2: golang: golang.org/x/net: Go HTTP/2: Denial of Service via malformed SETTINGS_MAX_FRAME_SIZE frame (CVE-2026-33814)"
+       ]
+      }
+     ]
+    },
     {
      "version": "4.22.25",
      "date": "2026-12-08",
@@ -2102,6 +2178,14 @@
     }
    ],
    "unversioned": [
+    {
+     "id": "RHBA-2026:113972",
+     "synopsis": "OpenShift Container Platform 4.22 dpdk-base extras update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-14",
+     "url": "https://access.redhat.com/errata/RHBA-2026:113972"
+    },
     {
      "id": "RHBA-2026:113076",
      "synopsis": "OpenShift Container Platform 4.22 openperouter-operator extras update",
@@ -3753,6 +3837,32 @@
    "minor": "4.21",
    "release_notes_url": "https://docs.redhat.com/en/documentation/openshift_container_platform/4.21/html/release_notes/",
    "zstreams": [
+    {
+     "version": "4.21.46",
+     "date": "2026-12-14",
+     "errata": [
+      {
+       "id": "RHSA-2026:113696",
+       "synopsis": "OpenShift Container Platform 4.21.46 bug fix and security update",
+       "kind": "security",
+       "severity": "Important",
+       "date": "2026-12-14",
+       "url": "https://access.redhat.com/errata/RHSA-2026:113696"
+      },
+      {
+       "id": "RHSA-2026:113697",
+       "synopsis": "OpenShift Container Platform 4.21.46 security and extras update",
+       "kind": "security",
+       "severity": "Important",
+       "date": "2026-12-14",
+       "url": "https://access.redhat.com/errata/RHSA-2026:113697",
+       "items": [
+        "ansible-core: ansible-core: ansible.builtin.git invokes git without a `--` separator, allowing argument injection via a `-`-leading repository URL (e.g. --upload-pack) -> RCE (CVE-2026-84503)",
+        "net/http/internal/http2: golang: golang.org/x/net: Go HTTP/2: Denial of Service via malformed SETTINGS_MAX_FRAME_SIZE frame (CVE-2026-33814)"
+       ]
+      }
+     ]
+    },
     {
      "version": "4.21.45",
      "date": "2026-12-08",
@@ -7849,6 +7959,20 @@
    "minor": "4.20",
    "release_notes_url": "https://docs.redhat.com/en/documentation/openshift_container_platform/4.20/html/release_notes/",
    "zstreams": [
+    {
+     "version": "4.20.50",
+     "date": "2026-12-14",
+     "errata": [
+      {
+       "id": "RHSA-2026:113687",
+       "synopsis": "OpenShift Container Platform 4.20.50 bug fix and security update",
+       "kind": "security",
+       "severity": "Important",
+       "date": "2026-12-14",
+       "url": "https://access.redhat.com/errata/RHSA-2026:113687"
+      }
+     ]
+    },
     {
      "version": "4.20.49",
      "date": "2026-12-08",
@@ -12042,6 +12166,20 @@
    "minor": "4.19",
    "release_notes_url": "https://docs.redhat.com/en/documentation/openshift_container_platform/4.19/html/release_notes/",
    "zstreams": [
+    {
+     "version": "4.19.59",
+     "date": "2026-12-14",
+     "errata": [
+      {
+       "id": "RHSA-2026:113701",
+       "synopsis": "OpenShift Container Platform 4.19.59 bug fix and security update",
+       "kind": "security",
+       "severity": "Important",
+       "date": "2026-12-14",
+       "url": "https://access.redhat.com/errata/RHSA-2026:113701"
+      }
+     ]
+    },
     {
      "version": "4.19.58",
      "date": "2026-12-08",
@@ -16350,14 +16488,6 @@
      "date": "2026-11-06",
      "errata": [
       {
-       "id": "RHBA-2026:95104",
-       "synopsis": "OpenShift Container Platform 4.18.60 bug fix update",
-       "kind": "bugfix",
-       "severity": "None",
-       "date": "2026-11-09",
-       "url": "https://access.redhat.com/errata/RHBA-2026:95104"
-      },
-      {
        "id": "RHSA-2026:95104",
        "synopsis": "Critical: OpenShift Container Platform 4.18.60 bug fix update",
        "kind": "security",
@@ -16368,6 +16498,14 @@
         "brotli: Out-of-Bounds Write in Google Brotli Decoder (CVE-2026-111497)",
         "kernel: ipv4: free inet_opt and ireq_opt after an RCU grace period (CVE-2026-98432)"
        ]
+      },
+      {
+       "id": "RHBA-2026:95104",
+       "synopsis": "OpenShift Container Platform 4.18.60 bug fix update",
+       "kind": "bugfix",
+       "severity": "None",
+       "date": "2026-11-09",
+       "url": "https://access.redhat.com/errata/RHBA-2026:95104"
       },
       {
        "id": "RHBA-2026:95107",
@@ -38222,6 +38360,14 @@
    ],
    "unversioned": [
     {
+     "id": "RHBA-2026:113992",
+     "synopsis": "OpenShift Container Platform 4.14 dpdk-base extras update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-14",
+     "url": "https://access.redhat.com/errata/RHBA-2026:113992"
+    },
+    {
      "id": "RHEA-2026:112856",
      "synopsis": "Advisory for publishing Helm 3.15.4.5 CVE fix release for OCP 4.14",
      "kind": "enhancement",
@@ -42094,6 +42240,14 @@
        "url": "https://access.redhat.com/errata/RHBA-2024:0661"
       },
       {
+       "id": "RHBA-2024:0662",
+       "synopsis": "OpenShift Container Platform 4.13.32 packages and security update",
+       "kind": "bugfix",
+       "severity": "None",
+       "date": "2024-02-07",
+       "url": "https://access.redhat.com/errata/RHBA-2024:0662"
+      },
+      {
        "id": "RHSA-2024:0662",
        "synopsis": "Moderate: OpenShift Container Platform 4.13.32 packages and security update",
        "kind": "security",
@@ -42103,14 +42257,6 @@
        "items": [
         "runc: file descriptor leak \"Leaky Vessels\" (CVE-2024-21626)"
        ]
-      },
-      {
-       "id": "RHBA-2024:0662",
-       "synopsis": "OpenShift Container Platform 4.13.32 packages and security update",
-       "kind": "bugfix",
-       "severity": "None",
-       "date": "2024-02-07",
-       "url": "https://access.redhat.com/errata/RHBA-2024:0662"
       },
       {
        "id": "RHSA-2024:0660",
