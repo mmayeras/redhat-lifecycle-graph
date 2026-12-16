@@ -1,7 +1,7 @@
 {
  "product": "ocp",
  "title": "OCP Lifecycle",
- "generated": "2026-12-15T01:14:29Z",
+ "generated": "2026-12-16T02:08:59Z",
  "minors": [
   {
    "minor": "5.0",
@@ -11,6 +11,36 @@
      "version": "5.0.5",
      "date": "2026-12-14",
      "errata": [
+      {
+       "id": "RHSA-2026:113675",
+       "synopsis": "Critical: OpenShift Container Platform 5.0.5 bug fix and security update",
+       "kind": "security",
+       "severity": "Critical",
+       "date": "2026-12-15",
+       "url": "https://access.redhat.com/errata/RHSA-2026:113675",
+       "items": [
+        "kernel: kernel: Out-of-bounds write in nfsd via crafted SEQUENCE compound requests (CVE-2026-99362)",
+        "ruby: ruby: Heap-based buffer overflow via string case conversion (CVE-2026-132825)",
+        "bind: bind9: Potential memory usage beyond configured limits (CVE-2026-11622)",
+        "unbound: Unbound DNSSEC Validator Use-After-Free via Deep Copy Pointer Overwrite Leading to DoS and Possible Remote Code Execution (CVE-2026-33278)",
+        "kernel: net: openvswitch: reject oversized nested action attrs (CVE-2026-64531)",
+        "kernel: futex/pi: Reject cross-mm private futex owners (CVE-2026-80778)",
+        "kernel: KVM: s390: vsie: zero stale crypto bits (CVE-2026-80921)",
+        "kernel: kernel: Memory corruption via out-of-bounds write in Ceph client (CVE-2026-89653)",
+        "kernel: nvme: add missing SRCU grace period in error path (CVE-2026-89972)",
+        "kernel: PCI/sysfs: Add lockdown checks to legacy I/O and memory handlers (CVE-2026-90315)",
+        "kernel: IB/isert: reject PDUs declaring more data than was received (CVE-2026-90414)",
+        "kernel: kernel: arbitrary code execution via out-of-bounds stack access in scsi_cdl_enable() (CVE-2026-98232)",
+        "kernel: RDMA/siw: Bound fragmented header copies by the remaining length (CVE-2026-98323)",
+        "kernel: net/sched: act_ct: fix helper UAF due to extensions realloc (CVE-2026-98442)",
+        "kernel: net: openvswitch: conntrack: fix helper UAF due to extensions realloc (CVE-2026-98490)",
+        "kernel: tcp: prevent collapsing skbs across boundary in rtx queue (CVE-2026-98549)",
+        "kernel: ALSA: ua101: reject mismatched capture/playback packet sizes (CVE-2026-98741)",
+        "kernel: strparser: make sure __strp_recv isn't running before tearing down the parser (CVE-2026-99056)",
+        "kernel: cipso: adjust cached option offsets when removing CIPSO (CVE-2026-99064)",
+        "kernel: kernel: Privilege escalation via reference counter wrap in io_uring (CVE-2026-99227)"
+       ]
+      },
       {
        "id": "RHBA-2026:113678",
        "synopsis": "OpenShift Container Platform 5.0.5 OLM Operators metadata update",
@@ -229,6 +259,22 @@
     }
    ],
    "unversioned": [
+    {
+     "id": "RHBA-2026:115045",
+     "synopsis": "OpenShift Container Platform 5.0 openperouter-operator extras update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-15",
+     "url": "https://access.redhat.com/errata/RHBA-2026:115045"
+    },
+    {
+     "id": "RHBA-2026:115033",
+     "synopsis": "OpenShift Container Platform 5.0 openperouter-operator extras update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-15",
+     "url": "https://access.redhat.com/errata/RHBA-2026:115033"
+    },
     {
      "id": "RHBA-2026:114095",
      "synopsis": "OpenShift Container Platform 5.0 openperouter-operator extras update",
@@ -971,6 +1017,51 @@
      "version": "4.22.26",
      "date": "2026-12-14",
      "errata": [
+      {
+       "id": "RHSA-2026:113669",
+       "synopsis": "Important: OpenShift Container Platform 4.22.26 packages and security update",
+       "kind": "security",
+       "severity": "Important",
+       "date": "2026-12-15",
+       "url": "https://access.redhat.com/errata/RHSA-2026:113669",
+       "items": [
+        "net/http: golang: golang: Denial of Service via crafted HTTP Range headers (CVE-2026-78667)",
+        "crypto/tls: golang: crypto/tls: Denial of Service via multiple ECH outer extension references (CVE-2026-97031)",
+        "msgpack: msgpack: Denial of Service via memory leak during map deserialization (CVE-2026-114613)",
+        "golang.org/x/crypto/ssh: golang: golang.org/x/crypto/ssh: Denial of Service due to integer overflow in SSH channel write (CVE-2026-39834)",
+        "net/textproto: mime/multipart: golang: golang: Denial of Service via memory limit bypass in multipart form parsing (CVE-2026-94440)"
+       ]
+      },
+      {
+       "id": "RHSA-2026:113670",
+       "synopsis": "Critical: OpenShift Container Platform 4.22.26 bug fix and security update",
+       "kind": "security",
+       "severity": "Critical",
+       "date": "2026-12-15",
+       "url": "https://access.redhat.com/errata/RHSA-2026:113670",
+       "items": [
+        "kernel: kernel: Out-of-bounds write in nfsd via crafted SEQUENCE compound requests (CVE-2026-99362)",
+        "ruby: ruby: Heap-based buffer overflow via string case conversion (CVE-2026-132825)",
+        "libpcap: libpcap: Denial of Service via infinite loop in BPF interpreter (CVE-2026-6554)",
+        "unbound: Unbound DNSSEC Validator Use-After-Free via Deep Copy Pointer Overwrite Leading to DoS and Possible Remote Code Execution (CVE-2026-33278)",
+        "kernel: futex/pi: Reject cross-mm private futex owners (CVE-2026-80778)",
+        "kernel: net: bridge: mcast: fix use-after-free of a master VLAN's multicast context (CVE-2026-80842)",
+        "kernel: i3c: master: svc: bound IBI payload to the requested max_payload_len (CVE-2026-80951)",
+        "kernel: kernel: Memory corruption via out-of-bounds write in Ceph client (CVE-2026-89653)",
+        "kernel: PCI/sysfs: Add lockdown checks to legacy I/O and memory handlers (CVE-2026-90315)",
+        "kernel: IB/isert: reject PDUs declaring more data than was received (CVE-2026-90414)",
+        "podman: podman: The `podman run` command can be instructed to disable almost all sandboxing - including user-requested sandboxing - by image annotation (CVE-2026-94603)",
+        "kernel: kernel: arbitrary code execution via out-of-bounds stack access in scsi_cdl_enable() (CVE-2026-98232)",
+        "kernel: smb: client: validate absolute native symlink targets before NT fixups (CVE-2026-98318)",
+        "kernel: RDMA/siw: Bound fragmented header copies by the remaining length (CVE-2026-98323)",
+        "kernel: net/sched: act_ct: fix helper UAF due to extensions realloc (CVE-2026-98442)",
+        "kernel: net: openvswitch: conntrack: fix helper UAF due to extensions realloc (CVE-2026-98490)",
+        "kernel: tcp: prevent collapsing skbs across boundary in rtx queue (CVE-2026-98549)",
+        "kernel: ALSA: ua101: reject mismatched capture/playback packet sizes (CVE-2026-98741)",
+        "kernel: strparser: make sure __strp_recv isn't running before tearing down the parser (CVE-2026-99056)",
+        "kernel: cipso: adjust cached option offsets when removing CIPSO (CVE-2026-99064)"
+       ]
+      },
       {
        "id": "RHBA-2026:113673",
        "synopsis": "OpenShift Container Platform 4.22.26 OLM Operators metadata update",
@@ -2178,6 +2269,14 @@
     }
    ],
    "unversioned": [
+    {
+     "id": "RHBA-2026:115064",
+     "synopsis": "OpenShift Container Platform 4.22 openperouter-operator extras update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-15",
+     "url": "https://access.redhat.com/errata/RHBA-2026:115064"
+    },
     {
      "id": "RHBA-2026:113972",
      "synopsis": "OpenShift Container Platform 4.22 dpdk-base extras update",
@@ -3841,6 +3940,47 @@
      "version": "4.21.46",
      "date": "2026-12-14",
      "errata": [
+      {
+       "id": "RHSA-2026:113695",
+       "synopsis": "Critical: OpenShift Container Platform 4.21.46 bug fix and security update",
+       "kind": "security",
+       "severity": "Critical",
+       "date": "2026-12-15",
+       "url": "https://access.redhat.com/errata/RHSA-2026:113695",
+       "items": [
+        "ruby: ruby: Heap-based buffer overflow via string case conversion (CVE-2026-132825)",
+        "net/http: golang: golang: Denial of Service via crafted HTTP Range headers (CVE-2026-78667)",
+        "kernel: i3c: master: svc: bound IBI payload to the requested max_payload_len (CVE-2026-80951)",
+        "crypto/tls: golang: crypto/tls: Denial of Service via multiple ECH outer extension references (CVE-2026-97031)",
+        "urllib3: urllib3: Traffic interception via HTTPS proxy TLS configuration override (CVE-2026-97687)",
+        "urllib3: urllib3: Denial of Service via unbounded memory allocation in chunk parser (CVE-2026-97689)",
+        "kernel: wifi: mac8021: fix possible oob access in ieee80211_get_rate_duration (CVE-2022-49022)"
+       ]
+      },
+      {
+       "id": "RHSA-2026:113694",
+       "synopsis": "Important: OpenShift Container Platform 4.21.46 packages and security update",
+       "kind": "security",
+       "severity": "Important",
+       "date": "2026-12-15",
+       "url": "https://access.redhat.com/errata/RHSA-2026:113694",
+       "items": [
+        "net/http/internal/http2: golang: golang.org/x/net: Go HTTP/2: Denial of Service via malformed SETTINGS_MAX_FRAME_SIZE frame (CVE-2026-33814)",
+        "net/http: golang: golang: Denial of Service via crafted HTTP Range headers (CVE-2026-78667)",
+        "crypto/tls: golang: crypto/tls: Denial of Service via multiple ECH outer extension references (CVE-2026-97031)",
+        "msgpack: msgpack: Denial of Service via memory leak during map deserialization (CVE-2026-114613)",
+        "k8s.io/kubectl: Kubernetes kubectl: Arbitrary file write via path traversal on Windows (CVE-2026-19444)",
+        "net/textproto: mime/multipart: golang: golang: Denial of Service via memory limit bypass in multipart form parsing (CVE-2026-94440)"
+       ]
+      },
+      {
+       "id": "RHBA-2026:113698",
+       "synopsis": "OpenShift Container Platform 4.21.46 OLM Operators metadata update",
+       "kind": "bugfix",
+       "severity": "None",
+       "date": "2026-12-15",
+       "url": "https://access.redhat.com/errata/RHBA-2026:113698"
+      },
       {
        "id": "RHSA-2026:113696",
        "synopsis": "OpenShift Container Platform 4.21.46 bug fix and security update",
@@ -7964,6 +8104,28 @@
      "date": "2026-12-14",
      "errata": [
       {
+       "id": "RHBA-2026:113689",
+       "synopsis": "OpenShift Container Platform 4.20.50 OLM Operators metadata update",
+       "kind": "bugfix",
+       "severity": "None",
+       "date": "2026-12-15",
+       "url": "https://access.redhat.com/errata/RHBA-2026:113689"
+      },
+      {
+       "id": "RHSA-2026:113688",
+       "synopsis": "OpenShift Container Platform 4.20.50 security and extras update",
+       "kind": "security",
+       "severity": "Important",
+       "date": "2026-12-15",
+       "url": "https://access.redhat.com/errata/RHSA-2026:113688",
+       "items": [
+        "ansible-core: ansible-core: ansible.builtin.git invokes git without a `--` separator, allowing argument injection via a `-`-leading repository URL (e.g. --upload-pack) -> RCE (CVE-2026-84503)",
+        "net/http/internal/http2: golang: golang.org/x/net: Go HTTP/2: Denial of Service via malformed SETTINGS_MAX_FRAME_SIZE frame (CVE-2026-33814)",
+        "urllib3: urllib3: Denial of Service via unbounded memory allocation in chunk parser (CVE-2026-97689)",
+        "urllib3: urllib3: Traffic interception via HTTPS proxy TLS configuration override (CVE-2026-97687)"
+       ]
+      },
+      {
        "id": "RHSA-2026:113687",
        "synopsis": "OpenShift Container Platform 4.20.50 bug fix and security update",
        "kind": "security",
@@ -10239,6 +10401,14 @@
    ],
    "unversioned": [
     {
+     "id": "RHBA-2026:115085",
+     "synopsis": "OpenShift Container Platform 4.20 telco core RDS extras update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-15",
+     "url": "https://access.redhat.com/errata/RHBA-2026:115085"
+    },
+    {
      "id": "RHBA-2026:112643",
      "synopsis": "OpenShift Container Platform 4.20 CNF IBU extras update",
      "kind": "bugfix",
@@ -12170,6 +12340,45 @@
      "version": "4.19.59",
      "date": "2026-12-14",
      "errata": [
+      {
+       "id": "RHSA-2026:113700",
+       "synopsis": "Critical: OpenShift Container Platform 4.19.59 bug fix and security update",
+       "kind": "security",
+       "severity": "Critical",
+       "date": "2026-12-15",
+       "url": "https://access.redhat.com/errata/RHSA-2026:113700",
+       "items": [
+        "ruby: ruby: Heap-based buffer overflow via string case conversion (CVE-2026-132825)",
+        "urllib3: urllib3 vulnerable to decompression-bomb safeguard bypass when following HTTP redirects (streaming API) (CVE-2026-21441)",
+        "crun: crun: Arbitrary file creation/overwrite via symlink following (CVE-2026-47766)",
+        "kernel: i3c: master: svc: bound IBI payload to the requested max_payload_len (CVE-2026-80951)",
+        "urllib3: urllib3: Traffic interception via HTTPS proxy TLS configuration override (CVE-2026-97687)",
+        "urllib3: urllib3: Denial of Service via unbounded memory allocation in chunk parser (CVE-2026-97689)",
+        "kernel: wifi: mac8021: fix possible oob access in ieee80211_get_rate_duration (CVE-2022-49022)"
+       ]
+      },
+      {
+       "id": "RHBA-2026:113703",
+       "synopsis": "OpenShift Container Platform 4.19.59 OLM Operators metadata update",
+       "kind": "bugfix",
+       "severity": "None",
+       "date": "2026-12-15",
+       "url": "https://access.redhat.com/errata/RHBA-2026:113703"
+      },
+      {
+       "id": "RHSA-2026:113702",
+       "synopsis": "OpenShift Container Platform 4.19.59 security and extras update",
+       "kind": "security",
+       "severity": "Important",
+       "date": "2026-12-15",
+       "url": "https://access.redhat.com/errata/RHSA-2026:113702",
+       "items": [
+        "net/http/internal/http2: golang: golang.org/x/net: Go HTTP/2: Denial of Service via malformed SETTINGS_MAX_FRAME_SIZE frame (CVE-2026-33814)",
+        "urllib3: urllib3: Denial of Service via unbounded memory allocation in chunk parser (CVE-2026-97689)",
+        "crypto/x509: golang: Denial of Service due to excessive resource consumption via crafted certificate (CVE-2025-61729)",
+        "urllib3: urllib3: Traffic interception via HTTPS proxy TLS configuration override (CVE-2026-97687)"
+       ]
+      },
       {
        "id": "RHSA-2026:113701",
        "synopsis": "OpenShift Container Platform 4.19.59 bug fix and security update",
@@ -19355,6 +19564,22 @@
     }
    ],
    "unversioned": [
+    {
+     "id": "RHBA-2026:115092",
+     "synopsis": "OpenShift Container Platform 4.18 CNF IBU extras update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-15",
+     "url": "https://access.redhat.com/errata/RHBA-2026:115092"
+    },
+    {
+     "id": "RHBA-2026:115086",
+     "synopsis": "OpenShift Container Platform 4.18 telco core RDS extras update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-15",
+     "url": "https://access.redhat.com/errata/RHBA-2026:115086"
+    },
     {
      "id": "RHBA-2026:111345",
      "synopsis": "OpenShift Container Platform 4.18 CNF vRAN extras topology aware lifecycle manager update",
@@ -28793,6 +29018,22 @@
    ],
    "unversioned": [
     {
+     "id": "RHBA-2026:115091",
+     "synopsis": "OpenShift Container Platform 4.16 CNF IBU extras update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-15",
+     "url": "https://access.redhat.com/errata/RHBA-2026:115091"
+    },
+    {
+     "id": "RHBA-2026:115087",
+     "synopsis": "OpenShift Container Platform 4.16 telco core RDS extras update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-15",
+     "url": "https://access.redhat.com/errata/RHBA-2026:115087"
+    },
+    {
      "id": "RHBA-2026:111398",
      "synopsis": "OpenShift Container Platform 4.16 CNF vRAN extras topology aware lifecycle manager update",
      "kind": "bugfix",
@@ -37746,6 +37987,14 @@
        "url": "https://access.redhat.com/errata/RHBA-2024:0643"
       },
       {
+       "id": "RHBA-2024:0645",
+       "synopsis": "OpenShift Container Platform 4.14.11 packages and security update",
+       "kind": "bugfix",
+       "severity": "None",
+       "date": "2024-02-07",
+       "url": "https://access.redhat.com/errata/RHBA-2024:0645"
+      },
+      {
        "id": "RHSA-2024:0645",
        "synopsis": "Moderate: OpenShift Container Platform 4.14.11 packages and security update",
        "kind": "security",
@@ -37755,14 +38004,6 @@
        "items": [
         "runc: file descriptor leak \"Leaky Vessels\" (CVE-2024-21626)"
        ]
-      },
-      {
-       "id": "RHBA-2024:0645",
-       "synopsis": "OpenShift Container Platform 4.14.11 packages and security update",
-       "kind": "bugfix",
-       "severity": "None",
-       "date": "2024-02-07",
-       "url": "https://access.redhat.com/errata/RHBA-2024:0645"
       },
       {
        "id": "RHSA-2024:0642",
@@ -38359,6 +38600,14 @@
     }
    ],
    "unversioned": [
+    {
+     "id": "RHBA-2026:115090",
+     "synopsis": "OpenShift Container Platform 4.14 CNF IBU extras update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-15",
+     "url": "https://access.redhat.com/errata/RHBA-2026:115090"
+    },
     {
      "id": "RHBA-2026:113992",
      "synopsis": "OpenShift Container Platform 4.14 dpdk-base extras update",
@@ -49087,6 +49336,14 @@
     }
    ],
    "unversioned": [
+    {
+     "id": "RHEA-2026:115690",
+     "synopsis": "Advisory for publishing Helm 3.13.3.2 CVE fix release for OCP 4.12",
+     "kind": "enhancement",
+     "severity": "None",
+     "date": "2026-12-15",
+     "url": "https://access.redhat.com/errata/RHEA-2026:115690"
+    },
     {
      "id": "RHSA-2026:113245",
      "synopsis": "Custom Metrics Autoscaler Operator for Red Hat OpenShift 2.20.2-2 This version is a rebuild of 2.20.2 with security fixes and one bug fix. See the release notes for more information.",
@@ -60134,6 +60391,14 @@
     }
    ],
    "unversioned": [
+    {
+     "id": "RHBA-2026:115915",
+     "synopsis": "Red Hat Single Sign-On 7.6.15 Operator Update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-15",
+     "url": "https://access.redhat.com/errata/RHBA-2026:115915"
+    },
     {
      "id": "RHBA-2026:99768",
      "synopsis": "Red Hat Single Sign-On 7.6.14 Operator Update",
@@ -76942,6 +77207,18 @@
     }
    ],
    "unversioned": [
+    {
+     "id": "RHSA-2026:115641",
+     "synopsis": "Critical: Red Hat Single Sign-On 7.6.15 for OpenShift image security update",
+     "kind": "security",
+     "severity": "Critical",
+     "date": "2026-12-15",
+     "url": "https://access.redhat.com/errata/RHSA-2026:115641",
+     "items": [
+      "Authentication bypass to account takeover in WebAuthn Passwordless Authenticator (CVE-2026-114461)",
+      "Account takeover via reusable post-broker login completion state in identity brokering (CVE-2026-127227)"
+     ]
+    },
     {
      "id": "RHSA-2026:99767",
      "synopsis": "Critical: Red Hat Single Sign-On 7.6.14 for OpenShift image security update",

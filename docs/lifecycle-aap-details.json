@@ -1,13 +1,37 @@
 {
  "product": "aap",
  "title": "AAP Lifecycle",
- "generated": "2026-12-15T01:19:09Z",
+ "generated": "2026-12-16T02:12:51Z",
  "minors": [
   {
    "minor": "2.7",
    "release_notes_url": "https://docs.redhat.com/en/documentation/red_hat_ansible_automation_platform/2.7/html/release_notes/",
    "zstreams": [],
    "unversioned": [
+    {
+     "id": "RHSA-2026:116233",
+     "synopsis": "Red Hat Ansible Automation Platform 2.7 Container Release Update",
+     "kind": "security",
+     "severity": "Important",
+     "date": "2026-12-16",
+     "url": "https://access.redhat.com/errata/RHSA-2026:116233"
+    },
+    {
+     "id": "RHSA-2026:115963",
+     "synopsis": "Important: Red Hat Ansible Automation Platform 2.7 Product Security and Bug Fix Update",
+     "kind": "security",
+     "severity": "Important",
+     "date": "2026-12-15",
+     "url": "https://access.redhat.com/errata/RHSA-2026:115963",
+     "items": [
+      "python-virtualenv/python3.12-virtualenv: Arbitrary code execution via unescaped prompt in bash activation script (CVE-2026-115586)",
+      "python-virtualenv/python3.12-virtualenv: Arbitrary code execution via malicious prompt text (CVE-2026-113723)",
+      "python-virtualenv/python3.12-virtualenv: arbitrary code execution via improper quoting in xonsh activation scripts (CVE-2026-113718)",
+      "python-virtualenv/python3.12-virtualenv: arbitrary code execution via crafted environment name (CVE-2026-113725)",
+      "python-virtualenv/python3.12-virtualenv: arbitrary code execution via improperly quoted interpreter paths in script launchers (CVE-2026-113722)",
+      "python-virtualenv/python3.12-virtualenv: Arbitrary code execution via configuration injection in prompt values (CVE-2026-102938)"
+     ]
+    },
     {
      "id": "RHBA-2026:110817",
      "synopsis": "Red Hat Ansible Automation Platform 2.7 Setup Bundle Release Update",
@@ -599,6 +623,44 @@
    "release_notes_url": "https://docs.redhat.com/en/documentation/red_hat_ansible_automation_platform/2.6/html/release_notes/",
    "zstreams": [],
    "unversioned": [
+    {
+     "id": "RHSA-2026:116197",
+     "synopsis": "Red Hat Ansible Automation Platform 2.6 Container Release Update",
+     "kind": "security",
+     "severity": "Important",
+     "date": "2026-12-16",
+     "url": "https://access.redhat.com/errata/RHSA-2026:116197"
+    },
+    {
+     "id": "RHSA-2026:115962",
+     "synopsis": "Important: Red Hat Ansible Automation Platform 2.6 Product Security and Bug Fix Update",
+     "kind": "security",
+     "severity": "Important",
+     "date": "2026-12-15",
+     "url": "https://access.redhat.com/errata/RHSA-2026:115962",
+     "items": [
+      "automation-controller: twisted: Denial of Service via memory exhaustion during Telnet negotiation (CVE-2026-115778)",
+      "automation-controller: python-markdown: Denial of Service via inefficient inline link parsing (CVE-2019-25781)",
+      "automation-controller: oauthlib: privilege escalation via client identity confusion in token grant handlers (CVE-2026-118669)",
+      "automation-controller: Twisted: Denial of Service via unbounded IRC buffer (CVE-2026-115776)",
+      "automation-controller: pyasn1: Denial of Service via constructed bit string decoding (CVE-2026-119196)",
+      "automation-controller: twisted: Denial of Service via memory exhaustion in XML stream parser (CVE-2026-115775)",
+      "automation-controller: pyasn1: Denial of Service via quadratic complexity in binary REAL decoding (CVE-2026-119197)",
+      "automation-controller: pyasn1: Denial of Service via quadratic processing of fragmented ASN.1 data (CVE-2026-119195)",
+      "automation-controller: pyasn1: Denial of Service via hash collisions in schemaless decoding (CVE-2026-119194)",
+      "automation-controller: djangorestframework: Denial of Service via unbounded Accept header parsing (CVE-2026-114138)",
+      "automation-controller: djangorestframework: Denial of Service via improper charset handling in JSON parser (CVE-2026-114136)",
+      "automation-controller: sqlparse: Arbitrary code execution via unescaped PHP output formatting (CVE-2026-112307)",
+      "automation-controller: aiohttp: Denial of Service via file descriptor exhaustion in multipart request processing (CVE-2026-111066)",
+      "automation-controller: aiohttp: Denial of Service via missing initial request timeout (CVE-2026-111064)",
+      "automation-platform-ui: Vite: Remote code execution using `__vite-browser-external` virtual module (CVE-2026-140097)",
+      "automation-platform-ui: Fast-uri: Security policy bypass due to URL parsing inconsistency (CVE-2026-16221)",
+      "automation-platform-ui: node-forge: Certificate validation bypass via unenforced X.509 name constraints (CVE-2026-125336)",
+      "automation-platform-ui: node-forge: Denial of Service via nested ASN.1 BIT STRING decoding (CVE-2026-119191)",
+      "automation-platform-ui: node-forge: Denial of Service via interleaved record during fragmented TLS handshake (CVE-2026-119188)",
+      "automation-platform-ui: node-forge: Denial of Service via call stack exhaustion in TLS record processing (CVE-2026-119187)"
+     ]
+    },
     {
      "id": "RHBA-2026:109850",
      "synopsis": "Red Hat Ansible Automation Platform 2.6 Setup Bundle Release Update",
@@ -4938,6 +5000,17 @@
    "zstreams": [],
    "unversioned": [
     {
+     "id": "RHBA-2026:116115",
+     "synopsis": "Red Hat Ansible Automation Platform 2.4 Setup Bundle Release Update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-15",
+     "url": "https://access.redhat.com/errata/RHBA-2026:116115",
+     "items": [
+      "Containers: RHBA-2026:114486"
+     ]
+    },
+    {
      "id": "RHBA-2026:114486",
      "synopsis": "Red Hat Ansible Automation Platform 2.4 Container Release Update",
      "kind": "bugfix",
@@ -8315,6 +8388,14 @@
    "zstreams": [],
    "unversioned": [
     {
+     "id": "RHSA-2026:115158",
+     "synopsis": "Ansible plug-ins for Red Hat Developer Hub Product Release Update",
+     "kind": "security",
+     "severity": "Important",
+     "date": "2026-12-15",
+     "url": "https://access.redhat.com/errata/RHSA-2026:115158"
+    },
+    {
      "id": "RHBA-2026:107942",
      "synopsis": "Ansible automation portal (Technology Preview)",
      "kind": "bugfix",
@@ -10670,6 +10751,14 @@
     }
    ],
    "unversioned": [
+    {
+     "id": "RHSA-2026:115151",
+     "synopsis": "Ansible plug-ins for Red Hat Developer Hub Product Release Update",
+     "kind": "security",
+     "severity": "Important",
+     "date": "2026-12-15",
+     "url": "https://access.redhat.com/errata/RHSA-2026:115151"
+    },
     {
      "id": "RHSA-2026:107681",
      "synopsis": "Ansible automation portal (Technology Preview)",

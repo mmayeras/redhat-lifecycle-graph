@@ -206,7 +206,6 @@
 |---|---|---|---|---|
 | 1.22 | 2026-09-30 | 2027-01-31 | 2027-06-30 | Full Support |
 | 1.21 | 2026-06-24 | 2026-10-31 | 2027-03-31 | Maintenance |
-| 1.20 | 2026-03-25 | 2026-07-31 | 2026-12-15 | Maintenance |
 
 ## OpenShift Pipelines
 
@@ -219,13 +218,13 @@
 
 | Version | GA | Full Support ends | Maintenance ends | Status |
 |---|---|---|---|---|
-| 1.37 | 2025-11-24 | 2026-12-15 | 2027-03-15 | Full Support |
+| 1.37 | 2025-11-24 | 2026-12-15 | 2027-03-15 | Maintenance |
 
 ## OpenShift Serverless Logic
 
 | Version | GA | Full Support ends | Maintenance ends | Status |
 |---|---|---|---|---|
-| 1.37 | 2025-11-24 | 2026-12-15 | 2027-03-15 | Full Support |
+| 1.37 | 2025-11-24 | 2026-12-15 | 2027-03-15 | Maintenance |
 
 ## OpenShift Service Mesh
 
@@ -336,7 +335,7 @@
 | Version | GA | Full Support ends | Maintenance ends | Status |
 |---|---|---|---|---|
 | 5.0 | 2026-11-05 | 2027-11-30 | 2028-11-30 | Full Support |
-| 4.11 | 2026-06-15 | 2026-12-15 | 2027-04-15 | Full Support |
+| 4.11 | 2026-06-15 | 2026-12-15 | 2027-04-15 | Maintenance |
 | 4.10 | 2026-03-03 | 2026-09-03 | 2027-01-04 | Maintenance |
 
 ## SR-IOV Network Operator
@@ -388,4 +387,4 @@
 | 10.20 | 2025-10-22 | 2026-05-03 | 2027-04-21 | Maintenance |
 | 10.19 | 2025-07-17 | 2026-01-21 | 2026-12-17 | Maintenance |
 
-Generated 2026-12-15.
+Generated 2026-12-16.
