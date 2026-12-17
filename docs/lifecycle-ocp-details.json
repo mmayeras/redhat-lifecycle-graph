@@ -1,12 +1,51 @@
 {
  "product": "ocp",
  "title": "OCP Lifecycle",
- "generated": "2026-12-16T02:08:59Z",
+ "generated": "2026-12-17T12:45:35Z",
  "minors": [
   {
    "minor": "5.0",
    "release_notes_url": "https://docs.redhat.com/en/documentation/openshift_container_platform/5.0/html/release_notes/",
    "zstreams": [
+    {
+     "version": "5.0.6",
+     "date": "2026-12-16",
+     "errata": [
+      {
+       "id": "RHSA-2026:115074",
+       "synopsis": "Important: OpenShift Container Platform 5.0.6 bug fix and security update",
+       "kind": "security",
+       "severity": "Important",
+       "date": "2026-12-16",
+       "url": "https://access.redhat.com/errata/RHSA-2026:115074",
+       "items": [
+        "kernel: bpf: Free reuseport cBPF prog after RCU grace period (CVE-2026-52910)",
+        "kernel: ceph: bound copied dentry name length in NFS export get_name (CVE-2026-89652)",
+        "kernel: net: gso: limit recursive IP-in-IP segmentation (CVE-2026-98853)",
+        "kernel: kernel: assoc_array: type confusion via consecutive shortcut nodes in assoc_array_insert_into_terminal_node() (CVE-2026-99567)",
+        "kernel: kernel: arbitrary code execution via race condition in blk-mq queue initialization (CVE-2026-139120)",
+        "kernel: drm/amdgpu: Reject UVD message with invalid number of h265 refs (CVE-2026-80909)",
+        "kernel: ALSA: bcd2000: clear the URB pointers on disconnect (CVE-2026-80971)",
+        "kernel: HID: intel-thc-hid: intel-quickspi: bound GET_REPORT response to the caller buffer (CVE-2026-89619)",
+        "kernel: drm/nouveau/uvmm: fix premature region free on failed OP_UNMAP_SPARSE (CVE-2026-89801)",
+        "kernel: drm/nouveau: unsubscribe the channel-kill event before the fence context (CVE-2026-89803)",
+        "kernel: media: cec: disable delayed work before freeing an interrupted transmit (CVE-2026-89899)",
+        "kernel: nvmet-tcp: reject unsolicited H2CData PDUs (CVE-2026-89968)",
+        "kernel: HID: rmi: fix OOB access with undersized RMI reports (CVE-2026-90000)",
+        "kernel: HID: bpf: serialize device reference release in struct_ops destroy path (CVE-2026-90001)",
+        "kernel: nvmet: fix heap out-of-bounds read in nvmet_auth_negotiate() (CVE-2026-90230)"
+       ]
+      },
+      {
+       "id": "RHBA-2026:115076",
+       "synopsis": "OpenShift Container Platform 5.0.6 bug fix update",
+       "kind": "bugfix",
+       "severity": "None",
+       "date": "2026-12-16",
+       "url": "https://access.redhat.com/errata/RHBA-2026:115076"
+      }
+     ]
+    },
     {
      "version": "5.0.5",
      "date": "2026-12-14",
@@ -259,6 +298,70 @@
     }
    ],
    "unversioned": [
+    {
+     "id": "RHBA-2026:117854",
+     "synopsis": "OpenShift Container Platform 5.0 CNF vRAN extras topology aware lifecycle manager update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-17",
+     "url": "https://access.redhat.com/errata/RHBA-2026:117854"
+    },
+    {
+     "id": "RHBA-2026:117837",
+     "synopsis": "OpenShift Container Platform 5.0 ztp-site-generate container",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-17",
+     "url": "https://access.redhat.com/errata/RHBA-2026:117837"
+    },
+    {
+     "id": "RHBA-2026:117722",
+     "synopsis": "OpenShift Container Platform 5.0 openperouter-operator extras update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-17",
+     "url": "https://access.redhat.com/errata/RHBA-2026:117722"
+    },
+    {
+     "id": "RHBA-2026:117650",
+     "synopsis": "OpenShift Container Platform 5.0 openperouter-operator extras update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-17",
+     "url": "https://access.redhat.com/errata/RHBA-2026:117650"
+    },
+    {
+     "id": "RHBA-2026:116816",
+     "synopsis": "OpenShift Container Platform 5.0 CNF IBU extras update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-16",
+     "url": "https://access.redhat.com/errata/RHBA-2026:116816"
+    },
+    {
+     "id": "RHSA-2026:116573",
+     "synopsis": "Logging for Red Hat OpenShift - 6.7.1",
+     "kind": "security",
+     "severity": "Important",
+     "date": "2026-12-16",
+     "url": "https://access.redhat.com/errata/RHSA-2026:116573"
+    },
+    {
+     "id": "RHBA-2026:116489",
+     "synopsis": "OpenShift Container Platform 5.0 openperouter-operator extras update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-16",
+     "url": "https://access.redhat.com/errata/RHBA-2026:116489"
+    },
+    {
+     "id": "RHBA-2026:116478",
+     "synopsis": "OpenShift Container Platform 5.0 openperouter-operator extras update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-16",
+     "url": "https://access.redhat.com/errata/RHBA-2026:116478"
+    },
     {
      "id": "RHBA-2026:115045",
      "synopsis": "OpenShift Container Platform 5.0 openperouter-operator extras update",
@@ -1013,6 +1116,53 @@
    "minor": "4.22",
    "release_notes_url": "https://docs.redhat.com/en/documentation/openshift_container_platform/4.22/html/release_notes/",
    "zstreams": [
+    {
+     "version": "4.22.27",
+     "date": "2026-12-16",
+     "errata": [
+      {
+       "id": "RHSA-2026:115013",
+       "synopsis": "Important: OpenShift Container Platform 4.22.27 bug fix and security update",
+       "kind": "security",
+       "severity": "Important",
+       "date": "2026-12-16",
+       "url": "https://access.redhat.com/errata/RHSA-2026:115013",
+       "items": [
+        "kernel: bpf: Free reuseport cBPF prog after RCU grace period (CVE-2026-52910)",
+        "kernel: ceph: bound copied dentry name length in NFS export get_name (CVE-2026-89652)",
+        "kernel: net: gso: limit recursive IP-in-IP segmentation (CVE-2026-98853)",
+        "kernel: kernel: assoc_array: type confusion via consecutive shortcut nodes in assoc_array_insert_into_terminal_node() (CVE-2026-99567)",
+        "kernel: kernel: arbitrary code execution via race condition in blk-mq queue initialization (CVE-2026-139120)",
+        "kernel: drm/amdgpu: Reject UVD message with invalid number of h265 refs (CVE-2026-80909)",
+        "kernel: ALSA: bcd2000: clear the URB pointers on disconnect (CVE-2026-80971)",
+        "kernel: HID: intel-thc-hid: intel-quickspi: bound GET_REPORT response to the caller buffer (CVE-2026-89619)",
+        "kernel: drm/nouveau/uvmm: fix premature region free on failed OP_UNMAP_SPARSE (CVE-2026-89801)",
+        "kernel: drm/nouveau: unsubscribe the channel-kill event before the fence context (CVE-2026-89803)",
+        "kernel: media: cec: disable delayed work before freeing an interrupted transmit (CVE-2026-89899)",
+        "kernel: nvmet-tcp: reject unsolicited H2CData PDUs (CVE-2026-89968)",
+        "kernel: HID: rmi: fix OOB access with undersized RMI reports (CVE-2026-90000)",
+        "kernel: HID: bpf: serialize device reference release in struct_ops destroy path (CVE-2026-90001)",
+        "kernel: nvmet: fix heap out-of-bounds read in nvmet_auth_negotiate() (CVE-2026-90230)"
+       ]
+      },
+      {
+       "id": "RHBA-2026:115012",
+       "synopsis": "OpenShift Container Platform 4.22.27 packages update",
+       "kind": "bugfix",
+       "severity": "None",
+       "date": "2026-12-16",
+       "url": "https://access.redhat.com/errata/RHBA-2026:115012"
+      },
+      {
+       "id": "RHBA-2026:115015",
+       "synopsis": "OpenShift Container Platform 4.22.27 bug fix update",
+       "kind": "bugfix",
+       "severity": "None",
+       "date": "2026-12-16",
+       "url": "https://access.redhat.com/errata/RHBA-2026:115015"
+      }
+     ]
+    },
     {
      "version": "4.22.26",
      "date": "2026-12-14",
@@ -2269,6 +2419,62 @@
     }
    ],
    "unversioned": [
+    {
+     "id": "RHBA-2026:117871",
+     "synopsis": "OpenShift Container Platform 4.22 openperouter-operator extras update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-17",
+     "url": "https://access.redhat.com/errata/RHBA-2026:117871"
+    },
+    {
+     "id": "RHBA-2026:117832",
+     "synopsis": "OpenShift Container Platform 4.22 openperouter-operator extras update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-17",
+     "url": "https://access.redhat.com/errata/RHBA-2026:117832"
+    },
+    {
+     "id": "RHBA-2026:117807",
+     "synopsis": "OpenShift Container Platform 4.22 ztp-site-generate container",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-17",
+     "url": "https://access.redhat.com/errata/RHBA-2026:117807"
+    },
+    {
+     "id": "RHBA-2026:116982",
+     "synopsis": "OpenShift Container Platform 4.22 openperouter-operator extras update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-16",
+     "url": "https://access.redhat.com/errata/RHBA-2026:116982"
+    },
+    {
+     "id": "RHBA-2026:116854",
+     "synopsis": "OpenShift Container Platform 4.22 openperouter-operator extras update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-16",
+     "url": "https://access.redhat.com/errata/RHBA-2026:116854"
+    },
+    {
+     "id": "RHBA-2026:116532",
+     "synopsis": "OpenShift Container Platform 4.22 openperouter-operator extras update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-16",
+     "url": "https://access.redhat.com/errata/RHBA-2026:116532"
+    },
+    {
+     "id": "RHBA-2026:116476",
+     "synopsis": "OpenShift Container Platform 4.22 dpdk-base extras update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-16",
+     "url": "https://access.redhat.com/errata/RHBA-2026:116476"
+    },
     {
      "id": "RHBA-2026:115064",
      "synopsis": "OpenShift Container Platform 4.22 openperouter-operator extras update",
@@ -3936,6 +4142,42 @@
    "minor": "4.21",
    "release_notes_url": "https://docs.redhat.com/en/documentation/openshift_container_platform/4.21/html/release_notes/",
    "zstreams": [
+    {
+     "version": "4.21.47",
+     "date": "2026-12-16",
+     "errata": [
+      {
+       "id": "RHSA-2026:115044",
+       "synopsis": "Important: OpenShift Container Platform 4.21.47 bug fix and security update",
+       "kind": "security",
+       "severity": "Important",
+       "date": "2026-12-16",
+       "url": "https://access.redhat.com/errata/RHSA-2026:115044",
+       "items": [
+        "kernel: bpf: Free reuseport cBPF prog after RCU grace period (CVE-2026-52910)",
+        "kernel: kernel: assoc_array: type confusion via consecutive shortcut nodes in assoc_array_insert_into_terminal_node() (CVE-2026-99567)",
+        "kernel: kernel: arbitrary code execution via race condition in blk-mq queue initialization (CVE-2026-139120)",
+        "kernel: futex: Prevent rcuwait use-after-free during requeue PI (CVE-2026-90003)"
+       ]
+      },
+      {
+       "id": "RHBA-2026:115043",
+       "synopsis": "OpenShift Container Platform 4.21.47 packages update",
+       "kind": "bugfix",
+       "severity": "None",
+       "date": "2026-12-16",
+       "url": "https://access.redhat.com/errata/RHBA-2026:115043"
+      },
+      {
+       "id": "RHBA-2026:115046",
+       "synopsis": "OpenShift Container Platform 4.21.47 bug fix update",
+       "kind": "bugfix",
+       "severity": "None",
+       "date": "2026-12-16",
+       "url": "https://access.redhat.com/errata/RHBA-2026:115046"
+      }
+     ]
+    },
     {
      "version": "4.21.46",
      "date": "2026-12-14",
@@ -8099,6 +8341,34 @@
    "minor": "4.20",
    "release_notes_url": "https://docs.redhat.com/en/documentation/openshift_container_platform/4.20/html/release_notes/",
    "zstreams": [
+    {
+     "version": "4.20.51",
+     "date": "2026-12-16",
+     "errata": [
+      {
+       "id": "RHSA-2026:115054",
+       "synopsis": "Important: OpenShift Container Platform 4.20.51 bug fix and security update",
+       "kind": "security",
+       "severity": "Important",
+       "date": "2026-12-16",
+       "url": "https://access.redhat.com/errata/RHSA-2026:115054",
+       "items": [
+        "kernel: bpf: Free reuseport cBPF prog after RCU grace period (CVE-2026-52910)",
+        "kernel: kernel: assoc_array: type confusion via consecutive shortcut nodes in assoc_array_insert_into_terminal_node() (CVE-2026-99567)",
+        "kernel: kernel: arbitrary code execution via race condition in blk-mq queue initialization (CVE-2026-139120)",
+        "kernel: futex: Prevent rcuwait use-after-free during requeue PI (CVE-2026-90003)"
+       ]
+      },
+      {
+       "id": "RHBA-2026:115055",
+       "synopsis": "OpenShift Container Platform 4.20.51 bug fix update",
+       "kind": "bugfix",
+       "severity": "None",
+       "date": "2026-12-16",
+       "url": "https://access.redhat.com/errata/RHBA-2026:115055"
+      }
+     ]
+    },
     {
      "version": "4.20.50",
      "date": "2026-12-14",
@@ -12336,6 +12606,34 @@
    "minor": "4.19",
    "release_notes_url": "https://docs.redhat.com/en/documentation/openshift_container_platform/4.19/html/release_notes/",
    "zstreams": [
+    {
+     "version": "4.19.60",
+     "date": "2026-12-16",
+     "errata": [
+      {
+       "id": "RHSA-2026:115060",
+       "synopsis": "Important: OpenShift Container Platform 4.19.60 bug fix and security update",
+       "kind": "security",
+       "severity": "Important",
+       "date": "2026-12-16",
+       "url": "https://access.redhat.com/errata/RHSA-2026:115060",
+       "items": [
+        "kernel: bpf: Free reuseport cBPF prog after RCU grace period (CVE-2026-52910)",
+        "kernel: kernel: assoc_array: type confusion via consecutive shortcut nodes in assoc_array_insert_into_terminal_node() (CVE-2026-99567)",
+        "kernel: kernel: arbitrary code execution via race condition in blk-mq queue initialization (CVE-2026-139120)",
+        "kernel: futex: Prevent rcuwait use-after-free during requeue PI (CVE-2026-90003)"
+       ]
+      },
+      {
+       "id": "RHBA-2026:115061",
+       "synopsis": "OpenShift Container Platform 4.19.60 bug fix update",
+       "kind": "bugfix",
+       "severity": "None",
+       "date": "2026-12-16",
+       "url": "https://access.redhat.com/errata/RHBA-2026:115061"
+      }
+     ]
+    },
     {
      "version": "4.19.59",
      "date": "2026-12-14",
@@ -19564,6 +19862,14 @@
     }
    ],
    "unversioned": [
+    {
+     "id": "RHSA-2026:117048",
+     "synopsis": "Logging for Red Hat OpenShift - 6.2.15",
+     "kind": "security",
+     "severity": "Important",
+     "date": "2026-12-16",
+     "url": "https://access.redhat.com/errata/RHSA-2026:117048"
+    },
     {
      "id": "RHBA-2026:115092",
      "synopsis": "OpenShift Container Platform 4.18 CNF IBU extras update",
@@ -29017,6 +29323,14 @@
     }
    ],
    "unversioned": [
+    {
+     "id": "RHEA-2026:116830",
+     "synopsis": "Advisory for publishing Helm 3.17.4.3 CVE fix release for OCP 4.16",
+     "kind": "enhancement",
+     "severity": "None",
+     "date": "2026-12-16",
+     "url": "https://access.redhat.com/errata/RHEA-2026:116830"
+    },
     {
      "id": "RHBA-2026:115091",
      "synopsis": "OpenShift Container Platform 4.16 CNF IBU extras update",
