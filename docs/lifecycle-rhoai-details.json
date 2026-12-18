@@ -1,8 +1,37 @@
 {
  "product": "rhoai",
  "title": "RHOAI Lifecycle",
- "generated": "2026-12-17T12:50:46Z",
+ "generated": "2026-12-18T12:28:38Z",
  "minors": [
+  {
+   "minor": "3.6",
+   "release_notes_url": "https://docs.redhat.com/en/documentation/red_hat_openshift_ai_self-managed/3.6/html/release_notes/",
+   "zstreams": [
+    {
+     "version": "3.6.0",
+     "date": "2026-10-22",
+     "errata": [
+      {
+       "id": "RHEA-2026:92387",
+       "synopsis": "Red Hat AI Hub 3.6.0 update",
+       "kind": "enhancement",
+       "severity": "None",
+       "date": "2026-10-29",
+       "url": "https://access.redhat.com/errata/RHEA-2026:92387"
+      },
+      {
+       "id": "RHEA-2026:88416",
+       "synopsis": "Red Hat AI Hub 3.6.0 update",
+       "kind": "enhancement",
+       "severity": "None",
+       "date": "2026-10-22",
+       "url": "https://access.redhat.com/errata/RHEA-2026:88416"
+      }
+     ]
+    }
+   ],
+   "unversioned": []
+  },
   {
    "minor": "3.5",
    "release_notes_url": "https://docs.redhat.com/en/documentation/red_hat_openshift_ai_self-managed/3.5/html/release_notes/",

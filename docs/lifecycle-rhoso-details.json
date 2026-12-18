@@ -1,7 +1,7 @@
 {
  "product": "rhoso",
  "title": "OpenStack on OpenShift",
- "generated": "2026-12-17T12:51:19Z",
+ "generated": "2026-12-18T12:29:09Z",
  "minors": [
   {
    "minor": "18.0",

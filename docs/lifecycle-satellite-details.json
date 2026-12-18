@@ -1,12 +1,32 @@
 {
  "product": "satellite",
  "title": "Red Hat Satellite",
- "generated": "2026-12-17T12:51:50Z",
+ "generated": "2026-12-18T12:29:41Z",
  "minors": [
   {
    "minor": "6.19",
    "release_notes_url": "https://docs.redhat.com/en/documentation/red_hat_satellite/6.19/html/release_notes/",
    "zstreams": [
+    {
+     "version": "6.19.7",
+     "date": "2026-12-17",
+     "errata": [
+      {
+       "id": "RHSA-2026:118348",
+       "synopsis": "Important: Satellite 6.19.7 Async Update",
+       "kind": "security",
+       "severity": "Important",
+       "date": "2026-12-17",
+       "url": "https://access.redhat.com/errata/RHSA-2026:118348",
+       "items": [
+        "python3.12-pulpcore: pulpcore: ORM filter injection in GroupUserViewSet allows authenticated sensitive-attribute disclosure via status-code oracle (CVE-2026-119380)",
+        "python3.12-djangorestframework: djangorestframework: Unauthorized access via improper token revocation in TokenProxy (CVE-2026-114137)",
+        "rubygem-puma: Puma: HTTP Request Smuggling via Underscore Header Name Confusion (CVE-2026-68006)",
+        "rubygem-katello: the container registry blob-existence check returned HTTP 406 when the client sent no Accept header, breaking container image pushes"
+       ]
+      }
+     ]
+    },
     {
      "version": "6.19.6",
      "date": "2026-11-13",
@@ -725,6 +745,20 @@
    ],
    "unversioned": [
     {
+     "id": "RHSA-2026:118189",
+     "synopsis": "Important: Satellite 6.18 security update",
+     "kind": "security",
+     "severity": "Important",
+     "date": "2026-12-17",
+     "url": "https://access.redhat.com/errata/RHSA-2026:118189",
+     "items": [
+      "python3.12-pulpcore: pulpcore: ORM filter injection in GroupUserViewSet allows authenticated sensitive-attribute disclosure via status-code oracle (CVE-2026-119380)",
+      "rubygem-foreman_ansible: Ansible inventory API ignores view_hosts permission filters, exposes hidden parameters (CVE-2026-92893)",
+      "python3.12-djangorestframework: djangorestframework: Unauthorized access via improper token revocation in TokenProxy (CVE-2026-114137)",
+      "rubygem-katello: the container registry blob-existence check returned HTTP 406 when the client sent no Accept header, breaking container image pushes"
+     ]
+    },
+    {
      "id": "RHSA-2026:112936",
      "synopsis": "Important: Satellite 6.18 security update",
      "kind": "security",
@@ -1328,6 +1362,20 @@
     }
    ],
    "unversioned": [
+    {
+     "id": "RHSA-2026:118188",
+     "synopsis": "Important: Satellite 6.17 security update",
+     "kind": "security",
+     "severity": "Important",
+     "date": "2026-12-17",
+     "url": "https://access.redhat.com/errata/RHSA-2026:118188",
+     "items": [
+      "python-pulpcore: pulpcore: ORM filter injection in GroupUserViewSet allows authenticated sensitive-attribute disclosure via status-code oracle (CVE-2026-119380)",
+      "rubygem-foreman_ansible: Ansible inventory API ignores view_hosts permission filters, exposes hidden parameters (CVE-2026-92893)",
+      "python-djangorestframework: djangorestframework: Unauthorized access via improper token revocation in TokenProxy (CVE-2026-114137)",
+      "rubygem-katello: the container registry blob-existence check returned HTTP 406 when the client sent no Accept header, breaking container image pushes"
+     ]
+    },
     {
      "id": "RHSA-2026:112933",
      "synopsis": "Important: Satellite 6.17 security update",
@@ -2075,6 +2123,20 @@
     }
    ],
    "unversioned": [
+    {
+     "id": "RHSA-2026:118191",
+     "synopsis": "Important: Satellite 6.16 EUS security update",
+     "kind": "security",
+     "severity": "Important",
+     "date": "2026-12-17",
+     "url": "https://access.redhat.com/errata/RHSA-2026:118191",
+     "items": [
+      "python-pulpcore: pulpcore: ORM filter injection in GroupUserViewSet allows authenticated sensitive-attribute disclosure via status-code oracle (CVE-2026-119380)",
+      "rubygem-foreman_ansible: Ansible inventory API ignores view_hosts permission filters, exposes hidden parameters (CVE-2026-92893)",
+      "python-djangorestframework: djangorestframework: Unauthorized access via improper token revocation in TokenProxy (CVE-2026-114137)",
+      "rubygem-katello: the container registry blob-existence check returned HTTP 406 when the client sent no Accept header, breaking container image pushes"
+     ]
+    },
     {
      "id": "RHSA-2026:112931",
      "synopsis": "Important: Satellite 6.16 EUS security update",

@@ -1,7 +1,7 @@
 {
  "product": "osp",
  "title": "OpenStack Platform",
- "generated": "2026-12-17T12:51:17Z",
+ "generated": "2026-12-18T12:29:07Z",
  "minors": [
   {
    "minor": "17.1",
@@ -2073,20 +2073,20 @@
        "url": "https://access.redhat.com/errata/RHBA-2023:5966"
       },
       {
-       "id": "RHBA-2023:1763",
-       "synopsis": "Red Hat OpenStack Platform 16.2.5 (Train) bug fix and enhancement advisory",
-       "kind": "bugfix",
-       "severity": "None",
-       "date": "2023-04-26",
-       "url": "https://access.redhat.com/errata/RHBA-2023:1763"
-      },
-      {
        "id": "RHBA-2023:1950",
        "synopsis": "Red Hat OpenStack Platform 16.2.5 (Train) director images",
        "kind": "bugfix",
        "severity": "None",
        "date": "2023-04-26",
        "url": "https://access.redhat.com/errata/RHBA-2023:1950"
+      },
+      {
+       "id": "RHBA-2023:1763",
+       "synopsis": "Red Hat OpenStack Platform 16.2.5 (Train) bug fix and enhancement advisory",
+       "kind": "bugfix",
+       "severity": "None",
+       "date": "2023-04-26",
+       "url": "https://access.redhat.com/errata/RHBA-2023:1763"
       }
      ]
     },
@@ -2111,20 +2111,20 @@
        "url": "https://access.redhat.com/errata/RHEA-2022:8843"
       },
       {
-       "id": "RHBA-2022:8794",
-       "synopsis": "Release of components for Red Hat OpenStack Platform 16.2.4",
-       "kind": "bugfix",
-       "severity": "None",
-       "date": "2022-12-07",
-       "url": "https://access.redhat.com/errata/RHBA-2022:8794"
-      },
-      {
        "id": "RHEA-2022:8842",
        "synopsis": "Red Hat OpenStack Platform 16.2.4 director images",
        "kind": "enhancement",
        "severity": "None",
        "date": "2022-12-07",
        "url": "https://access.redhat.com/errata/RHEA-2022:8842"
+      },
+      {
+       "id": "RHBA-2022:8794",
+       "synopsis": "Release of components for Red Hat OpenStack Platform 16.2.4",
+       "kind": "bugfix",
+       "severity": "None",
+       "date": "2022-12-07",
+       "url": "https://access.redhat.com/errata/RHBA-2022:8794"
       }
      ]
     },
@@ -3914,20 +3914,20 @@
        "url": "https://access.redhat.com/errata/RHEA-2022:8859"
       },
       {
-       "id": "RHEA-2022:8858",
-       "synopsis": "Red Hat OpenStack Platform 16.1.9 director images",
-       "kind": "enhancement",
-       "severity": "None",
-       "date": "2022-12-07",
-       "url": "https://access.redhat.com/errata/RHEA-2022:8858"
-      },
-      {
        "id": "RHBA-2022:8795",
        "synopsis": "Red Hat OpenStack Platform 16.1.9 bug fix and enhancement advisory",
        "kind": "bugfix",
        "severity": "None",
        "date": "2022-12-07",
        "url": "https://access.redhat.com/errata/RHBA-2022:8795"
+      },
+      {
+       "id": "RHEA-2022:8858",
+       "synopsis": "Red Hat OpenStack Platform 16.1.9 director images",
+       "kind": "enhancement",
+       "severity": "None",
+       "date": "2022-12-07",
+       "url": "https://access.redhat.com/errata/RHEA-2022:8858"
       }
      ]
     },
@@ -4716,17 +4716,6 @@
      ]
     },
     {
-     "id": "RHSA-2022:0990",
-     "synopsis": "Moderate: Red Hat OpenStack Platform 16.1 (openstack-neutron) security update",
-     "kind": "security",
-     "severity": "Moderate",
-     "date": "2022-03-24",
-     "url": "https://access.redhat.com/errata/RHSA-2022:0990",
-     "items": [
-      "Routes middleware memory leak for nonexistent controllers (CVE-2021-40797)"
-     ]
-    },
-    {
      "id": "RHSA-2022:0989",
      "synopsis": "Moderate: Red Hat OpenStack Platform 16.1 (golang-qpid-apache) security update",
      "kind": "security",
@@ -4735,6 +4724,17 @@
      "url": "https://access.redhat.com/errata/RHSA-2022:0989",
      "items": [
       "net: incorrect parsing of extraneous zero characters at the beginning of an IP address octet (CVE-2021-29923)"
+     ]
+    },
+    {
+     "id": "RHSA-2022:0990",
+     "synopsis": "Moderate: Red Hat OpenStack Platform 16.1 (openstack-neutron) security update",
+     "kind": "security",
+     "severity": "Moderate",
+     "date": "2022-03-24",
+     "url": "https://access.redhat.com/errata/RHSA-2022:0990",
+     "items": [
+      "Routes middleware memory leak for nonexistent controllers (CVE-2021-40797)"
      ]
     },
     {
@@ -7686,18 +7686,6 @@
      ]
     },
     {
-     "id": "RHBA-2019:0928",
-     "synopsis": "python-django-horizon bug fix advisory",
-     "kind": "bugfix",
-     "severity": "None",
-     "date": "2019-04-30",
-     "url": "https://access.redhat.com/errata/RHBA-2019:0928",
-     "items": [
-      "OpenStack Dashboard",
-      "Previously, the Launch Instance form did not allow users to create security key pairs with names that contain an underscore character."
-     ]
-    },
-    {
      "id": "RHBA-2019:0929",
      "synopsis": "openstack-cinder bug fix advisory",
      "kind": "bugfix",
@@ -7709,6 +7697,18 @@
       "Previously, when `destroy_empty_storage_group` was enabled and a storage group was destroyed after it was emptied, the VNX driver or storops cache was not updated and the driver did not recreate the storage group upon subsequent attachment. The\u2026",
       "Previously, when authenticating, a string match was performed on the `response-type` string. Performance with this mechanism was not consistent.",
       "The following issues with multi-attach have been fixed:"
+     ]
+    },
+    {
+     "id": "RHBA-2019:0928",
+     "synopsis": "python-django-horizon bug fix advisory",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2019-04-30",
+     "url": "https://access.redhat.com/errata/RHBA-2019:0928",
+     "items": [
+      "OpenStack Dashboard",
+      "Previously, the Launch Instance form did not allow users to create security key pairs with names that contain an underscore character."
      ]
     },
     {
