@@ -1,7 +1,7 @@
 {
  "product": "ceph",
  "title": "Ceph Lifecycle",
- "generated": "2026-12-18T12:28:51Z",
+ "generated": "2026-12-19T11:52:31Z",
  "minors": [
   {
    "minor": "9",
