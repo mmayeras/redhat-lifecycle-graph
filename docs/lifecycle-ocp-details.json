@@ -1,7 +1,7 @@
 {
  "product": "ocp",
  "title": "OCP Lifecycle",
- "generated": "2026-12-21T14:48:05Z",
+ "generated": "2026-12-22T13:48:29Z",
  "minors": [
   {
    "minor": "5.0",
@@ -298,6 +298,22 @@
     }
    ],
    "unversioned": [
+    {
+     "id": "RHBA-2026:121290",
+     "synopsis": "Red Hat Web Terminal Operator 1.18.1 release.",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-22",
+     "url": "https://access.redhat.com/errata/RHBA-2026:121290"
+    },
+    {
+     "id": "RHSA-2026:120864",
+     "synopsis": "OpenShift Container Platform 5.0 CNF vRAN extras topology aware lifecycle manager update",
+     "kind": "security",
+     "severity": "Important",
+     "date": "2026-12-21",
+     "url": "https://access.redhat.com/errata/RHSA-2026:120864"
+    },
     {
      "id": "RHBA-2026:120357",
      "synopsis": "OpenShift Container Platform 5.0 NUMA resources operator extras update",
@@ -2483,6 +2499,30 @@
     }
    ],
    "unversioned": [
+    {
+     "id": "RHBA-2026:121300",
+     "synopsis": "OpenShift Container Platform 4.22 dpdk-base extras update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-22",
+     "url": "https://access.redhat.com/errata/RHBA-2026:121300"
+    },
+    {
+     "id": "RHSA-2026:120874",
+     "synopsis": "Red Hat Web Terminal Operator 1.17.3 release.",
+     "kind": "security",
+     "severity": "Important",
+     "date": "2026-12-21",
+     "url": "https://access.redhat.com/errata/RHSA-2026:120874"
+    },
+    {
+     "id": "RHSA-2026:120684",
+     "synopsis": "OpenShift Container Platform 4.22 CNF vRAN extras topology aware lifecycle manager update",
+     "kind": "security",
+     "severity": "Important",
+     "date": "2026-12-21",
+     "url": "https://access.redhat.com/errata/RHSA-2026:120684"
+    },
     {
      "id": "RHBA-2026:119764",
      "synopsis": "OpenShift Container Platform 4.22 latency tests extras update",
@@ -6446,6 +6486,22 @@
     }
    ],
    "unversioned": [
+    {
+     "id": "RHSA-2026:120873",
+     "synopsis": "Red Hat Web Terminal Operator 1.16.4 release.",
+     "kind": "security",
+     "severity": "Important",
+     "date": "2026-12-21",
+     "url": "https://access.redhat.com/errata/RHSA-2026:120873"
+    },
+    {
+     "id": "RHSA-2026:120608",
+     "synopsis": "OpenShift Container Platform 4.21 CNF vRAN extras topology aware lifecycle manager update",
+     "kind": "security",
+     "severity": "Important",
+     "date": "2026-12-21",
+     "url": "https://access.redhat.com/errata/RHSA-2026:120608"
+    },
     {
      "id": "RHBA-2026:119906",
      "synopsis": "OpenShift Container Platform 4.21 dpdk-base extras update",
@@ -10822,6 +10878,22 @@
     }
    ],
    "unversioned": [
+    {
+     "id": "RHBA-2026:121295",
+     "synopsis": "OpenShift Container Platform 4.20 dpdk-base extras update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-22",
+     "url": "https://access.redhat.com/errata/RHBA-2026:121295"
+    },
+    {
+     "id": "RHSA-2026:120876",
+     "synopsis": "Red Hat Web Terminal Operator 1.15.4 release.",
+     "kind": "security",
+     "severity": "Important",
+     "date": "2026-12-21",
+     "url": "https://access.redhat.com/errata/RHSA-2026:120876"
+    },
     {
      "id": "RHSA-2026:120180",
      "synopsis": "OpenShift Container Platform 4.20 CNF vRAN extras topology aware lifecycle manager update",
@@ -15608,6 +15680,22 @@
    ],
    "unversioned": [
     {
+     "id": "RHSA-2026:120875",
+     "synopsis": "Red Hat Web Terminal Operator 1.14.3 release.",
+     "kind": "security",
+     "severity": "Important",
+     "date": "2026-12-21",
+     "url": "https://access.redhat.com/errata/RHSA-2026:120875"
+    },
+    {
+     "id": "RHSA-2026:120553",
+     "synopsis": "OpenShift Container Platform 4.19 CNF vRAN extras topology aware lifecycle manager update",
+     "kind": "security",
+     "severity": "Important",
+     "date": "2026-12-21",
+     "url": "https://access.redhat.com/errata/RHSA-2026:120553"
+    },
+    {
      "id": "RHBA-2026:118214",
      "synopsis": "Red Hat OpenShift Container Platform 4.19 notice end of Maintenance support",
      "kind": "bugfix",
@@ -20116,6 +20204,22 @@
     }
    ],
    "unversioned": [
+    {
+     "id": "RHSA-2026:120877",
+     "synopsis": "Red Hat Web Terminal Operator 1.13.3 release.",
+     "kind": "security",
+     "severity": "Important",
+     "date": "2026-12-21",
+     "url": "https://access.redhat.com/errata/RHSA-2026:120877"
+    },
+    {
+     "id": "RHBA-2026:120597",
+     "synopsis": "OpenShift Container Platform 4.18 latency tests extras update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-21",
+     "url": "https://access.redhat.com/errata/RHBA-2026:120597"
+    },
     {
      "id": "RHSA-2026:120175",
      "synopsis": "OpenShift Container Platform 4.18 CNF vRAN extras topology aware lifecycle manager update",
@@ -29746,6 +29850,22 @@
     }
    ],
    "unversioned": [
+    {
+     "id": "RHSA-2026:121291",
+     "synopsis": "Red Hat Web Terminal Operator 1.11.4 release.",
+     "kind": "security",
+     "severity": "Important",
+     "date": "2026-12-22",
+     "url": "https://access.redhat.com/errata/RHSA-2026:121291"
+    },
+    {
+     "id": "RHBA-2026:120602",
+     "synopsis": "OpenShift Container Platform 4.16 latency tests extras update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-21",
+     "url": "https://access.redhat.com/errata/RHBA-2026:120602"
+    },
     {
      "id": "RHSA-2026:119742",
      "synopsis": "OpenShift Container Platform 4.16 CNF vRAN extras topology aware lifecycle manager update",
@@ -43321,6 +43441,14 @@
        "url": "https://access.redhat.com/errata/RHBA-2024:0661"
       },
       {
+       "id": "RHBA-2024:0662",
+       "synopsis": "OpenShift Container Platform 4.13.32 packages and security update",
+       "kind": "bugfix",
+       "severity": "None",
+       "date": "2024-02-07",
+       "url": "https://access.redhat.com/errata/RHBA-2024:0662"
+      },
+      {
        "id": "RHSA-2024:0662",
        "synopsis": "Moderate: OpenShift Container Platform 4.13.32 packages and security update",
        "kind": "security",
@@ -43330,14 +43458,6 @@
        "items": [
         "runc: file descriptor leak \"Leaky Vessels\" (CVE-2024-21626)"
        ]
-      },
-      {
-       "id": "RHBA-2024:0662",
-       "synopsis": "OpenShift Container Platform 4.13.32 packages and security update",
-       "kind": "bugfix",
-       "severity": "None",
-       "date": "2024-02-07",
-       "url": "https://access.redhat.com/errata/RHBA-2024:0662"
       },
       {
        "id": "RHSA-2024:0660",
@@ -50206,6 +50326,22 @@
     }
    ],
    "unversioned": [
+    {
+     "id": "RHBA-2026:121301",
+     "synopsis": "OpenShift Container Platform 4.12 dpdk-base extras update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-22",
+     "url": "https://access.redhat.com/errata/RHBA-2026:121301"
+    },
+    {
+     "id": "RHBA-2026:120603",
+     "synopsis": "OpenShift Container Platform 4.12 latency tests extras update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-21",
+     "url": "https://access.redhat.com/errata/RHBA-2026:120603"
+    },
     {
      "id": "RHBA-2026:119903",
      "synopsis": "OpenShift Container Platform 4.12 dpdk-base extras update",
@@ -63133,20 +63269,20 @@
        "url": "https://access.redhat.com/errata/RHBA-2022:5034"
       },
       {
-       "id": "RHBA-2022:5033",
-       "synopsis": "OpenShift Container Platform 4.8.44 extras update",
-       "kind": "bugfix",
-       "severity": "None",
-       "date": "2022-06-22",
-       "url": "https://access.redhat.com/errata/RHBA-2022:5033"
-      },
-      {
        "id": "RHBA-2022:5032",
        "synopsis": "OpenShift Container Platform 4.8.44 bug fix update",
        "kind": "bugfix",
        "severity": "None",
        "date": "2022-06-22",
        "url": "https://access.redhat.com/errata/RHBA-2022:5032"
+      },
+      {
+       "id": "RHBA-2022:5033",
+       "synopsis": "OpenShift Container Platform 4.8.44 extras update",
+       "kind": "bugfix",
+       "severity": "None",
+       "date": "2022-06-22",
+       "url": "https://access.redhat.com/errata/RHBA-2022:5033"
       },
       {
        "id": "RHBA-2022:5031",

@@ -1,13 +1,24 @@
 {
  "product": "aap",
  "title": "AAP Lifecycle",
- "generated": "2026-12-21T14:51:50Z",
+ "generated": "2026-12-22T13:52:25Z",
  "minors": [
   {
    "minor": "2.7",
    "release_notes_url": "https://docs.redhat.com/en/documentation/red_hat_ansible_automation_platform/2.7/html/release_notes/",
    "zstreams": [],
    "unversioned": [
+    {
+     "id": "RHBA-2026:120962",
+     "synopsis": "Red Hat Ansible Automation Platform 2.7 Setup Bundle Release Update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-21",
+     "url": "https://access.redhat.com/errata/RHBA-2026:120962",
+     "items": [
+      "Containers: RHSA-2026:118860"
+     ]
+    },
     {
      "id": "RHSA-2026:118860",
      "synopsis": "Red Hat Ansible Automation Platform 2.7 Container Release Update",
@@ -642,6 +653,18 @@
    "release_notes_url": "https://docs.redhat.com/en/documentation/red_hat_ansible_automation_platform/2.6/html/release_notes/",
    "zstreams": [],
    "unversioned": [
+    {
+     "id": "RHBA-2026:120963",
+     "synopsis": "Red Hat Ansible Automation Platform 2.6 Setup Bundle Release Update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-21",
+     "url": "https://access.redhat.com/errata/RHBA-2026:120963",
+     "items": [
+      "RPMs: RHSA-2026:118913",
+      "Containers: RHSA-2026:118847"
+     ]
+    },
     {
      "id": "RHSA-2026:118913",
      "synopsis": "Important: Red Hat Ansible Automation Platform 2.6 Product Security and Bug Fix Update",
@@ -1984,20 +2007,20 @@
      "url": "https://access.redhat.com/errata/RHBA-2026:118731"
     },
     {
-     "id": "RHBA-2026:118706",
-     "synopsis": "Red Hat Ansible Automation Platform 2.5 Container Release Update",
-     "kind": "bugfix",
-     "severity": "None",
-     "date": "2026-12-18",
-     "url": "https://access.redhat.com/errata/RHBA-2026:118706"
-    },
-    {
      "id": "RHSA-2026:118706",
      "synopsis": "Red Hat Ansible Automation Platform 2.5 Container Release Update",
      "kind": "security",
      "severity": "Important",
      "date": "2026-12-18",
      "url": "https://access.redhat.com/errata/RHSA-2026:118706"
+    },
+    {
+     "id": "RHBA-2026:118706",
+     "synopsis": "Red Hat Ansible Automation Platform 2.5 Container Release Update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-18",
+     "url": "https://access.redhat.com/errata/RHBA-2026:118706"
     },
     {
      "id": "RHBA-2026:117519",

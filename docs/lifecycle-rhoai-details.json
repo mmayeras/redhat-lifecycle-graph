@@ -1,7 +1,7 @@
 {
  "product": "rhoai",
  "title": "RHOAI Lifecycle",
- "generated": "2026-12-21T14:52:56Z",
+ "generated": "2026-12-22T13:53:36Z",
  "minors": [
   {
    "minor": "3.6",
@@ -36,6 +36,20 @@
    "minor": "3.5",
    "release_notes_url": "https://docs.redhat.com/en/documentation/red_hat_openshift_ai_self-managed/3.5/html/release_notes/",
    "zstreams": [
+    {
+     "version": "3.5.7",
+     "date": "2026-12-22",
+     "errata": [
+      {
+       "id": "RHSA-2026:121497",
+       "synopsis": "RHOAI 3.5.7 - Red Hat OpenShift AI",
+       "kind": "security",
+       "severity": "Important",
+       "date": "2026-12-22",
+       "url": "https://access.redhat.com/errata/RHSA-2026:121497"
+      }
+     ]
+    },
     {
      "version": "3.5.6",
      "date": "2026-12-11",
@@ -246,20 +260,20 @@
      "date": "2026-06-22",
      "errata": [
       {
-       "id": "RHBA-2026:27784",
-       "synopsis": "RHOAI 3.4.1 - Red Hat OpenShift AI",
-       "kind": "bugfix",
-       "severity": "None",
-       "date": "2026-06-22",
-       "url": "https://access.redhat.com/errata/RHBA-2026:27784"
-      },
-      {
        "id": "RHSA-2026:27784",
        "synopsis": "RHOAI 3.4.1 - Red Hat OpenShift AI",
        "kind": "security",
        "severity": "Important",
        "date": "2026-06-22",
        "url": "https://access.redhat.com/errata/RHSA-2026:27784"
+      },
+      {
+       "id": "RHBA-2026:27784",
+       "synopsis": "RHOAI 3.4.1 - Red Hat OpenShift AI",
+       "kind": "bugfix",
+       "severity": "None",
+       "date": "2026-06-22",
+       "url": "https://access.redhat.com/errata/RHBA-2026:27784"
       }
      ]
     },
@@ -519,56 +533,23 @@
    ]
   },
   {
-   "minor": "3.0",
-   "release_notes_url": "https://docs.redhat.com/en/documentation/red_hat_openshift_ai_self-managed/3.0/html/release_notes/",
-   "zstreams": [],
-   "unversioned": [],
-   "features": [
-    {
-     "area": "Overview of OpenShift AI",
-     "items": [
-      {
-       "t": "Overview of OpenShift AI",
-       "d": "Red Hat OpenShift AI is a platform for data scientists and developers of artificial intelligence and machine learning (AI/ML) applications. OpenShift AI provides an environment to develop, train, serve, test, and monitor AI/ML models and applications on-premise or in the cloud. For data scientists, OpenShift AI includes Jupyter and a collection of\u2026"
-      }
-     ]
-    },
-    {
-     "area": "New features and enhancements",
-     "items": [
-      {
-       "t": "New features PyTorch v2.8.0 KFTO training images now generally available You can now use\u2026",
-       "d": "The following new images are available: ROCm-compatible KFTO training image: quay.io/modh/training:py312-rocm63-torch280 Compatible with AMD accelerators supported by ROCm"
-      },
-      {
-       "t": "CUDA-compatible KFTO training image",
-       "d": "quay.io/modh/training:py312-cuda128-torch280 Compatible with NVIDIA GPUs supported by CUDA"
-      },
-      {
-       "t": "Hardware profiles A new Hardware Profiles feature replaces the previous Accelerator\u2026",
-       "d": "Hardware profiles provide a more flexible and consistent way to define compute configurations for AI workloads, simplifying resource management across different hardware types. Important The Accelerator Profiles and legacy Container Size selector are now deprecated and will be removed in a future release. Connections API now generally available The\u2026"
-      },
-      {
-       "t": "Enhancements Hybrid search support for remote vector databases in Llama Stack You can now\u2026",
-       "d": "This enhancement allows enterprises to use their existing managed vector database infrastructure while maintaining high retrieval performance and flexibility across different database types. IBM Spyre support for IBM Z with Caikit-TGIS adapter You can now serve models with IBM Spyre AI accelerators on IBM Z (s390x architecture) by using the vLLM\u2026"
-      }
-     ]
-    },
-    {
-     "area": "Technology Preview features",
-     "items": [
-      {
-       "t": "Support for Kubernetes Event-driven Autoscaling (KEDA) OpenShift AI now supports\u2026",
-       "d": "This Technology Preview feature enables metrics-based autoscaling for inference services, allowing for more efficient management of accelerator resources, reduced operational costs, and improved performance for your inference services. To set up autoscaling for your inference service in KServe RawDeployment mode, you need to install and configure\u2026"
-      }
-     ]
-    }
-   ]
-  },
-  {
    "minor": "2.25",
    "release_notes_url": "https://docs.redhat.com/en/documentation/red_hat_openshift_ai_self-managed/2.25/html/release_notes/",
    "zstreams": [
+    {
+     "version": "2.25.15",
+     "date": "2026-12-22",
+     "errata": [
+      {
+       "id": "RHSA-2026:121471",
+       "synopsis": "RHOAI 2.25.15 - Red Hat OpenShift AI",
+       "kind": "security",
+       "severity": "Important",
+       "date": "2026-12-22",
+       "url": "https://access.redhat.com/errata/RHSA-2026:121471"
+      }
+     ]
+    },
     {
      "version": "2.25.14",
      "date": "2026-12-10",
@@ -930,48 +911,7 @@
      ]
     }
    ],
-   "unversioned": [],
-   "features": [
-    {
-     "area": "Overview of OpenShift AI",
-     "items": [
-      {
-       "t": "Overview of OpenShift AI",
-       "d": "Red Hat OpenShift AI is a platform for data scientists and developers of artificial intelligence and machine learning (AI/ML) applications. OpenShift AI provides an environment to develop, train, serve, test, and monitor AI/ML models and applications on-premise or in the cloud. For data scientists, OpenShift AI includes Jupyter and a collection of\u2026"
-      }
-     ]
-    },
-    {
-     "area": "New features and enhancements",
-     "items": [
-      {
-       "t": "New features Model-serving runtimes display version information With this update, you can\u2026",
-       "d": "The runtime version is displayed in the following locations in the dashboard: On the Serving runtimes page. In Settings, under Serving runtimes. On the Models and model servers page, in the Serving runtimes column. Note Custom runtimes do not display a version automatically. To display the runtime version for a custom runtime, add\u2026"
-      },
-      {
-       "t": "Enhancements Updated vLLM component versions OpenShift AI supports the following vLLM\u2026",
-       "d": "vLLM CUDA v0.9.0.1 (designed for FIPS) vLLM ROCm v0.8.4.3 (designed for FIPS) vLLM Power v0.9.1 vLLM Z v0.9.1 (designed for FIPS) vLLM Gaudi v0.7.2.post1 For more information, see vllm in GitHub. Support added for LLM-as-a-Judge metrics You can now use LLM-as-a-Judge metrics with LM-Eval in TrustyAI. Large language models (LLMs) can be used as\u2026"
-      },
-      {
-       "t": "ROCm-compatible Ray cluster image The ROCm-compatible Ray cluster image\u2026",
-       "d": "This image is compatible with AMD accelerators that are supported by ROCm"
-      },
-      {
-       "t": "Note These images are AMD64 images, which might not work on other architectures",
-       "d": "For more information about the latest available training images in Red Hat OpenShift AI, see Red Hat OpenShift AI Supported Configurations. Improved reliability for the OpenShift AI Operator The OpenShift AI Operator now runs with three replicas instead of a single instance, which improves resilience and reliability for production workloads. This\u2026"
-      }
-     ]
-    },
-    {
-     "area": "Technology Preview features",
-     "items": [
-      {
-       "t": "Technology Preview features",
-       "d": "Technology Preview features are not supported with Red Hat production service level agreements (SLAs) and might not be functionally complete. Red Hat does not recommend using them in production. These features provide early access to upcoming product features, enabling customers to test functionality and provide feedback during the development\u2026"
-      }
-     ]
-    }
-   ]
+   "unversioned": []
   },
   {
    "minor": "2.21",

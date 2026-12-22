@@ -4,4 +4,4 @@
 |---|---|---|---|---|---|
 | 18.0 | 2024-08-26 | 2027-08-26 | 2028-08-26 | 2029-08-26 | Full Support |
 
-Generated 2026-12-21. Source: <https://access.redhat.com/support/policy/updates/openstack/platform>
+Generated 2026-12-22. Source: <https://access.redhat.com/support/policy/updates/openstack/platform>
