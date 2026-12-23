@@ -1,7 +1,7 @@
 {
  "product": "ocp",
  "title": "OCP Lifecycle",
- "generated": "2026-12-22T13:48:29Z",
+ "generated": "2026-12-23T13:30:12Z",
  "minors": [
   {
    "minor": "5.0",
@@ -2499,6 +2499,46 @@
     }
    ],
    "unversioned": [
+    {
+     "id": "RHBA-2026:122167",
+     "synopsis": "OpenShift Container Platform 4.22 NUMA resources must-gather extras update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-23",
+     "url": "https://access.redhat.com/errata/RHBA-2026:122167"
+    },
+    {
+     "id": "RHBA-2026:122166",
+     "synopsis": "OpenShift Container Platform 4.22 NUMA resources operator extras update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-23",
+     "url": "https://access.redhat.com/errata/RHBA-2026:122166"
+    },
+    {
+     "id": "RHBA-2026:122165",
+     "synopsis": "OpenShift Container Platform 4.22 Node Resource Topology aware Scheduler extras update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-23",
+     "url": "https://access.redhat.com/errata/RHBA-2026:122165"
+    },
+    {
+     "id": "RHBA-2026:122060",
+     "synopsis": "OpenShift Container Platform 4.22 dpdk-base extras update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-23",
+     "url": "https://access.redhat.com/errata/RHBA-2026:122060"
+    },
+    {
+     "id": "RHBA-2026:122049",
+     "synopsis": "OpenShift Container Platform 4.22 dpdk-base extras update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-23",
+     "url": "https://access.redhat.com/errata/RHBA-2026:122049"
+    },
     {
      "id": "RHBA-2026:121300",
      "synopsis": "OpenShift Container Platform 4.22 dpdk-base extras update",
@@ -50327,6 +50367,14 @@
    ],
    "unversioned": [
     {
+     "id": "RHBA-2026:122048",
+     "synopsis": "OpenShift Container Platform 4.12 dpdk-base extras update",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2026-12-23",
+     "url": "https://access.redhat.com/errata/RHBA-2026:122048"
+    },
+    {
      "id": "RHBA-2026:121301",
      "synopsis": "OpenShift Container Platform 4.12 dpdk-base extras update",
      "kind": "bugfix",
@@ -66911,20 +66959,20 @@
        "url": "https://access.redhat.com/errata/RHBA-2021:4887"
       },
       {
-       "id": "RHBA-2021:4886",
-       "synopsis": "OpenShift Container Platform 4.7.39 extras update",
-       "kind": "bugfix",
-       "severity": "None",
-       "date": "2021-12-08",
-       "url": "https://access.redhat.com/errata/RHBA-2021:4886"
-      },
-      {
        "id": "RHBA-2021:4885",
        "synopsis": "OpenShift Container Platform 4.7.39 bug fix update",
        "kind": "bugfix",
        "severity": "None",
        "date": "2021-12-08",
        "url": "https://access.redhat.com/errata/RHBA-2021:4885"
+      },
+      {
+       "id": "RHBA-2021:4886",
+       "synopsis": "OpenShift Container Platform 4.7.39 extras update",
+       "kind": "bugfix",
+       "severity": "None",
+       "date": "2021-12-08",
+       "url": "https://access.redhat.com/errata/RHBA-2021:4886"
       },
       {
        "id": "RHBA-2021:4884",
@@ -72689,20 +72737,20 @@
      "url": "https://access.redhat.com/errata/RHEA-2021:0962"
     },
     {
-     "id": "RHEA-2021:0684",
-     "synopsis": "EAP XP 2.0.0.GA (based on EAP 7.3.5) OpenShift Image (2.0.0 Respin)",
-     "kind": "enhancement",
-     "severity": "None",
-     "date": "2021-03-01",
-     "url": "https://access.redhat.com/errata/RHEA-2021:0684"
-    },
-    {
      "id": "RHBA-2021:0683",
      "synopsis": "EAP XP 2.0.0.GA (based on EAP 7.3.5) OpenShift Image (2.0.0 Respin)",
      "kind": "bugfix",
      "severity": "None",
      "date": "2021-03-01",
      "url": "https://access.redhat.com/errata/RHBA-2021:0683"
+    },
+    {
+     "id": "RHEA-2021:0684",
+     "synopsis": "EAP XP 2.0.0.GA (based on EAP 7.3.5) OpenShift Image (2.0.0 Respin)",
+     "kind": "enhancement",
+     "severity": "None",
+     "date": "2021-03-01",
+     "url": "https://access.redhat.com/errata/RHEA-2021:0684"
     },
     {
      "id": "RHEA-2021:0598",
