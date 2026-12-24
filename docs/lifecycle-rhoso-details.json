@@ -1,7 +1,7 @@
 {
  "product": "rhoso",
  "title": "OpenStack on OpenShift",
- "generated": "2026-12-23T13:35:52Z",
+ "generated": "2026-12-24T13:42:56Z",
  "minors": [
   {
    "minor": "18.0",
@@ -11,6 +11,17 @@
      "version": "18.0.24",
      "date": "2026-11-24",
      "errata": [
+      {
+       "id": "RHSA-2026:122190",
+       "synopsis": "RHOSO 18.0.24 Security Update",
+       "kind": "security",
+       "severity": "Important",
+       "date": "2026-12-23",
+       "url": "https://access.redhat.com/errata/RHSA-2026:122190",
+       "items": [
+        "openstack-operator: potential privilege escalation due to OLMv0 RBAC role aggregation (CVE-2026-156546)"
+       ]
+      },
       {
        "id": "RHBA-2026:112827",
        "synopsis": "Red Hat OpenStack Services on OpenShift 18.0.24 bug fix advisory",

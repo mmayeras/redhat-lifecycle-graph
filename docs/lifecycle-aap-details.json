@@ -1,7 +1,7 @@
 {
  "product": "aap",
  "title": "AAP Lifecycle",
- "generated": "2026-12-23T13:34:12Z",
+ "generated": "2026-12-24T13:41:22Z",
  "minors": [
   {
    "minor": "2.7",
@@ -1951,45 +1951,6 @@
      "severity": "None",
      "date": "2025-10-01",
      "url": "https://access.redhat.com/errata/RHBA-2025:17160"
-    }
-   ],
-   "features": [
-    {
-     "area": "General",
-     "items": [
-      {
-       "t": "General availability of Ansible Lightspeed intelligent assistant",
-       "d": "The Ansible Lightspeed intelligent assistant is now generally available on Ansible Automation Platform 2.6 on OpenShift Container Platform. It is an intuitive chat interface embedded within the Ansible Automation Platform, utilizing generative artificial intelligence (AI) to answer questions about the Ansible Automation Platform."
-      },
-      {
-       "t": "General availability of Ansible self-service automation portal 2.1.1",
-       "d": "Ansible self-service automation portal is now generally available as part of the Ansible Automation Platform subscription. The new self-service automation portal empowers platform admins to provide a streamlined \u201cpoint-and-click\u201d Ansible automation experience to a broader set of users within the organization. Users who are not Ansible experts now have a dedicated self-service portal from which\u2026"
-      },
-      {
-       "t": "General availability of Ansible automation dashboard",
-       "d": "Automation dashboard is now generally available as part of the Ansible Automation Platform subscription. Automation dashboard is a utility you can connect to one or more Ansible Automation Platform deployments to visualize automation usage data, determine time savings, track ROI, and drive increased visibility into automation strategy, resource allocation, and prioritization of automation\u2026"
-      },
-      {
-       "t": "Configuration as Code",
-       "d": "The ansible.platform collection now provides unified, platform-wide Role-Based Access Control (RBAC) management across Ansible Automation Platform components. New or enhanced modules include Organization, Team, User, Role definitions, Role Assignments (team/user). Additionally:"
-      },
-      {
-       "t": "Service accounts",
-       "d": "Service accounts, created in console.redhat.com, can now be used to manage subscriptions in Ansible Automation Platform. Manifest files and basic authentication may still be used for this purpose as well. Service accounts are now required in order to send data to automation analytics."
-      },
-      {
-       "t": "Event-Driven Ansible (Automation decisions)",
-       "d": "Event-Driven Ansible includes several key enhancements in the Ansible Automation Platform 2.6 release that improve performance, simplify operations, and expand the platform's capabilities across security, networking, and event processing."
-      },
-      {
-       "t": "Overview of upgrade improvements",
-       "d": "Changes in 2.6 improve the overall upgrade experience, as detailed in the following sections:"
-      },
-      {
-       "t": "Platform UI",
-       "d": "Ansible Automation Platform 2.6 was delivered with the goal to simplify the UI, improve the relationship between user interface elements, and maintain the association between users, organizations, teams, and roles."
-      }
-     ]
     }
    ]
   },
