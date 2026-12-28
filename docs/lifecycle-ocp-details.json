@@ -1,7 +1,7 @@
 {
  "product": "ocp",
  "title": "OCP Lifecycle",
- "generated": "2026-12-27T12:57:43Z",
+ "generated": "2026-12-28T16:05:11Z",
  "minors": [
   {
    "minor": "5.0",
@@ -66991,20 +66991,20 @@
        "url": "https://access.redhat.com/errata/RHBA-2021:4887"
       },
       {
-       "id": "RHBA-2021:4886",
-       "synopsis": "OpenShift Container Platform 4.7.39 extras update",
-       "kind": "bugfix",
-       "severity": "None",
-       "date": "2021-12-08",
-       "url": "https://access.redhat.com/errata/RHBA-2021:4886"
-      },
-      {
        "id": "RHBA-2021:4885",
        "synopsis": "OpenShift Container Platform 4.7.39 bug fix update",
        "kind": "bugfix",
        "severity": "None",
        "date": "2021-12-08",
        "url": "https://access.redhat.com/errata/RHBA-2021:4885"
+      },
+      {
+       "id": "RHBA-2021:4886",
+       "synopsis": "OpenShift Container Platform 4.7.39 extras update",
+       "kind": "bugfix",
+       "severity": "None",
+       "date": "2021-12-08",
+       "url": "https://access.redhat.com/errata/RHBA-2021:4886"
       },
       {
        "id": "RHBA-2021:4884",
@@ -72769,20 +72769,20 @@
      "url": "https://access.redhat.com/errata/RHEA-2021:0962"
     },
     {
-     "id": "RHBA-2021:0683",
-     "synopsis": "EAP XP 2.0.0.GA (based on EAP 7.3.5) OpenShift Image (2.0.0 Respin)",
-     "kind": "bugfix",
-     "severity": "None",
-     "date": "2021-03-01",
-     "url": "https://access.redhat.com/errata/RHBA-2021:0683"
-    },
-    {
      "id": "RHEA-2021:0684",
      "synopsis": "EAP XP 2.0.0.GA (based on EAP 7.3.5) OpenShift Image (2.0.0 Respin)",
      "kind": "enhancement",
      "severity": "None",
      "date": "2021-03-01",
      "url": "https://access.redhat.com/errata/RHEA-2021:0684"
+    },
+    {
+     "id": "RHBA-2021:0683",
+     "synopsis": "EAP XP 2.0.0.GA (based on EAP 7.3.5) OpenShift Image (2.0.0 Respin)",
+     "kind": "bugfix",
+     "severity": "None",
+     "date": "2021-03-01",
+     "url": "https://access.redhat.com/errata/RHBA-2021:0683"
     },
     {
      "id": "RHEA-2021:0598",
