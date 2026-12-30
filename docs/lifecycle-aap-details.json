@@ -1,7 +1,7 @@
 {
  "product": "aap",
  "title": "AAP Lifecycle",
- "generated": "2026-12-29T14:53:59Z",
+ "generated": "2026-12-30T14:01:56Z",
  "minors": [
   {
    "minor": "2.7",
@@ -2007,20 +2007,20 @@
      "url": "https://access.redhat.com/errata/RHBA-2026:118731"
     },
     {
-     "id": "RHSA-2026:118706",
-     "synopsis": "Red Hat Ansible Automation Platform 2.5 Container Release Update",
-     "kind": "security",
-     "severity": "Important",
-     "date": "2026-12-18",
-     "url": "https://access.redhat.com/errata/RHSA-2026:118706"
-    },
-    {
      "id": "RHBA-2026:118706",
      "synopsis": "Red Hat Ansible Automation Platform 2.5 Container Release Update",
      "kind": "bugfix",
      "severity": "None",
      "date": "2026-12-18",
      "url": "https://access.redhat.com/errata/RHBA-2026:118706"
+    },
+    {
+     "id": "RHSA-2026:118706",
+     "synopsis": "Red Hat Ansible Automation Platform 2.5 Container Release Update",
+     "kind": "security",
+     "severity": "Important",
+     "date": "2026-12-18",
+     "url": "https://access.redhat.com/errata/RHSA-2026:118706"
     },
     {
      "id": "RHBA-2026:117519",
