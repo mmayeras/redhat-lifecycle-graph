@@ -1,13 +1,21 @@
 {
  "product": "aap",
  "title": "AAP Lifecycle",
- "generated": "2026-12-31T14:17:20Z",
+ "generated": "2027-01-01T14:51:39Z",
  "minors": [
   {
    "minor": "2.7",
    "release_notes_url": "https://docs.redhat.com/en/documentation/red_hat_ansible_automation_platform/2.7/html/release_notes/",
    "zstreams": [],
    "unversioned": [
+    {
+     "id": "RHSA-2026:123232",
+     "synopsis": "Important: Red Hat Ansible Automation Platform 2.7 Containerized Setup Security Update",
+     "kind": "security",
+     "severity": "Important",
+     "date": "2026-12-31",
+     "url": "https://access.redhat.com/errata/RHSA-2026:123232"
+    },
     {
      "id": "RHSA-2026:123225",
      "synopsis": "Red Hat Ansible Automation Platform 2.7 Container Release Update",
@@ -661,6 +669,14 @@
    "release_notes_url": "https://docs.redhat.com/en/documentation/red_hat_ansible_automation_platform/2.6/html/release_notes/",
    "zstreams": [],
    "unversioned": [
+    {
+     "id": "RHSA-2026:123231",
+     "synopsis": "Important: Red Hat Ansible Automation Platform 2.6 Setup Security Update",
+     "kind": "security",
+     "severity": "Important",
+     "date": "2026-12-31",
+     "url": "https://access.redhat.com/errata/RHSA-2026:123231"
+    },
     {
      "id": "RHSA-2026:123224",
      "synopsis": "Red Hat Ansible Automation Platform 2.6 Container Release Update",
@@ -2014,6 +2030,14 @@
    "release_notes_url": "https://docs.redhat.com/en/documentation/red_hat_ansible_automation_platform/2.5/html/release_notes/",
    "zstreams": [],
    "unversioned": [
+    {
+     "id": "RHSA-2026:123230",
+     "synopsis": "Important: Red Hat Ansible Automation Platform 2.5 Setup Security Update",
+     "kind": "security",
+     "severity": "Important",
+     "date": "2026-12-31",
+     "url": "https://access.redhat.com/errata/RHSA-2026:123230"
+    },
     {
      "id": "RHBA-2026:123226",
      "synopsis": "Red Hat Ansible Automation Platform 2.5 Container Release Update",
@@ -5139,6 +5163,14 @@
    "release_notes_url": "https://docs.redhat.com/en/documentation/red_hat_ansible_automation_platform/2.4/html/release_notes/",
    "zstreams": [],
    "unversioned": [
+    {
+     "id": "RHSA-2026:123229",
+     "synopsis": "Important: Red Hat Ansible Automation Platform 2.4 Setup Security Update",
+     "kind": "security",
+     "severity": "Important",
+     "date": "2026-12-31",
+     "url": "https://access.redhat.com/errata/RHSA-2026:123229"
+    },
     {
      "id": "RHBA-2026:123227",
      "synopsis": "Red Hat Ansible Automation Platform 2.4 Container Release Update",
